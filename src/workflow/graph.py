@@ -62,11 +62,15 @@ def build_helpdesk_graph(
 ):
     """Build and compile the LangGraph StateGraph for campus helpdesk workflows."""
     cfg = settings or get_settings()
+    cached_retriever: Any | None = None
 
     def _get_retriever() -> Any:
+        nonlocal cached_retriever
         if retriever_factory is not None:
             return retriever_factory()
-        return CampusPolicyRetriever(settings=cfg)
+        if cached_retriever is None:
+            cached_retriever = CampusPolicyRetriever(settings=cfg)
+        return cached_retriever
 
     def enquiry_intake_node(state: HelpdeskState) -> HelpdeskState:
         enquiry = state["enquiry"]
@@ -397,6 +401,7 @@ class HelpdeskOrchestrator:
             "enquiry_id": ticket.enquiry_id,
             "requester_name": ticket.requester_name,
             "requester_email": ticket.requester_email,
+            "from_email": self.settings.smtp_user,
             "question": ticket.question,
             "status": ticket.status,
             "decision": ticket.human_decision,

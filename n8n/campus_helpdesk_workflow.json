@@ -24,7 +24,7 @@
         "url": "http://127.0.0.1:8000/api/v1/enquiries",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ enquiry_id: $json.body.enquiry_id || ('ENQ-' + $execution.id), requester_name: $json.body.requester_name || 'Student', requester_email: $json.body.requester_email, student_program: $json.body.student_program || 'General', question: $json.body.question, source_channel: 'n8n', resume_url: $execution.resumeUrl }) }}",
+        "jsonBody": "={{ (() => { const b = $json.body || $json; return JSON.stringify({ enquiry_id: b.enquiry_id || ('ENQ-' + $execution.id), requester_name: b.requester_name || 'Student', requester_email: b.requester_email, student_program: b.student_program || 'General', question: b.question, source_channel: 'n8n', resume_url: $execution.resumeUrl }); })() }}",
         "options": {
           "timeout": 120000
         }
@@ -200,7 +200,7 @@
     },
     {
       "parameters": {
-        "fromEmail": "={{ $env.SMTP_USER || 'campus-helpdesk@example.com' }}",
+        "fromEmail": "={{ $('Code: Normalize Approval Payload').item.json.from_email || 'campus-helpdesk@example.com' }}",
         "toEmail": "={{ $('Code: Normalize Approval Payload').item.json.requester_email }}",
         "subject": "={{ $('Code: Normalize Approval Payload').item.json.email_subject || ('[Campus Helpdesk #' + $('Code: Normalize Approval Payload').item.json.ticket_id + '] Response to Your Enquiry') }}",
         "emailFormat": "text",

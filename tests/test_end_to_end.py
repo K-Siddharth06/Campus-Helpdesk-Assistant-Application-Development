@@ -458,3 +458,11 @@ def test_n8n_workflow_export_structure() -> None:
     assert "n8n-nodes-base.wait" in node_types
     assert "n8n-nodes-base.if" in node_types
     assert "n8n-nodes-base.emailSend" in node_types
+    assert "$env." not in wf_path.read_text(encoding="utf-8")
+
+
+def test_extract_json_block_with_surrounding_braces() -> None:
+    from src.utils import extract_json_block
+
+    noisy = 'Note {ignore this} before JSON:\n{"status": "ok", "count": 2}\nTrailing {note}.'
+    assert extract_json_block(noisy) == {"status": "ok", "count": 2}

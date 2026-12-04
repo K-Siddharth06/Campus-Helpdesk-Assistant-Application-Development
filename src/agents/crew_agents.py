@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import json
-import re
 from typing import Any
 
 from src.config import ensure_crewai_env, get_crewai_llm
@@ -13,22 +11,11 @@ from src.models import (
     ReviewedResponse,
     SpecialistAssessment,
 )
+from src.utils import extract_json_block
 
 ensure_crewai_env()
 
 from crewai import Agent, Crew, Process, Task  # noqa: E402
-
-
-def _extract_json_block(raw_text: str) -> dict[str, Any]:
-    cleaned = raw_text.strip()
-    fence_match = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", cleaned, re.DOTALL)
-    if fence_match:
-        cleaned = fence_match.group(1)
-    else:
-        brace_match = re.search(r"(\{.*\})", cleaned, re.DOTALL)
-        if brace_match:
-            cleaned = brace_match.group(1)
-    return json.loads(cleaned)
 
 
 def build_enquiry_agent(llm: Any | None = None) -> Agent:
@@ -105,7 +92,7 @@ def run_enquiry_intake(
         verbose=False,
     )
     result = crew.kickoff()
-    parsed = _extract_json_block(str(result))
+    parsed = extract_json_block(str(result))
     classification = EnquiryClassification.model_validate(parsed)
     if not classification.search_queries:
         classification.search_queries = [question]
@@ -188,7 +175,7 @@ def run_response_review_crew(
         verbose=False,
     )
     crew_result = crew.kickoff()
-    parsed = _extract_json_block(str(crew_result))
+    parsed = extract_json_block(str(crew_result))
     reviewed = ReviewedResponse.model_validate(parsed)
 
     # Enforce safety/compliance invariants from specialist assessment

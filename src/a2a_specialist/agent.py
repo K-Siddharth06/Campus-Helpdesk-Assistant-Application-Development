@@ -3,13 +3,13 @@
 from __future__ import annotations
 
 import json
-import re
 from typing import Any
 
 from pydantic import BaseModel, Field
 
 from src.config import Settings, ensure_crewai_env, get_crewai_llm, get_settings
 from src.models import PolicyConflict, RetrievedPassage, SpecialistAssessment
+from src.utils import extract_json_block
 
 ensure_crewai_env()
 
@@ -27,18 +27,6 @@ class _SpecialistOutputSchema(BaseModel):
     escalation_reasons: list[str] = Field(default_factory=list)
     confidence: float = Field(default=0.75, ge=0.0, le=1.0)
     citations: list[str] = Field(default_factory=list)
-
-
-def _extract_json_block(raw_text: str) -> dict[str, Any]:
-    cleaned = raw_text.strip()
-    fence_match = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", cleaned, re.DOTALL)
-    if fence_match:
-        cleaned = fence_match.group(1)
-    else:
-        brace_match = re.search(r"(\{.*\})", cleaned, re.DOTALL)
-        if brace_match:
-            cleaned = brace_match.group(1)
-    return json.loads(cleaned)
 
 
 def build_policy_specialist_agent(llm: Any | None = None) -> Agent:
@@ -158,7 +146,7 @@ def analyze_with_policy_specialist(
     crew_result = crew.kickoff()
     raw_text = str(crew_result)
 
-    parsed_dict = _extract_json_block(raw_text)
+    parsed_dict = extract_json_block(raw_text)
     parsed = _SpecialistOutputSchema.model_validate(parsed_dict)
 
     # Enforce escalation invariants so critical cases never bypass human review

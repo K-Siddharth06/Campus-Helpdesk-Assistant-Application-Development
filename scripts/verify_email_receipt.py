@@ -72,7 +72,7 @@ def verify_inbox_receipt(
             with imaplib.IMAP4_SSL(settings.imap_host, settings.imap_port) as imap:
                 imap.login(settings.imap_user, settings.imap_password)
                 imap.select("INBOX")
-                status, data = imap.search(None, "SUBJECT", f'"{ticket_id}"')
+                status, data = imap.search(None, f'(SUBJECT "{ticket_id}")')
                 if status == "OK" and data and data[0]:
                     msg_ids = data[0].split()
                     latest_id = msg_ids[-1]

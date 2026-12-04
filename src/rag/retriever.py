@@ -44,11 +44,11 @@ class CampusPolicyRetriever:
             q = query.strip()
             if not q:
                 continue
-            # similarity_search_with_relevance_scores returns scores in [0, 1]
-            # (some Chroma distance metrics can return slightly < 0 for orthogonal/opposite vectors)
-            results = self.vectorstore.similarity_search_with_relevance_scores(q, k=k)
-            for doc, score in results:
-                normalized_score = max(0.0, min(1.0, float(score)))
+            # Chroma returns squared L2 distance (for unit-norm vectors: d^2 = 2*(1 - cos_sim) in [0, 4]).
+            # Convert cleanly to bounded cosine relevance in [0.0, 1.0] without LangChain score warnings.
+            results = self.vectorstore.similarity_search_with_score(q, k=k)
+            for doc, distance in results:
+                normalized_score = max(0.0, min(1.0, 1.0 - (float(distance) / 2.0)))
                 meta = doc.metadata or {}
                 chunk_id = str(meta.get("chunk_id", ""))
                 passage = RetrievedPassage(

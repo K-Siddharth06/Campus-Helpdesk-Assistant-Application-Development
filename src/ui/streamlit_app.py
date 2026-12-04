@@ -115,7 +115,10 @@ with tab_submit:
                     resp = httpx.post(target, json=payload, timeout=120.0)
                     resp.raise_for_status()
                     st.success(f"Submitted via {trigger_mode}!")
-                    st.json(resp.json())
+                    try:
+                        st.json(resp.json())
+                    except ValueError:
+                        st.write(resp.text)
                 except Exception as exc:
                     st.error(f"Submission failed: {exc}")
 
@@ -125,11 +128,13 @@ with tab_review:
         st.rerun()
 
     try:
-        pending = httpx.get(
+        pending_resp = httpx.get(
             f"{API_BASE}/api/v1/tickets",
             params={"status": "PENDING_HUMAN_APPROVAL"},
             timeout=10.0,
-        ).json()
+        )
+        pending_resp.raise_for_status()
+        pending = pending_resp.json()
     except Exception as exc:
         st.error(f"Could not load tickets: {exc}")
         pending = []
@@ -185,43 +190,53 @@ with tab_review:
 
                 btn_col1, btn_col2 = st.columns(2)
                 if btn_col1.button("Approve & Trigger n8n Email", key=f"approve_{t['ticket_id']}", type="primary"):
-                    res = httpx.post(
-                        f"{API_BASE}/api/v1/tickets/{t['ticket_id']}/decision",
-                        json={
-                            "decision": "approve",
-                            "reviewer_name": reviewer_name,
-                            "reviewer_notes": reviewer_notes,
-                            "edited_response": edited_text,
-                        },
-                        timeout=30.0,
-                    )
-                    res.raise_for_status()
-                    st.success(f"Approved {t['ticket_id']}! n8n callback: {res.json().get('n8n_callback_status')}")
-                    st.rerun()
+                    try:
+                        res = httpx.post(
+                            f"{API_BASE}/api/v1/tickets/{t['ticket_id']}/decision",
+                            json={
+                                "decision": "approve",
+                                "reviewer_name": reviewer_name,
+                                "reviewer_notes": reviewer_notes,
+                                "edited_response": edited_text,
+                            },
+                            timeout=30.0,
+                        )
+                        res.raise_for_status()
+                        st.success(f"Approved {t['ticket_id']}! n8n callback: {res.json().get('n8n_callback_status')}")
+                        st.rerun()
+                    except Exception as exc:
+                        st.error(f"Approval request failed: {exc}")
 
                 if btn_col2.button("Reject Ticket", key=f"reject_{t['ticket_id']}"):
-                    res = httpx.post(
-                        f"{API_BASE}/api/v1/tickets/{t['ticket_id']}/decision",
-                        json={
-                            "decision": "reject",
-                            "reviewer_name": reviewer_name,
-                            "reviewer_notes": reviewer_notes,
-                        },
-                        timeout=30.0,
-                    )
-                    res.raise_for_status()
-                    st.warning(f"Rejected {t['ticket_id']}. n8n callback: {res.json().get('n8n_callback_status')}")
-                    st.rerun()
+                    try:
+                        res = httpx.post(
+                            f"{API_BASE}/api/v1/tickets/{t['ticket_id']}/decision",
+                            json={
+                                "decision": "reject",
+                                "reviewer_name": reviewer_name,
+                                "reviewer_notes": reviewer_notes,
+                            },
+                            timeout=30.0,
+                        )
+                        res.raise_for_status()
+                        st.warning(f"Rejected {t['ticket_id']}. n8n callback: {res.json().get('n8n_callback_status')}")
+                        st.rerun()
+                    except Exception as exc:
+                        st.error(f"Rejection request failed: {exc}")
 
 with tab_history:
     st.subheader("All Tickets & Audit Logs")
     try:
-        all_tickets = httpx.get(f"{API_BASE}/api/v1/tickets", timeout=10.0).json()
+        t_resp = httpx.get(f"{API_BASE}/api/v1/tickets", timeout=10.0)
+        t_resp.raise_for_status()
+        all_tickets = t_resp.json()
         for t in all_tickets:
             with st.expander(f"{t['ticket_id']} | {t['status']} | {t['question'][:70]}..."):
                 st.json(t)
         st.markdown("### Recent Audit Events")
-        logs = httpx.get(f"{API_BASE}/api/v1/audit-logs", timeout=10.0).json()
+        l_resp = httpx.get(f"{API_BASE}/api/v1/audit-logs", timeout=10.0)
+        l_resp.raise_for_status()
+        logs = l_resp.json()
         st.json(logs[:20])
     except Exception as exc:
         st.error(f"Could not fetch history: {exc}")
