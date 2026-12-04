@@ -1,1 +1,0 @@
-"""Campus Helpdesk Assistant package."""

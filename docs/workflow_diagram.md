@@ -1,30 +1,25 @@
-# Campus Helpdesk Assistant — Workflow Diagram
+# CAMPUSOS – End-to-End Workflow Diagram
+
+![CAMPUSOS Workflow Diagram](campusos_workflow_diagram.png)
 
 ```mermaid
 flowchart TD
-    U["Student / Staff Enquiry"] --> N8N_IN["n8n Webhook: /webhook/campus-enquiry"]
-    N8N_IN --> API_IN["FastAPI Orchestrator: /api/v1/enquiries"]
-    API_IN --> LG_ENQ["LangGraph Node 1: CrewAI Enquiry Agent (Triage & Search Queries)"]
-    LG_ENQ --> LG_RAG["LangGraph Node 2: RAG Retriever (ChromaDB + Page/Section Citations)"]
-    LG_RAG --> A2A_CLI["LangGraph Node 3: A2A Protocol Client"]
-    A2A_CLI -- "A2A AgentCard + JSON-RPC message/send" --> A2A_SRV["Separate Process: A2A Policy Specialist Server (:8001)"]
-    A2A_SRV --> CREW_SPEC["CrewAI Policy Specialist Agent (Conflict & Missing-Evidence Audit)"]
-    CREW_SPEC -- "A2A Task + Artifact (SpecialistAssessment)" --> A2A_CLI
-    A2A_CLI --> LG_REV["LangGraph Node 4: CrewAI Enquiry + Response Reviewer Crew"]
-    LG_REV --> GATE{"Conflicts, Missing Evidence, or Exception?"}
+    S01["01. receive_enquiry<br/>Assign ENQ ID + Audit Ledger"] --> S02["02. classify_enquiry<br/>Attendance / Exam / Fees / Library / Admin / OOS"]
+    S02 --> S03["03. retrieve_evidence<br/>ChromaDB + Similarity &amp; Keyword Coverage"]
+    S03 -- "Insufficient" --> VAULT["Log in Unanswered Questions Vault"]
+    S03 --> S04["04. invoke_enquiry_agent (CrewAI Agent 1)<br/>Cited Draft + Flight Recorder"]
+    VAULT --> S04
+    S04 --> S05["05-06. contact_a2a_specialist<br/>Separate Process :8100 (AgentCard + JSON-RPC)"]
+    S05 --> S07["07-08. review_response (CrewAI Agent 3)<br/>Claim Audit: SUPPORTED / PARTIAL / UNSUPPORTED"]
+    S07 -- "REQUEST_REVISION (&lt; MAX_REVISION_CYCLES)" --> PREP["prepare_revision"]
+    PREP --> S04
+    S07 -- "ESCALATE_TO_HUMAN / APPROVE_FOR_HUMAN_REVIEW" --> S09["09. human_approval_gate<br/>LangGraph interrupt() + SqliteSaver"]
 
-    GATE -- "No (Routine & Clear)" --> AUTO["LangGraph: auto_approve"]
-    AUTO --> LOG_AUTO["n8n: Record Initial Outcome"]
+    S09 -- "REJECTED" --> REJ["record_rejection -> NOT_SENT_REJECTED"]
+    S09 -- "REQUEST_REVISION" --> PREP
+    S09 -- "EDITED" --> REVAL["revalidate_edited_response"] --> FIN["finalise_response"]
+    S09 -- "APPROVED" --> FIN
 
-    GATE -- "Yes (Escalate to Human)" --> HITL["LangGraph interrupt(): PENDING_HUMAN_APPROVAL"]
-    HITL --> N8N_WAIT["n8n Wait Node (Paused on resumeUrl)"]
-    HITL --> UI["Streamlit Staff Review UI"]
-    UI -- "Staff Clicks Approve / Reject" --> API_DEC["FastAPI: /api/v1/tickets/{id}/decision"]
-    API_DEC --> LG_RES["LangGraph Command(resume=decision)"]
-    LG_RES -- "POST resumeUrl" --> N8N_WAIT
-    N8N_WAIT --> LOG_FINAL["n8n: Record Final Outcome (/api/v1/outcomes/log)"]
-    LOG_FINAL --> DEC_GATE{"Staff Approved?"}
-    DEC_GATE -- "Approve" --> SMTP["n8n Email Send (SMTP) -> Test Inbox"]
-    SMTP --> IMAP["IMAP Receipt Verification (scripts/verify_email_receipt.py)"]
-    DEC_GATE -- "Reject" --> REJ["Email Suppressed & Rejection Audited"]
+    FIN --> S10["10. trigger_n8n_and_deliver (:5678)<br/>SHA-256 Idempotency -> Webhook -> IF Verified -> SMTP"]
+    S10 --> S11["11. verify_email_receipt_imap()<br/>Independent IMAP4_SSL Mailbox Proof -> VERIFIED"]
 ```

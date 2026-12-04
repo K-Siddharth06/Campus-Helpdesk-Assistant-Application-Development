@@ -11,15 +11,17 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Local Databases & Vector Store (generated at runtime)
+# Local Databases, Checkpoints & Vector Store
 data/chroma_db/
-data/helpdesk.db
+data/kb_manifest.json
 data/.crewai_local/
+data/*.db
+data/*.db-*
 *.db
 *.sqlite
 *.sqlite3
 
-# Logs & OS files
+# Runtime Logs & OS files
 logs/
 *.log
 .DS_Store

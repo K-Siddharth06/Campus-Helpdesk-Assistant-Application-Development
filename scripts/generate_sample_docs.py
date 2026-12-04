@@ -1,7 +1,8 @@
-"""Generate realistic multi-page college policy PDFs with explicit pages and sections.
+"""Generate realistic multi-page college policy PDFs for CAMPUSOS.
 
-Includes intentional conflicting circulars across attendance, exams, and fees
-to test RAG citation accuracy, A2A specialist conflict detection, and HITL escalation.
+Includes explicit Version, Publication Date, Effective Date, and Section headings
+plus intentional conflicts between Attendance_Policy_2025.pdf and Attendance_Policy_2026.pdf
+and fee/re-evaluation amendments.
 """
 
 from pathlib import Path
@@ -17,34 +18,12 @@ DOCS_DIR = ROOT_DIR / "data" / "documents"
 
 def build_styles():
     styles = getSampleStyleSheet()
-    title = ParagraphStyle(
-        "DocTitle",
-        parent=styles["Heading1"],
-        fontSize=15,
-        spaceAfter=6,
-    )
-    meta = ParagraphStyle(
-        "DocMeta",
-        parent=styles["Normal"],
-        fontSize=9,
-        textColor="#444444",
-        spaceAfter=14,
-    )
-    section = ParagraphStyle(
-        "SectionHeading",
-        parent=styles["Heading2"],
-        fontSize=12,
-        spaceBefore=10,
-        spaceAfter=6,
-    )
-    body = ParagraphStyle(
-        "BodyTextCustom",
-        parent=styles["Normal"],
-        fontSize=10.5,
-        leading=15,
-        spaceAfter=8,
-    )
-    return {"title": title, "meta": meta, "section": section, "body": body}
+    return {
+        "title": ParagraphStyle("DocTitle", parent=styles["Heading1"], fontSize=15, spaceAfter=6),
+        "meta": ParagraphStyle("DocMeta", parent=styles["Normal"], fontSize=9, textColor="#444444", spaceAfter=14),
+        "section": ParagraphStyle("SectionHeading", parent=styles["Heading2"], fontSize=12, spaceBefore=10, spaceAfter=6),
+        "body": ParagraphStyle("BodyTextCustom", parent=styles["Normal"], fontSize=10.5, leading=15, spaceAfter=8),
+    }
 
 
 def create_pdf(filename: str, doc_title: str, metadata_line: str, pages: list[list[tuple[str, list[str]]]]) -> Path:
@@ -60,12 +39,7 @@ def create_pdf(filename: str, doc_title: str, metadata_line: str, pages: list[li
         bottomMargin=0.85 * inch,
         title=doc_title,
     )
-
-    story = [
-        Paragraph(doc_title, styles["title"]),
-        Paragraph(metadata_line, styles["meta"]),
-    ]
-
+    story = [Paragraph(doc_title, styles["title"]), Paragraph(metadata_line, styles["meta"])]
     for page_idx, sections in enumerate(pages):
         if page_idx > 0:
             story.append(PageBreak())
@@ -74,189 +48,162 @@ def create_pdf(filename: str, doc_title: str, metadata_line: str, pages: list[li
             for text in paragraphs:
                 story.append(Paragraph(text, styles["body"]))
             story.append(Spacer(1, 6))
-
     doc.build(story)
     return output_path
 
 
 def main() -> None:
+    DOCS_DIR.mkdir(parents=True, exist_ok=True)
+    # Remove legacy sample filenames if present
+    legacy_names = [
+        "academic_attendance_handbook_2025.pdf",
+        "circular_2026_attendance_amendment.pdf",
+        "fees_and_scholarships_policy_2026.pdf",
+        "circular_2026_fee_and_reeval_amendment.pdf",
+        "library_rules_and_circulation_2026.pdf",
+    ]
+    for old_name in legacy_names:
+        old_path = DOCS_DIR / old_name
+        if old_path.exists():
+            old_path.unlink()
+
     docs = [
         (
-            "academic_attendance_handbook_2025.pdf",
-            "National Institute of Technology - Academic & Examination Handbook (2025 Edition)",
-            "Document ID: ACAD-HB-2025 | Effective Date: 2025-07-01 | Authority: Office of Academic Affairs",
+            "Attendance_Policy_2025.pdf",
+            "Institute Academic Attendance Policy (2025 Edition)",
+            "Version: 2025.1 | Publication Date: 2025-06-15 | Effective Date: 2025-07-01 | Authority: Office of Academic Affairs",
             [
                 [
                     (
-                        "Section 1.1 General Attendance Requirement",
+                        "Section 1.1 Minimum Semester Attendance (75%)",
                         [
-                            "All undergraduate and postgraduate students must maintain a minimum of 75% attendance "
-                            "in each registered theory and laboratory course during a semester.",
-                            "Attendance is computed from the first scheduled instructional day through the last working day "
-                            "of the semester as notified in the Academic Calendar. Participation in university-approved "
-                            "inter-collegiate sports or technical symposia may be counted as Duty Leave up to a maximum "
-                            "of 5 instructional days per semester with prior Faculty Advisor endorsement.",
+                            "All undergraduate and postgraduate students must maintain at least 75% attendance "
+                            "in each registered theory and laboratory course to appear in end-semester examinations.",
+                            "Approved inter-collegiate sports or technical representation qualifies for Duty Leave up "
+                            "to 5 instructional days per semester with Faculty Advisor endorsement.",
                         ],
                     ),
                 ],
                 [
                     (
-                        "Section 1.2 Medical Condonation and Shortfall Policy",
+                        "Section 1.2 Medical Condonation Band (65% to 74%)",
                         [
-                            "Students whose attendance in a course falls between 65% and 74% solely due to prolonged "
-                            "hospitalization, surgery, or contagious medical illness may apply for attendance condonation.",
-                            "The condonation application must be submitted within 7 working days of resuming classes, "
-                            "accompanied by an original hospital discharge summary and certification from the Campus "
-                            "Medical Officer, and requires formal approval from the Dean of Academics. Under this handbook, "
-                            "no student with less than 65% attendance shall be eligible for condonation.",
-                        ],
-                    ),
-                ],
-                [
-                    (
-                        "Section 2.1 Examination Eligibility and Hall Ticket Issuance",
-                        [
-                            "End-semester examination hall tickets are generated electronically 5 days prior to the "
-                            "commencement of examinations. Eligibility requires (a) at least 75% attendance or an "
-                            "approved Section 1.2 condonation, and (b) zero outstanding tuition, hostel, or library dues.",
-                        ],
-                    ),
-                    (
-                        "Section 2.2 Re-evaluation and Supplementary Examinations",
-                        [
-                            "Students dissatisfied with their end-semester theory marks may apply for answer-script "
-                            "re-evaluation within 10 working days of result publication by paying a re-evaluation fee "
-                            "of INR 500 per paper.",
-                            "Students who fail a course or were absent on approved medical grounds may register for "
-                            "the Supplementary Examination conducted in June/July at a registration fee of INR 1,200 per paper.",
+                            "Students whose attendance falls between 65% and 74% due to hospitalization or documented "
+                            "medical illness may apply for attendance condonation within 7 working days of resuming classes.",
+                            "With Dean of Academics approval and Campus Medical Officer certification, students in the "
+                            "65%-74% band are permitted to write end-semester examinations. Attendance below 65% is barred.",
                         ],
                     ),
                 ],
             ],
         ),
         (
-            "circular_2026_attendance_amendment.pdf",
-            "Circular No. ACAD/2026/14: Revised Attendance & Condonation Rules",
-            "Document ID: ACAD/2026/14 | Effective Date: 2026-08-01 | Authority: Academic Council Standing Committee",
+            "Attendance_Policy_2026.pdf",
+            "Revised Attendance & Examination Debarment Circular (AY 2026-27)",
+            "Version: 2026.1 | Publication Date: 2026-07-20 | Effective Date: 2026-08-01 | Authority: Academic Council Standing Committee",
             [
                 [
                     (
-                        "Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses",
+                        "Section 1.1 Mandatory 80% Attendance Requirement",
                         [
-                            "In partial modification of the Academic & Examination Handbook (2025 Edition), the minimum "
-                            "attendance requirement for all laboratory-intensive, clinical, and design studio courses "
-                            "is increased from 75% to 80% effective Autumn Semester 2026.",
+                            "Effective Autumn Semester 2026, the minimum attendance requirement across all core "
+                            "engineering, laboratory, and studio courses is raised to 80%.",
                         ],
                     ),
                     (
-                        "Section 1.2 Revised Medical Condonation Floor (70%)",
+                        "Section 1.2 Strict Debarment Below 75% Attendance",
                         [
-                            "For Autumn Semester 2026 onward, medical condonation may only be considered for students "
-                            "whose attendance is at least 70% (70% to 79% for laboratory courses; 70% to 74% for theory). "
-                            "Students falling below 70% attendance are strictly detained regardless of medical grounds.",
-                            "Note: Clarification from the Academic Senate is still pending on whether students admitted "
-                            "prior to 2025 remain governed by the earlier 65% medical condonation floor in Section 1.2 "
-                            "of the 2025 Handbook. Any borderline case between 65% and 70% must be escalated to Academic "
-                            "Affairs staff for individual determination.",
+                            "Under the revised 2026 attendance framework, students with less than 75% attendance "
+                            "are strictly debarred from writing end-semester examinations; medical condonation is only "
+                            "considered between 75% and 79% for 80%-threshold courses.",
+                            "Note: Transitional applicability to cohorts admitted under Attendance_Policy_2025.pdf "
+                            "remains under Academic Senate review; borderline cases between 65% and 74% must be "
+                            "escalated to Academic Affairs staff for formal determination.",
                         ],
                     ),
                 ],
             ],
         ),
         (
-            "fees_and_scholarships_policy_2026.pdf",
-            "Campus Finance & Student Accounts Policy (AY 2026-27)",
-            "Document ID: FIN-POL-2026 | Effective Date: 2026-06-15 | Authority: Office of Finance & Accounts",
+            "Examination_Rules_2026.pdf",
+            "Controller of Examinations Handbook & Circulars (2026)",
+            "Version: 2026.2 | Publication Date: 2026-09-01 | Effective Date: 2026-09-15 | Authority: Controller of Examinations",
             [
                 [
                     (
-                        "Section 3.1 Semester Tuition Deadlines and Late Fee Penalties",
+                        "Section 2.1 Examination Eligibility and Hall Ticket Rules",
                         [
-                            "Semester tuition and academic fees must be remitted on or before August 15 for the Autumn "
-                            "semester and January 15 for the Spring semester via the student ERP portal.",
-                            "Payments made after the due date attract a mandatory late fee of INR 500 per week (or part "
-                            "thereof) for up to 4 weeks. Accounts remaining unpaid beyond 4 weeks incur temporary "
-                            "course registration suspension and withholding of examination hall tickets.",
+                            "Digital hall tickets are released 5 days before examinations to students who satisfy "
+                            "attendance eligibility and have zero pending tuition, hostel, or library dues.",
                         ],
                     ),
                 ],
                 [
                     (
-                        "Section 3.2 Tuition Refund and Withdrawal Schedule",
+                        "Section 2.2 Re-evaluation Tariff & Supplementary Examinations",
                         [
-                            "Students formally withdrawing before the first day of instruction receive a 100% tuition "
-                            "refund minus an administrative processing charge of INR 1,000. Withdrawals within 15 "
-                            "calendar days of instruction start qualify for a 50% tuition refund. No tuition refund is "
-                            "permitted after 15 days.",
-                        ],
-                    ),
-                    (
-                        "Section 3.3 Merit and Means Scholarships",
-                        [
-                            "Institutional merit scholarships cover 50% of tuition fees for students maintaining a "
-                            "minimum CGPA of 8.0 with no active disciplinary or academic backlog records. Scholarship "
-                            "awards are adjusted directly against the semester fee ledger.",
+                            "Students may apply for answer-script re-evaluation within 10 working days of result "
+                            "publication. Note: While the baseline handbook lists INR 500 per paper, Office Order "
+                            "COE/2026/09 revised the re-evaluation fee to INR 1,000 per paper effective October 2026; "
+                            "claims citing the older INR 500 rate require Accounts confirmation.",
+                            "Supplementary Examinations are conducted in June/July at INR 1,200 per paper.",
                         ],
                     ),
                 ],
             ],
         ),
         (
-            "circular_2026_fee_and_reeval_amendment.pdf",
-            "Circular No. FIN/2026/09: Late Fee Relief & Revised Re-evaluation Tariff",
-            "Document ID: FIN/2026/09 | Effective Date: 2026-09-15 | Authority: Finance Committee & Controller of Examinations",
+            "Fees_and_Scholarships_2026.pdf",
+            "Campus Finance, Tuition Deadlines & Scholarships Policy (2026)",
+            "Version: 2026.1 | Publication Date: 2026-06-10 | Effective Date: 2026-06-15 | Authority: Office of Finance & Accounts",
             [
                 [
                     (
-                        "Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants",
+                        "Section 3.1 Semester Fee Deadlines and Late Penalty",
                         [
-                            "Due to delays in state and central government scholarship portals, the INR 500/week late "
-                            "fee penalty stipulated in Section 3.1 of the Campus Finance Policy (FIN-POL-2026) is "
-                            "temporarily waived through November 30, 2026 for students who upload a verified pending "
-                            "scholarship acknowledgement receipt to the Accounts Office.",
-                            "However, self-financed students without an approved scholarship acknowledgement remain "
-                            "subject to the standard INR 500/week late penalty.",
+                            "Tuition fees are due August 15 (Autumn) and January 15 (Spring). Late payments incur "
+                            "a penalty of INR 500 per week up to 4 weeks, after which course registration is suspended.",
+                            "Exception Notice (FIN/2026/09): Students with a verified pending government scholarship "
+                            "acknowledgement uploaded to Accounts receive a temporary late-fee waiver through November 30, 2026.",
                         ],
                     ),
+                ],
+                [
                     (
-                        "Section 2.2 Revised Examination Re-evaluation Fee",
+                        "Section 3.2 Tuition Refund & Merit Scholarships",
                         [
-                            "With immediate effect from October 2026 examinations, the answer-script re-evaluation fee "
-                            "is revised to INR 1,000 per paper (superseding the INR 500 per paper tariff mentioned in "
-                            "Section 2.2 of the 2025 Academic Handbook). Applications must be accompanied by online "
-                            "receipt confirmation. Supplementary examination fees are under separate review.",
+                            "Withdrawals before classes begin receive 100% refund minus INR 1,000 processing charge; "
+                            "withdrawals within 15 calendar days qualify for 50% refund; 0% thereafter.",
+                            "Merit scholarships cover 50% of tuition for students maintaining CGPA >= 8.0 with no backlogs.",
                         ],
                     ),
                 ],
             ],
         ),
         (
-            "library_rules_and_circulation_2026.pdf",
-            "Central Library Rules, Circulation & Digital Access Policy (2026)",
-            "Document ID: LIB-POL-2026 | Effective Date: 2026-07-01 | Authority: Chief Librarian & Library Committee",
+            "Library_Circulation_Rules_2026.pdf",
+            "Central Library Circulation, Fines & Digital Access Rules (2026)",
+            "Version: 2026.1 | Publication Date: 2026-06-25 | Effective Date: 2026-07-01 | Authority: Chief Librarian",
             [
                 [
                     (
-                        "Section 4.1 Borrowing Limits and Loan Periods",
+                        "Section 4.1 Borrowing Privileges and Loan Periods",
                         [
-                            "Undergraduate students may borrow up to 4 books simultaneously for a loan period of 14 days. "
-                            "Postgraduate students and PhD scholars may borrow up to 6 books for a loan period of 21 days.",
-                            "Up to two renewals are permitted online if no other user has placed a hold on the title. "
-                            "Reference books, bound periodicals, and course-reserve textbooks are strictly for "
-                            "in-library consultation or overnight issue between 8:00 PM and 9:00 AM.",
+                            "Undergraduate students may borrow up to 4 books simultaneously for 14 days. "
+                            "Postgraduate students and PhD scholars may borrow up to 6 books for 21 days.",
+                            "Up to 2 online renewals are allowed if no hold is placed. Reference and reserve items "
+                            "are issued overnight only between 8:00 PM and 9:00 AM.",
                         ],
                     ),
                 ],
                 [
                     (
-                        "Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access",
+                        "Section 4.2 Overdue Fines, Lost Books & Digital Library",
                         [
-                            "Overdue general-circulation books incur a fine of INR 5 per day per volume. Overnight "
-                            "reserve items returned after 9:00 AM incur a fine of INR 25 per hour.",
-                            "If a borrowed book is lost or damaged beyond repair, the borrower must replace it with "
-                            "the latest print edition of the same title plus pay a cataloging and processing fee of "
-                            "INR 250. Remote off-campus access to IEEE Xplore, SpringerLink, and ACM Digital Library "
-                            "is available 24/7 via institutional SSO login.",
+                            "Overdue general-circulation books incur a fine of INR 5 per day per volume. "
+                            "Overnight reserve items returned after 9:00 AM incur INR 25 per hour.",
+                            "Lost books must be replaced with the latest print edition plus a INR 250 processing fee. "
+                            "Off-campus access to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via SSO.",
                         ],
                     ),
                 ],

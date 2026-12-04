@@ -1,7 +1,5 @@
-"""Run a live end-to-end demonstration against real Gemini LLM, ChromaDB RAG,
-separate-process A2A Policy Specialist server, FastAPI backend, and HITL approval/rejection.
-
-Saves sanitized evidence JSON artifacts to evidence/.
+"""Run a live end-to-end CAMPUSOS demo with real Gemini LLM, all-MiniLM-L6-v2 RAG,
+separate-process A2A Policy Specialist (:8100), SqliteSaver HITL, and evidence capture.
 """
 
 from __future__ import annotations
@@ -18,10 +16,12 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from src.config import get_settings  # noqa: E402
+from config import get_settings  # noqa: E402
+from langgraph_workflow.orchestrator import CampusWorkflowOrchestrator  # noqa: E402
+from models import EnquirySubmission, HumanReviewDecision  # noqa: E402
 
 
-def wait_for_health(url: str, timeout: int = 30) -> None:
+def wait_for_health(url: str, timeout: int = 35) -> None:
     deadline = time.time() + timeout
     while time.time() < deadline:
         try:
@@ -34,28 +34,14 @@ def wait_for_health(url: str, timeout: int = 30) -> None:
     raise TimeoutError(f"Service at {url} did not become healthy within {timeout}s")
 
 
-def _post_json(client: httpx.Client, url: str, payload: dict) -> dict:
-    resp = client.post(url, json=payload)
-    if resp.status_code >= 400:
-        raise RuntimeError(f"HTTP {resp.status_code} from {url}: {resp.text}")
-    return resp.json()
-
-
 def main() -> None:
     settings = get_settings()
     a2a_url = settings.a2a_specialist_url.rstrip("/")
-    api_url = f"http://{settings.api_host}:{settings.api_port}".rstrip("/")
     evidence_dir = PROJECT_ROOT / "evidence"
     evidence_dir.mkdir(parents=True, exist_ok=True)
 
     a2a_proc = subprocess.Popen(
-        [sys.executable, "-m", "src.a2a_specialist.server"],
-        cwd=str(PROJECT_ROOT),
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-    )
-    api_proc = subprocess.Popen(
-        [sys.executable, "-m", "src.api.app"],
+        [sys.executable, "-m", "a2a_specialist.server"],
         cwd=str(PROJECT_ROOT),
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
@@ -63,133 +49,139 @@ def main() -> None:
 
     try:
         wait_for_health(f"{a2a_url}/health", timeout=40)
-        wait_for_health(f"{api_url}/health", timeout=40)
-        print("Both A2A Specialist (:8001) and FastAPI Backend (:8000) are healthy.")
+        print("A2A Policy Specialist (:8100) is healthy.", flush=True)
 
-        with httpx.Client(timeout=180.0) as client:
-            # 1. Routine Library Query (expected auto-approve)
-            t_lib = _post_json(
-                client,
-                f"{api_url}/api/v1/enquiries",
-                {
-                    "requester_name": "Riya Verma",
-                    "requester_email": settings.test_inbox_email or "riya.verma@example.edu",
-                    "student_program": "M.Tech (PG)",
-                    "question": "How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?",
-                    "source_channel": "live_demo",
-                },
+        orch = CampusWorkflowOrchestrator(settings=settings)
+        orch.rag.rebuild_index()
+
+        # Scenario 1: Conflicting Attendance Policies (72% exam eligibility) -> APPROVED
+        s1 = orch.submit_enquiry(
+            EnquirySubmission(
+                requester_name="Aarav Sharma",
+                requester_email=settings.test_inbox_email or "aarav.sharma@example.edu",
+                student_program="B.Tech (UG)",
+                question="I have 72% attendance due to hospitalization. Can I write my end-semester exams?",
+                is_demo=True,
+                source_channel="live_demo",
             )
-            print(f"[Scenario 1 - Library] status={t_lib['status']}, citations={t_lib['citations']}", flush=True)
+        )
+        print(
+            f"[Scenario 1 - 72% Attendance] id={s1['enquiry_id']}, status={s1['status']}, "
+            f"conflicts={s1.get('conflicts_detected')}, a2a={s1.get('a2a_status')}",
+            flush=True,
+        )
+        s1_final = orch.submit_human_decision(
+            s1["enquiry_id"],
+            HumanReviewDecision(
+                action="APPROVED",
+                reviewer_name="Dr. Meera Nair (Academic Affairs)",
+                reviewer_notes="Verified medical certificate; approved transitional condonation review.",
+                edited_response=s1.get("draft_answer", ""),
+            ),
+        )
+        print(f"[Scenario 1 - Human Decision] status={s1_final['status']}, approval={s1_final['approval_status']}", flush=True)
 
-            # 2. Conflicting Attendance Circulars (expected PENDING_HUMAN_APPROVAL -> Staff Approve)
-            t_att = _post_json(
-                client,
-                f"{api_url}/api/v1/enquiries",
-                {
-                    "requester_name": "Aarav Sharma",
-                    "requester_email": settings.test_inbox_email or "aarav.sharma@example.edu",
-                    "student_program": "B.Tech (UG)",
-                    "question": "I am an undergraduate student in a laboratory-intensive course and my attendance is 67% due to hospitalization. Can I get medical condonation to write the end-semester exam?",
-                    "source_channel": "live_demo",
-                },
+        # Scenario 2: Library Rules -> EDITED & REVALIDATED
+        s2 = orch.submit_enquiry(
+            EnquirySubmission(
+                requester_name="Riya Verma",
+                requester_email=settings.test_inbox_email or "riya.verma@example.edu",
+                student_program="M.Tech (PG)",
+                question="How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?",
+                is_demo=True,
+                source_channel="live_demo",
             )
-            print(
-                f"[Scenario 2 - Attendance Conflict] status={t_att['status']}, "
-                f"conflicts={len(t_att['conflicts'])}, a2a_task={t_att['specialist_assessment'].get('a2a_task_id')}",
-                flush=True,
+        )
+        print(f"[Scenario 2 - Library] id={s2['enquiry_id']}, status={s2['status']}, citations={len(s2.get('citations', []))}", flush=True)
+        edited_lib = (
+            s2.get("draft_answer", "")
+            + "\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO "
+            "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library]."
+        )
+        s2_final = orch.submit_human_decision(
+            s2["enquiry_id"],
+            HumanReviewDecision(
+                action="EDITED",
+                reviewer_name="Chief Librarian",
+                reviewer_notes="Added remote digital library note and revalidated.",
+                edited_response=edited_lib,
+            ),
+        )
+        print(f"[Scenario 2 - Human Decision] status={s2_final['status']}, approval={s2_final['approval_status']}", flush=True)
+
+        # Scenario 3: Missing Evidence -> REJECTED (NOT_SENT_REJECTED)
+        s3 = orch.submit_enquiry(
+            EnquirySubmission(
+                requester_name="Kabir Mehta",
+                requester_email=settings.test_inbox_email or "kabir.mehta@example.edu",
+                student_program="B.Tech (UG)",
+                question="Can I get a refund on my campus motorcycle parking permit and overnight drone lab access?",
+                is_demo=True,
+                source_channel="live_demo",
             )
+        )
+        print(f"[Scenario 3 - Missing Evidence] id={s3['enquiry_id']}, sufficient={s3.get('evidence_sufficient')}", flush=True)
+        s3_final = orch.submit_human_decision(
+            s3["enquiry_id"],
+            HumanReviewDecision(
+                action="REJECTED",
+                reviewer_name="Dr. Meera Nair (Academic Affairs)",
+                reviewer_notes="Out of policy scope; redirected to Campus Security & Drone Lab Coordinator.",
+            ),
+        )
+        print(f"[Scenario 3 - Human Decision] status={s3_final['status']}, delivery={s3_final.get('delivery_result', {}).get('smtp_status')}", flush=True)
 
-            # Staff approves Scenario 2
-            t_att_dec = t_att
-            if t_att["status"] == "PENDING_HUMAN_APPROVAL":
-                t_att_dec = _post_json(
-                    client,
-                    f"{api_url}/api/v1/tickets/{t_att['ticket_id']}/decision",
-                    {
-                        "decision": "approve",
-                        "reviewer_name": "Dr. Meera Nair (Academic Affairs)",
-                        "reviewer_notes": "Verified hospital discharge summary; approved under transitional Academic Senate review.",
-                        "edited_response": t_att["draft_response"],
-                    },
-                )
-                print(f"[Scenario 2 - Staff Decision] status={t_att_dec['status']}", flush=True)
-
-            # 3. Missing Evidence Query (expected PENDING_HUMAN_APPROVAL -> Staff Reject)
-            t_miss = _post_json(
-                client,
-                f"{api_url}/api/v1/enquiries",
-                {
-                    "requester_name": "Kabir Mehta",
-                    "requester_email": settings.test_inbox_email or "kabir.mehta@example.edu",
-                    "student_program": "B.Tech (UG)",
-                    "question": "Can I get a refund on my campus motorcycle parking permit and request overnight drone lab access?",
-                    "source_channel": "live_demo",
-                },
-            )
-            print(
-                f"[Scenario 3 - Missing Evidence] status={t_miss['status']}, "
-                f"missing_evidence={t_miss['missing_evidence']}",
-                flush=True,
-            )
-
-            t_miss_dec = t_miss
-            if t_miss["status"] == "PENDING_HUMAN_APPROVAL":
-                t_miss_dec = _post_json(
-                    client,
-                    f"{api_url}/api/v1/tickets/{t_miss['ticket_id']}/decision",
-                    {
-                        "decision": "reject",
-                        "reviewer_name": "Dr. Meera Nair (Academic Affairs)",
-                        "reviewer_notes": "Outside Academic/Library/Finance policy scope; student advised to contact Campus Security & Drone Lab Coordinator.",
-                    },
-                )
-                print(f"[Scenario 3 - Staff Decision] status={t_miss_dec['status']}", flush=True)
-
-            # Fetch audit logs
-            audit = client.get(f"{api_url}/api/v1/audit-logs").json()
+        replay_1 = orch.db.get_replay_steps(s1["enquiry_id"])
+        flights = orch.db.list_flight_records(limit=10)
+        a2a_logs = orch.db.list_a2a_logs(limit=10)
+        vault = orch.db.list_unanswered(limit=10)
+        ledger = orch.db.list_audit_ledger(limit=20)
 
         (evidence_dir / "rag_and_a2a_sample.json").write_text(
             json.dumps(
                 {
-                    "routine_library_ticket": t_lib,
-                    "conflicting_attendance_ticket": t_att_dec,
-                    "missing_evidence_ticket": t_miss_dec,
+                    "attendance_conflict_case": s1_final,
+                    "library_edited_case": s2_final,
+                    "missing_evidence_rejected_case": s3_final,
+                    "decision_replay_steps": replay_1,
+                    "a2a_communication_logs": a2a_logs,
                 },
                 indent=2,
+                default=str,
             ),
             encoding="utf-8",
         )
         (evidence_dir / "hitl_decisions.json").write_text(
             json.dumps(
                 {
-                    "approved_ticket": {
-                        "ticket_id": t_att_dec["ticket_id"],
-                        "status": t_att_dec["status"],
-                        "human_decision": t_att_dec["human_decision"],
-                        "human_reviewer": t_att_dec["human_reviewer"],
-                        "human_decision_notes": t_att_dec["human_decision_notes"],
-                        "conflicts": t_att_dec["conflicts"],
-                        "citations": t_att_dec["citations"],
+                    "approved_case": {
+                        "enquiry_id": s1_final["enquiry_id"],
+                        "approval_status": s1_final.get("approval_status"),
+                        "conflict_clauses": s1_final.get("conflict_clauses"),
+                        "citations": s1_final.get("citations"),
                     },
-                    "rejected_ticket": {
-                        "ticket_id": t_miss_dec["ticket_id"],
-                        "status": t_miss_dec["status"],
-                        "human_decision": t_miss_dec["human_decision"],
-                        "human_reviewer": t_miss_dec["human_reviewer"],
-                        "human_decision_notes": t_miss_dec["human_decision_notes"],
-                        "missing_evidence": t_miss_dec["missing_evidence"],
+                    "edited_revalidated_case": {
+                        "enquiry_id": s2_final["enquiry_id"],
+                        "approval_status": s2_final.get("approval_status"),
+                        "claim_verifications": s2_final.get("claim_verifications"),
                     },
-                    "recent_audit_logs": audit[:12],
+                    "rejected_case": {
+                        "enquiry_id": s3_final["enquiry_id"],
+                        "approval_status": s3_final.get("approval_status"),
+                        "delivery_result": s3_final.get("delivery_result"),
+                    },
+                    "unanswered_vault": vault,
+                    "flight_recorder_sample": flights[:4],
+                    "audit_ledger_sample": ledger[:10],
                 },
                 indent=2,
+                default=str,
             ),
             encoding="utf-8",
         )
-        print("Saved live evidence to evidence/rag_and_a2a_sample.json and evidence/hitl_decisions.json")
+        print("Saved CAMPUSOS evidence artifacts to evidence/", flush=True)
     finally:
-        api_proc.terminate()
         a2a_proc.terminate()
-        api_proc.wait(timeout=5)
         a2a_proc.wait(timeout=5)
 
 
