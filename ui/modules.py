@@ -64,7 +64,7 @@ def _check_n8n_health(settings: Settings) -> tuple[bool, str]:
 
 
 def _run_enquiry(orch: CampusWorkflowOrchestrator, payload: EnquirySubmission) -> dict[str, Any]:
-    with st.spinner("Executing CAMPUSOS pipeline: Classify -> RAG -> CrewAI Analyst -> A2A Specialist -> Quality Reviewer..."):
+    with st.spinner("Executing Campus Helpdesk pipeline: Classify -> RAG -> CrewAI Analyst -> A2A Specialist -> Quality Reviewer..."):
         return orch.submit_enquiry(payload)
 
 
@@ -168,7 +168,7 @@ def render_student_enquiries(orch: CampusWorkflowOrchestrator, settings: Setting
             value=st.session_state.get("student_q_input", ""),
             height=100,
         )
-        submitted = st.form_submit_button("Submit to CAMPUSOS", type="primary")
+        submitted = st.form_submit_button("Submit Enquiry", type="primary")
 
     if submitted:
         if len(question.strip()) < 5:

@@ -56,7 +56,7 @@ def build_enquiry_analyst_agent(llm: Any | None = None) -> Agent:
             "clear specialist handoff notes."
         ),
         backstory=(
-            "You are CAMPUSOS Agent 1 (Student Enquiry Analyst). You never invent rules not present "
+            "You are Agent 1 (Student Enquiry Analyst) for the Campus Helpdesk Assistant. You never invent rules not present "
             "in retrieved campus documents. When revising after reviewer or staff feedback, you "
             "address every requested correction explicitly."
         ),
@@ -75,7 +75,7 @@ def build_quality_reviewer_agent(llm: Any | None = None) -> Agent:
             "findings, and decide REQUEST_REVISION, ESCALATE_TO_HUMAN, or APPROVE_FOR_HUMAN_REVIEW."
         ),
         backstory=(
-            "You are CAMPUSOS Agent 3 (Policy Compliance and Response Quality Reviewer). You guard "
+            "You are Agent 3 (Policy Compliance and Response Quality Reviewer) for the Campus Helpdesk Assistant. You guard "
             "against unsupported claims, silent conflict resolution, or missing citations."
         ),
         llm=llm or get_crewai_llm(),
@@ -102,7 +102,7 @@ def run_enquiry_analyst(
             EnquiryAnalysisOutput(
                 draft_answer=(
                     f"Dear {requester_name},\n\n"
-                    "Thank you for contacting CAMPUSOS. We could not locate sufficient authoritative "
+                    "Thank you for contacting the Campus Helpdesk Assistant. We could not locate sufficient authoritative "
                     "policy documentation covering your enquiry in the current knowledge base. "
                     f"({insufficiency_reason or 'No matching policy clauses found.'})\n\n"
                     "Your enquiry has been logged in the Unanswered Questions Vault and escalated to "

@@ -40,13 +40,13 @@ logging.basicConfig(level=logging.INFO)
 
 def build_agent_card(base_url: str) -> AgentCard:
     return AgentCard(
-        name="CAMPUSOS Policy Specialist Agent",
+        name="Campus Helpdesk Policy Specialist Agent",
         description=(
             "Separate-process A2A specialist that inspects policy versions, publication/effective dates, "
             "and numeric/eligibility clauses to detect circular conflicts and missing evidence."
         ),
         version="2.0.0",
-        provider=AgentProvider(organization="CAMPUSOS – Intelligent Campus Operations", url=base_url),
+        provider=AgentProvider(organization="Campus Helpdesk Assistant", url=base_url),
         supported_interfaces=[
             AgentInterface(
                 url=base_url.rstrip("/") + "/",
@@ -79,7 +79,7 @@ def create_a2a_app(settings: Settings | None = None, llm: Any | None = None) -> 
         task_store=InMemoryTaskStore(),
         agent_card=card,
     )
-    app = FastAPI(title="CAMPUSOS A2A Policy Specialist Server", version="2.0.0")
+    app = FastAPI(title="Campus Helpdesk A2A Policy Specialist Server", version="2.0.0")
 
     add_a2a_routes_to_fastapi(
         app,
@@ -95,7 +95,7 @@ def create_a2a_app(settings: Settings | None = None, llm: Any | None = None) -> 
     async def health() -> dict[str, Any]:
         return {
             "status": "ok",
-            "service": "campusos-a2a-specialist",
+            "service": "campus-helpdesk-a2a-specialist",
             "agent_name": card.name,
             "port": cfg.a2a_specialist_port,
             "url": base_url,

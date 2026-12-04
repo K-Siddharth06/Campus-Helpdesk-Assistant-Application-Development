@@ -23,7 +23,7 @@
     </style>
   </defs>
   <rect class="bg" width="1280" height="920"/>
-  <text class="h1" x="640" y="38" text-anchor="middle">CAMPUSOS – Intelligent Campus Operations: 11-Step Multi-Agent + A2A + HITL + n8n Flow</text>
+  <text class="h1" x="640" y="38" text-anchor="middle">Campus Helpdesk Assistant: 11-Step Multi-Agent + A2A + HITL + n8n Flow</text>
 
   <!-- Step 01-03 -->
   <rect class="node" x="40" y="70" width="230" height="74"/>

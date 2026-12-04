@@ -158,7 +158,7 @@ uvicorn.run(app, host="127.0.0.1", port={port}, log_level="warning")
         assert healthy, "A2A subprocess failed to start"
 
         card = httpx.get(f"{base_url}/.well-known/agent-card.json", timeout=3.0).json()
-        assert card["name"] == "CAMPUSOS Policy Specialist Agent"
+        assert card["name"] == "Campus Helpdesk Policy Specialist Agent"
 
         cfg = Settings(a2a_log_path=str(tmp_path / "a2a.jsonl"))
         findings, _ = consult_policy_specialist(

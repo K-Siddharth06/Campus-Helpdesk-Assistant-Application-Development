@@ -16,7 +16,7 @@ from crewai import Agent, Crew, Process, Task  # noqa: E402
 
 def build_policy_specialist_agent(llm: Any | None = None) -> Agent:
     return Agent(
-        role="CAMPUSOS Policy Specialist & Conflict Auditor",
+        role="Campus Helpdesk Policy Specialist & Conflict Auditor",
         goal=(
             "Inspect retrieved campus policy passages across document versions, publication "
             "dates, effective dates, and numeric/eligibility clauses; detect conflicts between "

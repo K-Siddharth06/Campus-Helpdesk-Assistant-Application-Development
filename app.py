@@ -1,4 +1,4 @@
-"""CAMPUSOS – Intelligent Campus Operations (12-Module Yellow-and-Black Streamlit App)."""
+"""Campus Helpdesk Assistant (12-Module Yellow-and-Black Streamlit App)."""
 
 from __future__ import annotations
 
@@ -31,8 +31,8 @@ from ui.theme import inject_campusos_theme  # noqa: E402
 
 
 st.set_page_config(
-    page_title="CAMPUSOS – Intelligent Campus Operations",
-    page_icon="⚡",
+    page_title="Campus Helpdesk Assistant",
+    page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -66,8 +66,8 @@ MODULES = [
 with st.sidebar:
     st.markdown(
         '<div style="padding:8px 4px 12px 4px;">'
-        '<span style="color:#FFD600;font-size:1.35rem;font-weight:900;letter-spacing:0.06em;">⚡ CAMPUSOS</span><br/>'
-        '<span style="color:#A1A1AA;font-size:0.78rem;">Intelligent Campus Operations</span>'
+        '<span style="color:#FFD600;font-size:1.15rem;font-weight:900;letter-spacing:0.04em;">🎓 Campus Helpdesk Assistant</span><br/>'
+        '<span style="color:#A1A1AA;font-size:0.78rem;">Multi-Agent Policy Operations</span>'
         "</div>",
         unsafe_allow_html=True,
     )

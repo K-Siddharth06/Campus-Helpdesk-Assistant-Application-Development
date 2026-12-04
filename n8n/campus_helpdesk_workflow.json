@@ -1,5 +1,5 @@
 {
-  "name": "CAMPUSOS – Human-Approved Email Delivery & Audit Workflow",
+  "name": "Campus Helpdesk Assistant – Human-Approved Email Delivery & Audit Workflow",
   "nodes": [
     {
       "parameters": {
@@ -9,7 +9,7 @@
         "options": {}
       },
       "id": "campusos-webhook-deliver",
-      "name": "Webhook: CAMPUSOS Delivery Trigger",
+      "name": "Webhook: Helpdesk Delivery Trigger",
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2,
       "position": [
@@ -20,7 +20,7 @@
     },
     {
       "parameters": {
-        "jsCode": "const raw = $input.first().json;\nconst b = raw.body ? raw.body : raw;\nreturn [{\n  json: {\n    enquiry_id: b.enquiry_id || '',\n    requester_name: b.requester_name || 'Student',\n    requester_email: b.requester_email || '',\n    from_email: b.from_email || 'campusos@example.edu',\n    category: b.category || 'General',\n    question: b.question || '',\n    approval_status: String(b.approval_status || '').toUpperCase(),\n    human_approved: Boolean(b.human_approved),\n    human_reviewer: b.human_reviewer || 'Campus Staff',\n    human_notes: b.human_notes || '',\n    final_response: b.final_response || '',\n    citations: Array.isArray(b.citations) ? b.citations : [],\n    conflicts_detected: Boolean(b.conflicts_detected),\n    idempotency_key: b.idempotency_key || '',\n    subject: b.subject || ('[CAMPUSOS #' + (b.enquiry_id || 'UNKNOWN') + '] Response to Your Campus Enquiry')\n  }\n}];"
+        "jsCode": "const raw = $input.first().json;\nconst b = raw.body ? raw.body : raw;\nreturn [{\n  json: {\n    enquiry_id: b.enquiry_id || '',\n    requester_name: b.requester_name || 'Student',\n    requester_email: b.requester_email || '',\n    from_email: b.from_email || 'helpdesk@example.edu',\n    category: b.category || 'General',\n    question: b.question || '',\n    approval_status: String(b.approval_status || '').toUpperCase(),\n    human_approved: Boolean(b.human_approved),\n    human_reviewer: b.human_reviewer || 'Campus Staff',\n    human_notes: b.human_notes || '',\n    final_response: b.final_response || '',\n    citations: Array.isArray(b.citations) ? b.citations : [],\n    conflicts_detected: Boolean(b.conflicts_detected),\n    idempotency_key: b.idempotency_key || '',\n    subject: b.subject || ('[Campus Helpdesk #' + (b.enquiry_id || 'UNKNOWN') + '] Response to Your Campus Enquiry')\n  }\n}];"
       },
       "id": "campusos-normalize",
       "name": "Code: Normalize Delivery Payload",
@@ -125,7 +125,7 @@
       "credentials": {
         "smtp": {
           "id": "CONFIGURE_SMTP_CREDENTIAL_IN_N8N",
-          "name": "CAMPUSOS SMTP"
+          "name": "Campus Helpdesk SMTP"
         }
       }
     },
@@ -163,7 +163,7 @@
     }
   ],
   "connections": {
-    "Webhook: CAMPUSOS Delivery Trigger": {
+    "Webhook: Helpdesk Delivery Trigger": {
       "main": [
         [
           {

@@ -1,7 +1,7 @@
 {
   "attendance_conflict_case": {
-    "enquiry_id": "ENQ-D97DECAB",
-    "created_at": "2026-12-04T08:25:13.035320+00:00",
+    "enquiry_id": "ENQ-45211627",
+    "created_at": "2026-12-04T09:38:14.218121+00:00",
     "requester_name": "Aarav Sharma",
     "requester_email": "aarav.sharma@example.edu",
     "student_program": "B.Tech (UG)",
@@ -102,105 +102,102 @@
     "insufficiency_reason": "",
     "revision_count": 0,
     "revision_instructions": "Verified medical certificate; approved transitional condonation review.",
-    "draft_answer": "Dear Aarav Sharma,\n\nWe understand that you are concerned about your 72% attendance due to hospitalization. Depending on your admission cohort and the applicable attendance framework, your situation is handled under two different policies, requiring staff confirmation:\n\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. Furthermore, transitional applicability to cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74% band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\n\nBecause your attendance (72%) falls into the borderline/medical condonation band depending on your admission cohort's transitional status, your case must be formally escalated to the Academic Affairs staff and Dean of Academics for determination.\n\nBest regards,\nCAMPUSOS Agent 1 (Student Enquiry Analyst)",
+    "draft_answer": "Dear Aarav Sharma,\n\nThank you for reaching out to the Campus Helpdesk. Regarding your query about writing your end-semester exams with 72% attendance due to hospitalization, your eligibility depends on the applicable attendance policy framework for your admission cohort:\n\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. However, transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With the approval of the Dean of Academics and certification from the Campus Medical Officer, students in this band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\n\nBecause your attendance (72%) falls squarely into the 65%\u201374% medical condonation band under the 2025 policy [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)] but touches upon the strict debarment rules and transitional review of the 2026 framework [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance], your case requires formal escalation and staff confirmation.\n\nBest regards,\nCampus Helpdesk Assistant",
     "key_points": [
-      "Your attendance is at 72% due to hospitalization.",
-      "Under the 2026 policy, attendance below 75% is strictly debarred, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination under transitional review.",
-      "Under the 2025 policy, students in the 65%-74% band due to hospitalization may apply for medical condonation within 7 working days of resuming classes to write exams with Dean of Academics approval and Campus Medical Officer certification."
+      "Aarav Sharma has 72% attendance due to hospitalization.",
+      "Under the 2026 policy, attendance below 75% is strictly debarred, but borderline cases between 65% and 74% are subject to transitional review and must be escalated to Academic Affairs.",
+      "Under the 2025 policy, the 65%-74% band allows students to apply for medical condonation within 7 working days, requiring Dean of Academics approval and Campus Medical Officer certification to write exams."
     ],
-    "specialist_handoff_notes": "Please escalate Aarav Sharma's case (72% attendance due to hospitalization) to Academic Affairs staff and the Dean of Academics to verify transitional cohort applicability and process potential medical condonation.",
+    "specialist_handoff_notes": "Please review student Aarav Sharma's admission cohort details to determine whether the Attendance_Policy_2025.pdf (medical condonation band 65%-74% with Dean/Medical Officer approval) or Attendance_Policy_2026.pdf (strict debarment below 75% with mandatory escalation for 65%-74% borderline cases under Academic Senate review) applies.",
     "analyst_confidence": 0.95,
     "specialist_findings": {
-      "a2a_task_id": "9f31b4fb-1953-4429-8463-981dbbe7643e",
-      "a2a_context_id": "b48bb318-f98a-4345-b1f6-92a4f3ab3265",
+      "a2a_task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+      "a2a_context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
       "a2a_status": "OK",
-      "summary": "Aarav Sharma has 72% attendance due to hospitalization. A direct conflict exists between the Attendance_Policy_2025.pdf (which permits medical condonation for attendance between 65% and 74% with Dean approval and CMO certification) and Attendance_Policy_2026.pdf (which strictly debars students with less than 75% attendance and restricts medical condonation to the 75%-79% band for 80%-threshold courses). Because transitional applicability for cohorts admitted under the 2025 policy is currently under Academic Senate review, this constitutes an unresolved policy conflict requiring formal staff escalation.",
+      "summary": "An audit of the student's query regarding 72% attendance due to hospitalization reveals a direct conflict between the 2025 and 2026 attendance policy frameworks. Under Attendance_Policy_2025.pdf (Section 1.2), a 72% attendance rate due to hospitalization falls directly into the medical condonation band (65% to 74%), permitting students to write exams with proper approval. Conversely, Attendance_Policy_2026.pdf (Section 1.1 and 1.2) raises the baseline requirement and institutes strict debarment below 75%, allowing medical condonation only between 75% and 79% for 80%-threshold courses, while noting that transitional applicability for 2025 cohorts is under Academic Senate review. Because the student's admission cohort is unspecified and policy rules diverge between versions, an unresolved conflict exists requiring human staff escalation.",
       "applicable_clauses": [
-        "Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses; transitional applicability for 2025 cohorts is under Academic Senate review [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
-        "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and be permitted to write exams with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]"
+        "Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses, with transitional applicability under Academic Senate review and borderline cases between 65% and 74% escalated for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
+        "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and are permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]"
       ],
       "conflicts_detected": true,
       "conflict_clauses": [
         {
           "conflict_id": "CONF-1",
-          "topic": "Medical Condonation and Exam Eligibility for Attendance Between 65% and 74%",
+          "topic": "Medical Condonation Eligibility for Attendance Between 65% and 74%",
           "severity": "high",
           "doc_a": "Attendance_Policy_2025.pdf",
           "doc_a_version": "2025.1",
           "doc_a_effective_date": "2025-07-01",
-          "clause_a": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and be permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification.",
+          "clause_a": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and are permitted to write exams with approval.",
           "doc_b": "Attendance_Policy_2026.pdf",
           "doc_b_version": "2026.1",
           "doc_b_effective_date": "2026-08-01",
-          "clause_b": "Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses. Borderline cases between 65% and 74% must be escalated for formal determination.",
+          "clause_b": "Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses.",
           "authoritative_status": "UNRESOLVED_CONFLICT",
-          "explanation": "The 2025 policy allows medical condonation and exam eligibility for students with 65%-74% attendance, whereas the 2026 policy strictly debars students below 75% and restricts medical condonation to 75%-79%. The transitional status for existing cohorts remains under Academic Senate review, creating an active conflict for students sitting at 72% attendance."
+          "explanation": "The 2025 policy explicitly allows medical condonation for attendance between 65% and 74% due to hospitalization, whereas the 2026 policy enforces strict debarment below 75% and limits medical condonation to the 75%\u201379% range, creating a direct conflict regarding examination eligibility for a student with 72% attendance."
         }
       ],
       "missing_evidence": false,
       "missing_evidence_reason": "",
       "requires_escalation": true,
       "escalation_reasons": [
-        "Unresolved policy conflict between Attendance_Policy_2025.pdf and Attendance_Policy_2026.pdf regarding medical condonation bands for attendance below 75%.",
-        "Transitional cohort applicability for students admitted under the 2025 policy is currently pending Academic Senate review.",
-        "Borderline cases between 65% and 74% require formal determination by Academic Affairs staff and the Dean of Academics."
+        "Unresolved conflict between the 2025 and 2026 attendance policy frameworks regarding medical condonation bands and debarment thresholds.",
+        "Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, requiring formal determination by Academic Affairs staff."
       ],
       "citations": [
         "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
         "[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]",
-        "[Source: Attendance_Policy_2026.pdf, Page 1, General]",
-        "[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]",
-        "[Source: Attendance_Policy_2025.pdf, Page 1, General]",
-        "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]"
+        "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]",
+        "[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]"
       ],
       "confidence": 0.95,
       "raw_exchange": {
         "protocol": "A2A (JSON-RPC)",
         "specialist_url": "http://127.0.0.1:8100",
         "agent_card": {
-          "name": "CAMPUSOS Policy Specialist Agent",
+          "name": "Campus Helpdesk Policy Specialist Agent",
           "version": "2.0.0",
           "skills": [
             "campusos-policy-conflict-audit"
           ]
         },
         "request": {
-          "message_id": "msg-0a81d1403c",
+          "message_id": "msg-c715fd75bb",
           "category": "Academic & Administrative",
           "chunks_sent": 6
         },
         "response": {
-          "task_id": "9f31b4fb-1953-4429-8463-981dbbe7643e",
-          "context_id": "b48bb318-f98a-4345-b1f6-92a4f3ab3265",
+          "task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+          "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
           "events_count": 1,
           "events": [
             {
               "task": {
-                "id": "9f31b4fb-1953-4429-8463-981dbbe7643e",
-                "context_id": "b48bb318-f98a-4345-b1f6-92a4f3ab3265",
+                "id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+                "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
                 "status": {
                   "state": "TASK_STATE_COMPLETED",
                   "message": {
-                    "message_id": "78aabeea-8d04-436d-904d-ecb2eb59bfd8",
-                    "context_id": "b48bb318-f98a-4345-b1f6-92a4f3ab3265",
-                    "task_id": "9f31b4fb-1953-4429-8463-981dbbe7643e",
+                    "message_id": "ae11b7e7-289a-4a1b-aaab-9606db5f297e",
+                    "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
+                    "task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
                     "role": "ROLE_AGENT",
                     "parts": [
                       {
-                        "text": "{\n  \"a2a_task_id\": \"9f31b4fb-1953-4429-8463-981dbbe7643e\",\n  \"a2a_context_id\": \"b48bb318-f98a-4345-b1f6-92a4f3ab3265\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"Aarav Sharma has 72% attendance due to hospitalization. A direct conflict exists between the Attendance_Policy_2025.pdf (which permits medical condonation for attendance between 65% and 74% with Dean approval and CMO certification) and Attendance_Policy_2026.pdf (which strictly debars students with less than 75% attendance and restricts medical condonation to the 75%-79% band for 80%-threshold courses). Because transitional applicability for cohorts admitted under the 2025 policy is currently under Academic Senate review, this constitutes an unresolved policy conflict requiring formal staff escalation.\",\n  \"applicable_clauses\": [\n    \"Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses; transitional applicability for 2025 cohorts is under Academic Senate review [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and be permitted to write exams with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\"\n  ],\n  \"conflicts_detected\": true,\n  \"conflict_clauses\": [\n    {\n      \"conflict_id\": \"CONF-1\",\n      \"topic\": \"Medical Condonation and Exam Eligibility for Attendance Between 65% and 74%\",\n      \"severity\": \"high\",\n      \"doc_a\": \"Attendance_Policy_2025.pdf\",\n      \"doc_a_version\": \"2025.1\",\n      \"doc_a_effective_date\": \"2025-07-01\",\n      \"clause_a\": \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and be permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification.\",\n      \"doc_b\": \"Attendance_Policy_2026.pdf\",\n      \"doc_b_version\": \"2026.1\",\n      \"doc_b_effective_date\": \"2026-08-01\",\n      \"clause_b\": \"Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses. Borderline cases between 65% and 74% must be escalated for formal determination.\",\n      \"authoritative_status\": \"UNRESOLVED_CONFLICT\",\n      \"explanation\": \"The 2025 policy allows medical condonation and exam eligibility for students with 65%-74% attendance, whereas the 2026 policy strictly debars students below 75% and restricts medical condonation to 75%-79%. The transitional status for existing cohorts remains under Academic Senate review, creating an active conflict for students sitting at 72% attendance.\"\n    }\n  ],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": true,\n  \"escalation_reasons\": [\n    \"Unresolved policy conflict between Attendance_Policy_2025.pdf and Attendance_Policy_2026.pdf regarding medical condonation bands for attendance below 75%.\",\n    \"Transitional cohort applicability for students admitted under the 2025 policy is currently pending Academic Senate review.\",\n    \"Borderline cases between 65% and 74% require formal determination by Academic Affairs staff and the Dean of Academics.\"\n  ],\n  \"citations\": [\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\",\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, General]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 1, General]\",\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]\"\n  ],\n  \"confidence\": 0.95,\n  \"raw_exchange\": {}\n}",
+                        "text": "{\n  \"a2a_task_id\": \"a02230d4-b510-4a75-9c9c-9b731de4408e\",\n  \"a2a_context_id\": \"6eab368f-52d7-4f58-b98e-caa64d63bfcd\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"An audit of the student's query regarding 72% attendance due to hospitalization reveals a direct conflict between the 2025 and 2026 attendance policy frameworks. Under Attendance_Policy_2025.pdf (Section 1.2), a 72% attendance rate due to hospitalization falls directly into the medical condonation band (65% to 74%), permitting students to write exams with proper approval. Conversely, Attendance_Policy_2026.pdf (Section 1.1 and 1.2) raises the baseline requirement and institutes strict debarment below 75%, allowing medical condonation only between 75% and 79% for 80%-threshold courses, while noting that transitional applicability for 2025 cohorts is under Academic Senate review. Because the student's admission cohort is unspecified and policy rules diverge between versions, an unresolved conflict exists requiring human staff escalation.\",\n  \"applicable_clauses\": [\n    \"Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses, with transitional applicability under Academic Senate review and borderline cases between 65% and 74% escalated for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and are permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\"\n  ],\n  \"conflicts_detected\": true,\n  \"conflict_clauses\": [\n    {\n      \"conflict_id\": \"CONF-1\",\n      \"topic\": \"Medical Condonation Eligibility for Attendance Between 65% and 74%\",\n      \"severity\": \"high\",\n      \"doc_a\": \"Attendance_Policy_2025.pdf\",\n      \"doc_a_version\": \"2025.1\",\n      \"doc_a_effective_date\": \"2025-07-01\",\n      \"clause_a\": \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and are permitted to write exams with approval.\",\n      \"doc_b\": \"Attendance_Policy_2026.pdf\",\n      \"doc_b_version\": \"2026.1\",\n      \"doc_b_effective_date\": \"2026-08-01\",\n      \"clause_b\": \"Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses.\",\n      \"authoritative_status\": \"UNRESOLVED_CONFLICT\",\n      \"explanation\": \"The 2025 policy explicitly allows medical condonation for attendance between 65% and 74% due to hospitalization, whereas the 2026 policy enforces strict debarment below 75% and limits medical condonation to the 75%\u201379% range, creating a direct conflict regarding examination eligibility for a student with 72% attendance.\"\n    }\n  ],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": true,\n  \"escalation_reasons\": [\n    \"Unresolved conflict between the 2025 and 2026 attendance policy frameworks regarding medical condonation bands and debarment thresholds.\",\n    \"Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, requiring formal determination by Academic Affairs staff.\"\n  ],\n  \"citations\": [\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\",\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]\"\n  ],\n  \"confidence\": 0.95,\n  \"raw_exchange\": {}\n}",
                         "media_type": "application/json"
                       }
                     ]
                   },
-                  "timestamp": "2026-12-04T08:25:23.017023Z"
+                  "timestamp": "2026-12-04T09:38:30.594100Z"
                 },
                 "artifacts": [
                   {
-                    "artifact_id": "e18f6fba-11c0-460b-8787-6915d587e34e",
+                    "artifact_id": "32ef2c3a-ee39-4011-9065-8db3f6f3298e",
                     "name": "specialist_findings.json",
                     "parts": [
                       {
-                        "text": "{\n  \"a2a_task_id\": \"9f31b4fb-1953-4429-8463-981dbbe7643e\",\n  \"a2a_context_id\": \"b48bb318-f98a-4345-b1f6-92a4f3ab3265\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"Aarav Sharma has 72% attendance due to hospitalization. A direct conflict exists between the Attendance_Policy_2025.pdf (which permits medical condonation for attendance between 65% and 74% with Dean approval and CMO certification) and Attendance_Policy_2026.pdf (which strictly debars students with less than 75% attendance and restricts medical condonation to the 75%-79% band for 80%-threshold courses). Because transitional applicability for cohorts admitted under the 2025 policy is currently under Academic Senate review, this constitutes an unresolved policy conflict requiring formal staff escalation.\",\n  \"applicable_clauses\": [\n    \"Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses; transitional applicability for 2025 cohorts is under Academic Senate review [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and be permitted to write exams with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\"\n  ],\n  \"conflicts_detected\": true,\n  \"conflict_clauses\": [\n    {\n      \"conflict_id\": \"CONF-1\",\n      \"topic\": \"Medical Condonation and Exam Eligibility for Attendance Between 65% and 74%\",\n      \"severity\": \"high\",\n      \"doc_a\": \"Attendance_Policy_2025.pdf\",\n      \"doc_a_version\": \"2025.1\",\n      \"doc_a_effective_date\": \"2025-07-01\",\n      \"clause_a\": \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and be permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification.\",\n      \"doc_b\": \"Attendance_Policy_2026.pdf\",\n      \"doc_b_version\": \"2026.1\",\n      \"doc_b_effective_date\": \"2026-08-01\",\n      \"clause_b\": \"Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses. Borderline cases between 65% and 74% must be escalated for formal determination.\",\n      \"authoritative_status\": \"UNRESOLVED_CONFLICT\",\n      \"explanation\": \"The 2025 policy allows medical condonation and exam eligibility for students with 65%-74% attendance, whereas the 2026 policy strictly debars students below 75% and restricts medical condonation to 75%-79%. The transitional status for existing cohorts remains under Academic Senate review, creating an active conflict for students sitting at 72% attendance.\"\n    }\n  ],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": true,\n  \"escalation_reasons\": [\n    \"Unresolved policy conflict between Attendance_Policy_2025.pdf and Attendance_Policy_2026.pdf regarding medical condonation bands for attendance below 75%.\",\n    \"Transitional cohort applicability for students admitted under the 2025 policy is currently pending Academic Senate review.\",\n    \"Borderline cases between 65% and 74% require formal determination by Academic Affairs staff and the Dean of Academics.\"\n  ],\n  \"citations\": [\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\",\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, General]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 1, General]\",\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]\"\n  ],\n  \"confidence\": 0.95,\n  \"raw_exchange\": {}\n}",
+                        "text": "{\n  \"a2a_task_id\": \"a02230d4-b510-4a75-9c9c-9b731de4408e\",\n  \"a2a_context_id\": \"6eab368f-52d7-4f58-b98e-caa64d63bfcd\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"An audit of the student's query regarding 72% attendance due to hospitalization reveals a direct conflict between the 2025 and 2026 attendance policy frameworks. Under Attendance_Policy_2025.pdf (Section 1.2), a 72% attendance rate due to hospitalization falls directly into the medical condonation band (65% to 74%), permitting students to write exams with proper approval. Conversely, Attendance_Policy_2026.pdf (Section 1.1 and 1.2) raises the baseline requirement and institutes strict debarment below 75%, allowing medical condonation only between 75% and 79% for 80%-threshold courses, while noting that transitional applicability for 2025 cohorts is under Academic Senate review. Because the student's admission cohort is unspecified and policy rules diverge between versions, an unresolved conflict exists requiring human staff escalation.\",\n  \"applicable_clauses\": [\n    \"Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses, with transitional applicability under Academic Senate review and borderline cases between 65% and 74% escalated for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and are permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\"\n  ],\n  \"conflicts_detected\": true,\n  \"conflict_clauses\": [\n    {\n      \"conflict_id\": \"CONF-1\",\n      \"topic\": \"Medical Condonation Eligibility for Attendance Between 65% and 74%\",\n      \"severity\": \"high\",\n      \"doc_a\": \"Attendance_Policy_2025.pdf\",\n      \"doc_a_version\": \"2025.1\",\n      \"doc_a_effective_date\": \"2025-07-01\",\n      \"clause_a\": \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and are permitted to write exams with approval.\",\n      \"doc_b\": \"Attendance_Policy_2026.pdf\",\n      \"doc_b_version\": \"2026.1\",\n      \"doc_b_effective_date\": \"2026-08-01\",\n      \"clause_b\": \"Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses.\",\n      \"authoritative_status\": \"UNRESOLVED_CONFLICT\",\n      \"explanation\": \"The 2025 policy explicitly allows medical condonation for attendance between 65% and 74% due to hospitalization, whereas the 2026 policy enforces strict debarment below 75% and limits medical condonation to the 75%\u201379% range, creating a direct conflict regarding examination eligibility for a student with 72% attendance.\"\n    }\n  ],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": true,\n  \"escalation_reasons\": [\n    \"Unresolved conflict between the 2025 and 2026 attendance policy frameworks regarding medical condonation bands and debarment thresholds.\",\n    \"Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, requiring formal determination by Academic Affairs staff.\"\n  ],\n  \"citations\": [\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\",\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]\"\n  ],\n  \"confidence\": 0.95,\n  \"raw_exchange\": {}\n}",
                         "media_type": "application/json"
                       }
                     ]
@@ -208,13 +205,13 @@
                 ],
                 "history": [
                   {
-                    "message_id": "msg-0a81d1403c",
-                    "context_id": "b48bb318-f98a-4345-b1f6-92a4f3ab3265",
-                    "task_id": "9f31b4fb-1953-4429-8463-981dbbe7643e",
+                    "message_id": "msg-c715fd75bb",
+                    "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
+                    "task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
                     "role": "ROLE_USER",
                     "parts": [
                       {
-                        "text": "{\"question\": \"I have 72% attendance due to hospitalization. Can I write my end-semester exams?\", \"category\": \"Academic & Administrative\", \"draft_answer\": \"Dear Aarav Sharma,\\n\\nWe understand that you are concerned about your 72% attendance due to hospitalization. Depending on your admission cohort and the applicable attendance framework, your situation is handled under two different policies, requiring staff confirmation:\\n\\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. Furthermore, transitional applicability to cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74% band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\\n\\nBecause your attendance (72%) falls into the borderline/medical condonation band depending on your admission cohort's transitional status, your case must be formally escalated to the Academic Affairs staff and Dean of Academics for determination.\\n\\nBest regards,\\nCAMPUSOS Agent 1 (Student Enquiry Analyst)\", \"chunks\": [{\"chunk_id\": \"Attendance_Policy_2026_p1_s2_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 1.2 Strict Debarment Below 75% Attendance\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Section 1.2 Strict Debarment Below 75% Attendance\\nUnder the revised 2026 attendance framework, students with less than 75% attendance are strictly\\ndebarred from writing end-semester examinations; medical condonation is only considered between\\n75% and 79% for 80%-threshold courses.\\nNote: Transitional applicability to cohorts admitted under Attendance_Policy_2025.pdf remains under\\nAcademic Senate review; borderline cases between 65% and 74% must be escalated to Academic\\nAffairs staff for formal determination.\", \"similarity\": 0.6562, \"keyword_coverage\": 0.4286}, {\"chunk_id\": \"Attendance_Policy_2025_p2_s0_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 2, \"section_heading\": \"Section 1.2 Medical Condonation Band (65% to 74%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.2 Medical Condonation Band (65% to 74%)\\nStudents whose attendance falls between 65% and 74% due to hospitalization or documented medical\\nillness may apply for attendance condonation within 7 working days of resuming classes.\\nWith Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74%\\nband are permitted to write end-semester examinations. Attendance below 65% is barred.\", \"similarity\": 0.554, \"keyword_coverage\": 0.7143}, {\"chunk_id\": \"Attendance_Policy_2026_p1_s0_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Revised Attendance & Examination Debarment Circular (AY\\n2026-27)\\nVersion: 2026.1 | Publication Date: 2026-07-20 | Effective Date: 2026-08-01 | Authority: Academic Council Standing\\nCommittee\", \"similarity\": 0.538, \"keyword_coverage\": 0.2857}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s1_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Minimum Semester Attendance (75%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.1 Minimum Semester Attendance (75%)\\nAll undergraduate and postgraduate students must maintain at least 75% attendance in each\\nregistered theory and laboratory course to appear in end-semester examinations.\\nApproved inter-collegiate sports or technical representation qualifies for Duty Leave up to 5\\ninstructional days per semester with Faculty Advisor endorsement.\", \"similarity\": 0.5255, \"keyword_coverage\": 0.4286}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s0_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Institute Academic Attendance Policy (2025 Edition)\\nVersion: 2025.1 | Publication Date: 2025-06-15 | Effective Date: 2025-07-01 | Authority: Office of Academic Affairs\", \"similarity\": 0.4912, \"keyword_coverage\": 0.2857}, {\"chunk_id\": \"Attendance_Policy_2026_p1_s1_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Mandatory 80% Attendance Requirement\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Section 1.1 Mandatory 80% Attendance Requirement\\nEffective Autumn Semester 2026, the minimum attendance requirement across all core engineering,\\nlaboratory, and studio courses is raised to 80%.\", \"similarity\": 0.4903, \"keyword_coverage\": 0.4286}]}",
+                        "text": "{\"question\": \"I have 72% attendance due to hospitalization. Can I write my end-semester exams?\", \"category\": \"Academic & Administrative\", \"draft_answer\": \"Dear Aarav Sharma,\\n\\nThank you for reaching out to the Campus Helpdesk. Regarding your query about writing your end-semester exams with 72% attendance due to hospitalization, your eligibility depends on the applicable attendance policy framework for your admission cohort:\\n\\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. However, transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With the approval of the Dean of Academics and certification from the Campus Medical Officer, students in this band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\\n\\nBecause your attendance (72%) falls squarely into the 65%\\u201374% medical condonation band under the 2025 policy [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)] but touches upon the strict debarment rules and transitional review of the 2026 framework [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance], your case requires formal escalation and staff confirmation.\\n\\nBest regards,\\nCampus Helpdesk Assistant\", \"chunks\": [{\"chunk_id\": \"Attendance_Policy_2026_p1_s2_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 1.2 Strict Debarment Below 75% Attendance\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Section 1.2 Strict Debarment Below 75% Attendance\\nUnder the revised 2026 attendance framework, students with less than 75% attendance are strictly\\ndebarred from writing end-semester examinations; medical condonation is only considered between\\n75% and 79% for 80%-threshold courses.\\nNote: Transitional applicability to cohorts admitted under Attendance_Policy_2025.pdf remains under\\nAcademic Senate review; borderline cases between 65% and 74% must be escalated to Academic\\nAffairs staff for formal determination.\", \"similarity\": 0.6562, \"keyword_coverage\": 0.4286}, {\"chunk_id\": \"Attendance_Policy_2025_p2_s0_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 2, \"section_heading\": \"Section 1.2 Medical Condonation Band (65% to 74%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.2 Medical Condonation Band (65% to 74%)\\nStudents whose attendance falls between 65% and 74% due to hospitalization or documented medical\\nillness may apply for attendance condonation within 7 working days of resuming classes.\\nWith Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74%\\nband are permitted to write end-semester examinations. Attendance below 65% is barred.\", \"similarity\": 0.554, \"keyword_coverage\": 0.7143}, {\"chunk_id\": \"Attendance_Policy_2026_p1_s0_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Revised Attendance & Examination Debarment Circular (AY\\n2026-27)\\nVersion: 2026.1 | Publication Date: 2026-07-20 | Effective Date: 2026-08-01 | Authority: Academic Council Standing\\nCommittee\", \"similarity\": 0.538, \"keyword_coverage\": 0.2857}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s1_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Minimum Semester Attendance (75%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.1 Minimum Semester Attendance (75%)\\nAll undergraduate and postgraduate students must maintain at least 75% attendance in each\\nregistered theory and laboratory course to appear in end-semester examinations.\\nApproved inter-collegiate sports or technical representation qualifies for Duty Leave up to 5\\ninstructional days per semester with Faculty Advisor endorsement.\", \"similarity\": 0.5255, \"keyword_coverage\": 0.4286}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s0_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Institute Academic Attendance Policy (2025 Edition)\\nVersion: 2025.1 | Publication Date: 2025-06-15 | Effective Date: 2025-07-01 | Authority: Office of Academic Affairs\", \"similarity\": 0.4912, \"keyword_coverage\": 0.2857}, {\"chunk_id\": \"Attendance_Policy_2026_p1_s1_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Mandatory 80% Attendance Requirement\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Section 1.1 Mandatory 80% Attendance Requirement\\nEffective Autumn Semester 2026, the minimum attendance requirement across all core engineering,\\nlaboratory, and studio courses is raised to 80%.\", \"similarity\": 0.4903, \"keyword_coverage\": 0.4286}]}",
                         "media_type": "application/json"
                       }
                     ]
@@ -231,18 +228,18 @@
     "conflict_clauses": [
       {
         "conflict_id": "CONF-1",
-        "topic": "Medical Condonation and Exam Eligibility for Attendance Between 65% and 74%",
+        "topic": "Medical Condonation Eligibility for Attendance Between 65% and 74%",
         "severity": "high",
         "doc_a": "Attendance_Policy_2025.pdf",
         "doc_a_version": "2025.1",
         "doc_a_effective_date": "2025-07-01",
-        "clause_a": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and be permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification.",
+        "clause_a": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and are permitted to write exams with approval.",
         "doc_b": "Attendance_Policy_2026.pdf",
         "doc_b_version": "2026.1",
         "doc_b_effective_date": "2026-08-01",
-        "clause_b": "Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses. Borderline cases between 65% and 74% must be escalated for formal determination.",
+        "clause_b": "Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses.",
         "authoritative_status": "UNRESOLVED_CONFLICT",
-        "explanation": "The 2025 policy allows medical condonation and exam eligibility for students with 65%-74% attendance, whereas the 2026 policy strictly debars students below 75% and restricts medical condonation to 75%-79%. The transitional status for existing cohorts remains under Academic Senate review, creating an active conflict for students sitting at 72% attendance."
+        "explanation": "The 2025 policy explicitly allows medical condonation for attendance between 65% and 74% due to hospitalization, whereas the 2026 policy enforces strict debarment below 75% and limits medical condonation to the 75%\u201379% range, creating a direct conflict regarding examination eligibility for a student with 72% attendance."
       }
     ],
     "reviewer_decision": "ESCALATE_TO_HUMAN",
@@ -252,46 +249,52 @@
         "status": "SUPPORTED",
         "citation": "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
         "evidence_snippet": "Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations; medical condonation is only considered between 75% and 79% for 80%-threshold courses.",
-        "notes": "Directly supported by retrieved text."
+        "notes": "Directly matches retrieved text."
       },
       {
-        "claim": "Transitional applicability to cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination.",
+        "claim": "Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination.",
         "status": "SUPPORTED",
         "citation": "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
         "evidence_snippet": "Note: Transitional applicability to cohorts admitted under Attendance_Policy_2025.pdf remains under Academic Senate review; borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination.",
-        "notes": "Directly supported by the note under Section 1.2 of the 2026 policy."
+        "notes": "Directly matches retrieved text."
       },
       {
         "claim": "Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes.",
         "status": "SUPPORTED",
         "citation": "[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]",
         "evidence_snippet": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes.",
-        "notes": "Directly supported by the 2025 policy text."
+        "notes": "Directly matches retrieved text."
       },
       {
-        "claim": "With Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74% band are permitted to write end-semester examinations.",
+        "claim": "With the approval of the Dean of Academics and certification from the Campus Medical Officer, students in this band are permitted to write end-semester examinations.",
         "status": "SUPPORTED",
         "citation": "[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]",
         "evidence_snippet": "With Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74% band are permitted to write end-semester examinations.",
-        "notes": "Directly supported by the 2025 policy text."
+        "notes": "Directly matches retrieved text."
+      },
+      {
+        "claim": "Because your attendance (72%) falls squarely into the 65%\u201374% medical condonation band under the 2025 policy but touches upon the strict debarment rules and transitional review of the 2026 framework, your case requires formal escalation and staff confirmation.",
+        "status": "SUPPORTED",
+        "citation": "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
+        "evidence_snippet": "Note: Transitional applicability to cohorts admitted under Attendance_Policy_2025.pdf remains under Academic Senate review; borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination.",
+        "notes": "Synthesizes the conflict correctly and aligns with the required escalation process."
       }
     ],
-    "factual_confidence": 0.98,
+    "factual_confidence": 0.95,
     "escalation_reasons": [
-      "Unresolved policy conflict between Attendance_Policy_2025.pdf and Attendance_Policy_2026.pdf regarding medical condonation bands for attendance below 75%.",
-      "Transitional cohort applicability for students admitted under the 2025 policy is currently pending Academic Senate review.",
-      "Borderline cases between 65% and 74% require formal determination by Academic Affairs staff and the Dean of Academics."
+      "Unresolved conflict between the 2025 and 2026 attendance policy frameworks regarding medical condonation bands and debarment thresholds.",
+      "Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, requiring formal determination by Academic Affairs staff."
     ],
-    "reviewer_summary": "All factual claims in the draft answer are fully supported by valid citations from the retrieved evidence. However, because an active and unresolved policy conflict exists between the 2025 and 2026 attendance frameworks regarding medical condonation for students with 72% attendance, and transitional applicability is under Academic Senate review, the case requires formal human escalation.",
+    "reviewer_summary": "All factual claims in the draft are fully supported by retrieved evidence and accurately cite the source documents. However, because the A2A Specialist identified an unresolved conflict between the 2025 and 2026 policy frameworks regarding the student's 72% attendance band, the case mandates human escalation in accordance with the decision rules.",
     "approval_status": "APPROVED",
     "human_action": "APPROVED",
     "human_reviewer": "Dr. Meera Nair (Academic Affairs)",
     "human_notes": "Verified medical certificate; approved transitional condonation review.",
-    "edited_response": "Dear Aarav Sharma,\n\nWe understand that you are concerned about your 72% attendance due to hospitalization. Depending on your admission cohort and the applicable attendance framework, your situation is handled under two different policies, requiring staff confirmation:\n\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. Furthermore, transitional applicability to cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74% band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\n\nBecause your attendance (72%) falls into the borderline/medical condonation band depending on your admission cohort's transitional status, your case must be formally escalated to the Academic Affairs staff and Dean of Academics for determination.\n\nBest regards,\nCAMPUSOS Agent 1 (Student Enquiry Analyst)",
-    "final_response": "Dear Aarav Sharma,\n\nWe understand that you are concerned about your 72% attendance due to hospitalization. Depending on your admission cohort and the applicable attendance framework, your situation is handled under two different policies, requiring staff confirmation:\n\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. Furthermore, transitional applicability to cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74% band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\n\nBecause your attendance (72%) falls into the borderline/medical condonation band depending on your admission cohort's transitional status, your case must be formally escalated to the Academic Affairs staff and Dean of Academics for determination.\n\nBest regards,\nCAMPUSOS Agent 1 (Student Enquiry Analyst)",
+    "edited_response": "Dear Aarav Sharma,\n\nThank you for reaching out to the Campus Helpdesk. Regarding your query about writing your end-semester exams with 72% attendance due to hospitalization, your eligibility depends on the applicable attendance policy framework for your admission cohort:\n\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. However, transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With the approval of the Dean of Academics and certification from the Campus Medical Officer, students in this band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\n\nBecause your attendance (72%) falls squarely into the 65%\u201374% medical condonation band under the 2025 policy [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)] but touches upon the strict debarment rules and transitional review of the 2026 framework [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance], your case requires formal escalation and staff confirmation.\n\nBest regards,\nCampus Helpdesk Assistant",
+    "final_response": "Dear Aarav Sharma,\n\nThank you for reaching out to the Campus Helpdesk. Regarding your query about writing your end-semester exams with 72% attendance due to hospitalization, your eligibility depends on the applicable attendance policy framework for your admission cohort:\n\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. However, transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With the approval of the Dean of Academics and certification from the Campus Medical Officer, students in this band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\n\nBecause your attendance (72%) falls squarely into the 65%\u201374% medical condonation band under the 2025 policy [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)] but touches upon the strict debarment rules and transitional review of the 2026 framework [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance], your case requires formal escalation and staff confirmation.\n\nBest regards,\nCampus Helpdesk Assistant",
     "delivery_result": {
       "skipped_duplicate": false,
-      "idempotency_key": "239bb48e7d840f43fe84e30beae7d0cbd0524747dc2788fba55d0c97cb0e25ae",
+      "idempotency_key": "c7692c4af8135658d01c610404476bc88fc7cbcc19f32cc87eb81eb4ad400ff2",
       "n8n_execution_id": "",
       "message_id": "",
       "smtp_status": "N8N_UNAVAILABLE",
@@ -301,20 +304,20 @@
     },
     "status": "APPROVED",
     "execution_events": [
-      "[2026-12-04T08:25:13.050326+00:00] 01 receive_enquiry",
-      "[2026-12-04T08:25:13.057320+00:00] 02 classify_enquiry -> Academic & Administrative",
-      "[2026-12-04T08:25:13.089324+00:00] 03 retrieve_evidence -> sufficient=True",
-      "[2026-12-04T08:25:16.962498+00:00] 04 invoke_enquiry_agent (3859ms)",
-      "[2026-12-04T08:25:23.045791+00:00] 05-06 contact_a2a_specialist -> OK (6056ms)",
-      "[2026-12-04T08:25:27.509463+00:00] 07-08 review_response -> ESCALATE_TO_HUMAN",
-      "[2026-12-04T08:25:27.530297+00:00] 09 human_approval_gate -> APPROVED by Dr. Meera Nair (Academic Affairs)",
-      "[2026-12-04T08:25:27.534754+00:00] finalise_response -> APPROVED",
-      "[2026-12-04T08:25:31.675888+00:00] 10-11 trigger_n8n -> Delivery not sent \u2013 n8n error"
+      "[2026-12-04T09:38:14.236121+00:00] 01 receive_enquiry",
+      "[2026-12-04T09:38:14.245121+00:00] 02 classify_enquiry -> Academic & Administrative",
+      "[2026-12-04T09:38:14.280121+00:00] 03 retrieve_evidence -> sufficient=True",
+      "[2026-12-04T09:38:18.338756+00:00] 04 invoke_enquiry_agent (4038ms)",
+      "[2026-12-04T09:38:30.632396+00:00] 05-06 contact_a2a_specialist -> OK (12259ms)",
+      "[2026-12-04T09:38:39.017258+00:00] 07-08 review_response -> ESCALATE_TO_HUMAN",
+      "[2026-12-04T09:38:39.047367+00:00] 09 human_approval_gate -> APPROVED by Dr. Meera Nair (Academic Affairs)",
+      "[2026-12-04T09:38:39.054366+00:00] finalise_response -> APPROVED",
+      "[2026-12-04T09:38:43.193735+00:00] 10-11 trigger_n8n -> Delivery not sent \u2013 n8n error"
     ]
   },
   "library_edited_case": {
-    "enquiry_id": "ENQ-453BE55A",
-    "created_at": "2026-12-04T08:25:31.690938+00:00",
+    "enquiry_id": "ENQ-531322DD",
+    "created_at": "2026-12-04T09:38:43.208404+00:00",
     "requester_name": "Riya Verma",
     "requester_email": "riya.verma@example.edu",
     "student_program": "M.Tech (PG)",
@@ -410,8 +413,7 @@
     ],
     "citations": [
       "[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]",
-      "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]",
-      "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library]"
+      "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]"
     ],
     "max_similarity": 0.7476,
     "keyword_coverage": 1.0,
@@ -419,19 +421,20 @@
     "insufficiency_reason": "",
     "revision_count": 0,
     "revision_instructions": "Added remote digital library note and revalidated.",
-    "draft_answer": "Dear Riya Verma,\n\nAs a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]. Please note that overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2].\n\nBest regards,\nCAMPUSOS Agent 1 (Student Enquiry Analyst)\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library].",
+    "draft_answer": "Dear Riya Verma,\n\nI hope you are doing well. Regarding your library enquiry as a postgraduate student, you may borrow up to 6 books simultaneously for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\n\nFor overdue general-circulation books, the fine is INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]. Additionally, up to 2 online renewals are permitted if no hold has been placed on the item [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\n\nPlease let us know if you need any further assistance.\n\nBest regards,\nCampus Helpdesk Assistant\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library].",
     "key_points": [
       "Postgraduate students can borrow up to 6 books simultaneously.",
-      "The standard loan period is 21 days.",
-      "Overdue general-circulation books incur a fine of INR 5 per day per volume."
+      "The standard loan period for postgraduate students is 21 days.",
+      "Overdue general-circulation books incur a fine of INR 5 per day per volume.",
+      "Up to 2 online renewals are allowed if no hold is placed."
     ],
-    "specialist_handoff_notes": "Enquiry resolved using Library Circulation Rules 2026. No conflicting policies or versions found regarding postgraduate book borrowing limits or fines.",
+    "specialist_handoff_notes": "All retrieved rules for postgraduate borrowing privileges and overdue fines are consistent across the provided library circulation documentation. No policy conflicts identified; standard handoff to A2A Policy Specialist for archival record.",
     "analyst_confidence": 1.0,
     "specialist_findings": {
-      "a2a_task_id": "af5deccd-3262-4cb5-b43d-fcc7433b16dd",
-      "a2a_context_id": "e16fbdaa-bf49-49a4-9f41-bae6928ef40e",
+      "a2a_task_id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
+      "a2a_context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
       "a2a_status": "OK",
-      "summary": "The student enquiry regarding postgraduate library borrowing limits, loan duration, and overdue fines is fully supported by the retrieved 2026 Library Circulation Rules without any detected inter-document conflicts or missing evidence.",
+      "summary": "The student enquiry regarding postgraduate library borrowing limits, loan duration, and overdue fines is fully addressed by the Library_Circulation_Rules_2026.pdf document. Postgraduate students can borrow up to 6 books for 21 days, with a general overdue fine of INR 5 per day per volume. No conflicts or missing evidence detected.",
       "applicable_clauses": [
         "Postgraduate students may borrow up to 6 books simultaneously for 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]",
         "Overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]"
@@ -451,49 +454,49 @@
         "protocol": "A2A (JSON-RPC)",
         "specialist_url": "http://127.0.0.1:8100",
         "agent_card": {
-          "name": "CAMPUSOS Policy Specialist Agent",
+          "name": "Campus Helpdesk Policy Specialist Agent",
           "version": "2.0.0",
           "skills": [
             "campusos-policy-conflict-audit"
           ]
         },
         "request": {
-          "message_id": "msg-911a85a7a7",
+          "message_id": "msg-50bf665c98",
           "category": "Library",
           "chunks_sent": 6
         },
         "response": {
-          "task_id": "af5deccd-3262-4cb5-b43d-fcc7433b16dd",
-          "context_id": "e16fbdaa-bf49-49a4-9f41-bae6928ef40e",
+          "task_id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
+          "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
           "events_count": 1,
           "events": [
             {
               "task": {
-                "id": "af5deccd-3262-4cb5-b43d-fcc7433b16dd",
-                "context_id": "e16fbdaa-bf49-49a4-9f41-bae6928ef40e",
+                "id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
+                "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
                 "status": {
                   "state": "TASK_STATE_COMPLETED",
                   "message": {
-                    "message_id": "115f4c1c-e3be-4bf2-994a-36926c80be21",
-                    "context_id": "e16fbdaa-bf49-49a4-9f41-bae6928ef40e",
-                    "task_id": "af5deccd-3262-4cb5-b43d-fcc7433b16dd",
+                    "message_id": "845c0187-43ce-48c0-ae37-8a73885ce766",
+                    "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
+                    "task_id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
                     "role": "ROLE_AGENT",
                     "parts": [
                       {
-                        "text": "{\n  \"a2a_task_id\": \"af5deccd-3262-4cb5-b43d-fcc7433b16dd\",\n  \"a2a_context_id\": \"e16fbdaa-bf49-49a4-9f41-bae6928ef40e\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"The student enquiry regarding postgraduate library borrowing limits, loan duration, and overdue fines is fully supported by the retrieved 2026 Library Circulation Rules without any detected inter-document conflicts or missing evidence.\",\n  \"applicable_clauses\": [\n    \"Postgraduate students may borrow up to 6 books simultaneously for 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"Overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"conflicts_detected\": false,\n  \"conflict_clauses\": [],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": false,\n  \"escalation_reasons\": [],\n  \"citations\": [\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"confidence\": 1.0,\n  \"raw_exchange\": {}\n}",
+                        "text": "{\n  \"a2a_task_id\": \"92f01edc-9d46-46b3-bb0b-fc5fc033afcc\",\n  \"a2a_context_id\": \"eb66a330-011d-4c3b-a3a4-0c14ae83d458\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"The student enquiry regarding postgraduate library borrowing limits, loan duration, and overdue fines is fully addressed by the Library_Circulation_Rules_2026.pdf document. Postgraduate students can borrow up to 6 books for 21 days, with a general overdue fine of INR 5 per day per volume. No conflicts or missing evidence detected.\",\n  \"applicable_clauses\": [\n    \"Postgraduate students may borrow up to 6 books simultaneously for 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"Overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"conflicts_detected\": false,\n  \"conflict_clauses\": [],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": false,\n  \"escalation_reasons\": [],\n  \"citations\": [\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"confidence\": 1.0,\n  \"raw_exchange\": {}\n}",
                         "media_type": "application/json"
                       }
                     ]
                   },
-                  "timestamp": "2026-12-04T08:25:37.964284Z"
+                  "timestamp": "2026-12-04T09:38:47.498485Z"
                 },
                 "artifacts": [
                   {
-                    "artifact_id": "00054c65-2e18-4b58-a95f-8e1b72eaaed8",
+                    "artifact_id": "9b0f46b0-71f0-4e61-89d4-80eac204b070",
                     "name": "specialist_findings.json",
                     "parts": [
                       {
-                        "text": "{\n  \"a2a_task_id\": \"af5deccd-3262-4cb5-b43d-fcc7433b16dd\",\n  \"a2a_context_id\": \"e16fbdaa-bf49-49a4-9f41-bae6928ef40e\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"The student enquiry regarding postgraduate library borrowing limits, loan duration, and overdue fines is fully supported by the retrieved 2026 Library Circulation Rules without any detected inter-document conflicts or missing evidence.\",\n  \"applicable_clauses\": [\n    \"Postgraduate students may borrow up to 6 books simultaneously for 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"Overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"conflicts_detected\": false,\n  \"conflict_clauses\": [],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": false,\n  \"escalation_reasons\": [],\n  \"citations\": [\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"confidence\": 1.0,\n  \"raw_exchange\": {}\n}",
+                        "text": "{\n  \"a2a_task_id\": \"92f01edc-9d46-46b3-bb0b-fc5fc033afcc\",\n  \"a2a_context_id\": \"eb66a330-011d-4c3b-a3a4-0c14ae83d458\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"The student enquiry regarding postgraduate library borrowing limits, loan duration, and overdue fines is fully addressed by the Library_Circulation_Rules_2026.pdf document. Postgraduate students can borrow up to 6 books for 21 days, with a general overdue fine of INR 5 per day per volume. No conflicts or missing evidence detected.\",\n  \"applicable_clauses\": [\n    \"Postgraduate students may borrow up to 6 books simultaneously for 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"Overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"conflicts_detected\": false,\n  \"conflict_clauses\": [],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": false,\n  \"escalation_reasons\": [],\n  \"citations\": [\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"confidence\": 1.0,\n  \"raw_exchange\": {}\n}",
                         "media_type": "application/json"
                       }
                     ]
@@ -501,13 +504,13 @@
                 ],
                 "history": [
                   {
-                    "message_id": "msg-911a85a7a7",
-                    "context_id": "e16fbdaa-bf49-49a4-9f41-bae6928ef40e",
-                    "task_id": "af5deccd-3262-4cb5-b43d-fcc7433b16dd",
+                    "message_id": "msg-50bf665c98",
+                    "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
+                    "task_id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
                     "role": "ROLE_USER",
                     "parts": [
                       {
-                        "text": "{\"question\": \"How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?\", \"category\": \"Library\", \"draft_answer\": \"Dear Riya Verma,\\n\\nAs a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]. Please note that overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2].\\n\\nBest regards,\\nCAMPUSOS Agent 1 (Student Enquiry Analyst)\", \"chunks\": [{\"chunk_id\": \"Library_Circulation_Rules_2026_p1_s1_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 4.1 Borrowing Privileges and Loan Periods\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Section 4.1 Borrowing Privileges and Loan Periods\\nUndergraduate students may borrow up to 4 books simultaneously for 14 days. Postgraduate students\\nand PhD scholars may borrow up to 6 books for 21 days.\\nUp to 2 online renewals are allowed if no hold is placed. Reference and reserve items are issued\\novernight only between 8:00 PM and 9:00 AM.\", \"similarity\": 0.7476, \"keyword_coverage\": 0.7}, {\"chunk_id\": \"Library_Circulation_Rules_2026_p2_s0_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 2, \"section_heading\": \"Section 4.2 Overdue Fines, Lost Books & Digital Library\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Section 4.2 Overdue Fines, Lost Books & Digital Library\\nOverdue general-circulation books incur a fine of INR 5 per day per volume. Overnight reserve items\\nreturned after 9:00 AM incur INR 25 per hour.\\nLost books must be replaced with the latest print edition plus a INR 250 processing fee. Off-campus\\naccess to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via SSO.\", \"similarity\": 0.6277, \"keyword_coverage\": 0.6}, {\"chunk_id\": \"Fees_and_Scholarships_2026_p1_s1_c0\", \"filename\": \"Fees_and_Scholarships_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 3.1 Semester Fee Deadlines and Late Penalty\", \"publication_date\": \"2026-06-10\", \"effective_date\": \"2026-06-15\", \"text\": \"Section 3.1 Semester Fee Deadlines and Late Penalty\\nTuition fees are due August 15 (Autumn) and January 15 (Spring). Late payments incur a penalty of\\nINR 500 per week up to 4 weeks, after which course registration is suspended.\\nException Notice (FIN/2026/09): Students with a verified pending government scholarship\\nacknowledgement uploaded to Accounts receive a temporary late-fee waiver through November 30,\\n2026.\", \"similarity\": 0.4905, \"keyword_coverage\": 0.2}, {\"chunk_id\": \"Fees_and_Scholarships_2026_p1_s0_c0\", \"filename\": \"Fees_and_Scholarships_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-06-10\", \"effective_date\": \"2026-06-15\", \"text\": \"Campus Finance, Tuition Deadlines & Scholarships Policy (2026)\\nVersion: 2026.1 | Publication Date: 2026-06-10 | Effective Date: 2026-06-15 | Authority: Office of Finance & Accounts\", \"similarity\": 0.4183, \"keyword_coverage\": 0.0}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s1_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Minimum Semester Attendance (75%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.1 Minimum Semester Attendance (75%)\\nAll undergraduate and postgraduate students must maintain at least 75% attendance in each\\nregistered theory and laboratory course to appear in end-semester examinations.\\nApproved inter-collegiate sports or technical representation qualifies for Duty Leave up to 5\\ninstructional days per semester with Faculty Advisor endorsement.\", \"similarity\": 0.4083, \"keyword_coverage\": 0.5}, {\"chunk_id\": \"Library_Circulation_Rules_2026_p1_s0_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Central Library Circulation, Fines & Digital Access Rules (2026)\\nVersion: 2026.1 | Publication Date: 2026-06-25 | Effective Date: 2026-07-01 | Authority: Chief Librarian\", \"similarity\": 0.398, \"keyword_coverage\": 0.2}]}",
+                        "text": "{\"question\": \"How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?\", \"category\": \"Library\", \"draft_answer\": \"Dear Riya Verma,\\n\\nI hope you are doing well. Regarding your library enquiry as a postgraduate student, you may borrow up to 6 books simultaneously for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\\n\\nFor overdue general-circulation books, the fine is INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]. Additionally, up to 2 online renewals are permitted if no hold has been placed on the item [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\\n\\nPlease let us know if you need any further assistance.\\n\\nBest regards,\\nCampus Helpdesk Assistant\", \"chunks\": [{\"chunk_id\": \"Library_Circulation_Rules_2026_p1_s1_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 4.1 Borrowing Privileges and Loan Periods\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Section 4.1 Borrowing Privileges and Loan Periods\\nUndergraduate students may borrow up to 4 books simultaneously for 14 days. Postgraduate students\\nand PhD scholars may borrow up to 6 books for 21 days.\\nUp to 2 online renewals are allowed if no hold is placed. Reference and reserve items are issued\\novernight only between 8:00 PM and 9:00 AM.\", \"similarity\": 0.7476, \"keyword_coverage\": 0.7}, {\"chunk_id\": \"Library_Circulation_Rules_2026_p2_s0_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 2, \"section_heading\": \"Section 4.2 Overdue Fines, Lost Books & Digital Library\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Section 4.2 Overdue Fines, Lost Books & Digital Library\\nOverdue general-circulation books incur a fine of INR 5 per day per volume. Overnight reserve items\\nreturned after 9:00 AM incur INR 25 per hour.\\nLost books must be replaced with the latest print edition plus a INR 250 processing fee. Off-campus\\naccess to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via SSO.\", \"similarity\": 0.6277, \"keyword_coverage\": 0.6}, {\"chunk_id\": \"Fees_and_Scholarships_2026_p1_s1_c0\", \"filename\": \"Fees_and_Scholarships_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 3.1 Semester Fee Deadlines and Late Penalty\", \"publication_date\": \"2026-06-10\", \"effective_date\": \"2026-06-15\", \"text\": \"Section 3.1 Semester Fee Deadlines and Late Penalty\\nTuition fees are due August 15 (Autumn) and January 15 (Spring). Late payments incur a penalty of\\nINR 500 per week up to 4 weeks, after which course registration is suspended.\\nException Notice (FIN/2026/09): Students with a verified pending government scholarship\\nacknowledgement uploaded to Accounts receive a temporary late-fee waiver through November 30,\\n2026.\", \"similarity\": 0.4905, \"keyword_coverage\": 0.2}, {\"chunk_id\": \"Fees_and_Scholarships_2026_p1_s0_c0\", \"filename\": \"Fees_and_Scholarships_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-06-10\", \"effective_date\": \"2026-06-15\", \"text\": \"Campus Finance, Tuition Deadlines & Scholarships Policy (2026)\\nVersion: 2026.1 | Publication Date: 2026-06-10 | Effective Date: 2026-06-15 | Authority: Office of Finance & Accounts\", \"similarity\": 0.4183, \"keyword_coverage\": 0.0}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s1_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Minimum Semester Attendance (75%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.1 Minimum Semester Attendance (75%)\\nAll undergraduate and postgraduate students must maintain at least 75% attendance in each\\nregistered theory and laboratory course to appear in end-semester examinations.\\nApproved inter-collegiate sports or technical representation qualifies for Duty Leave up to 5\\ninstructional days per semester with Faculty Advisor endorsement.\", \"similarity\": 0.4083, \"keyword_coverage\": 0.5}, {\"chunk_id\": \"Library_Circulation_Rules_2026_p1_s0_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Central Library Circulation, Fines & Digital Access Rules (2026)\\nVersion: 2026.1 | Publication Date: 2026-06-25 | Effective Date: 2026-07-01 | Authority: Chief Librarian\", \"similarity\": 0.398, \"keyword_coverage\": 0.2}]}",
                         "media_type": "application/json"
                       }
                     ]
@@ -525,39 +528,46 @@
     "reviewer_decision": "APPROVE_FOR_HUMAN_REVIEW",
     "claim_verifications": [
       {
-        "claim": "As a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days",
+        "claim": "Postgraduate students may borrow up to 6 books simultaneously for a loan period of 21 days.",
         "status": "SUPPORTED",
         "citation": "Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1",
         "evidence_snippet": "Postgraduate students and PhD scholars may borrow up to 6 books for 21 days.",
-        "notes": "Directly matches retrieved policy text."
+        "notes": "Directly supported by Section 4.1."
       },
       {
-        "claim": "overdue general-circulation books incur a fine of INR 5 per day per volume",
+        "claim": "For overdue general-circulation books, the fine is INR 5 per day per volume.",
         "status": "SUPPORTED",
         "citation": "Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2",
         "evidence_snippet": "Overdue general-circulation books incur a fine of INR 5 per day per volume.",
-        "notes": "Directly matches retrieved policy text."
+        "notes": "Directly supported by Section 4.2."
       },
       {
-        "claim": "Remote IEEE/Springer access is also available 24/7 via SSO",
+        "claim": "Up to 2 online renewals are permitted if no hold has been placed on the item.",
+        "status": "SUPPORTED",
+        "citation": "Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1",
+        "evidence_snippet": "Up to 2 online renewals are allowed if no hold is placed.",
+        "notes": "Directly supported by Section 4.1."
+      },
+      {
+        "claim": "Remote IEEE/Springer access is also available 24/7 via SSO.",
         "status": "SUPPORTED",
         "citation": "Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library",
         "evidence_snippet": "Off-campus access to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via SSO.",
-        "notes": "Directly matches retrieved policy text."
+        "notes": "Directly supported by Section 4.2."
       }
     ],
     "factual_confidence": 1.0,
     "escalation_reasons": [],
-    "reviewer_summary": "All claims regarding postgraduate book borrowing limits, loan periods, overdue fines, and digital library access are fully supported by the retrieved policy documents and include correct, verifiable citations.",
+    "reviewer_summary": "All claims made in the staff-edited response are fully supported by the retrieved policy evidence and properly cited. The response answers all parts of the user's query accurately.",
     "approval_status": "EDITED",
     "human_action": "EDITED",
     "human_reviewer": "Chief Librarian",
     "human_notes": "Added remote digital library note and revalidated.",
-    "edited_response": "Dear Riya Verma,\n\nAs a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]. Please note that overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2].\n\nBest regards,\nCAMPUSOS Agent 1 (Student Enquiry Analyst)\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library].",
-    "final_response": "Dear Riya Verma,\n\nAs a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]. Please note that overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2].\n\nBest regards,\nCAMPUSOS Agent 1 (Student Enquiry Analyst)\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library].",
+    "edited_response": "Dear Riya Verma,\n\nI hope you are doing well. Regarding your library enquiry as a postgraduate student, you may borrow up to 6 books simultaneously for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\n\nFor overdue general-circulation books, the fine is INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]. Additionally, up to 2 online renewals are permitted if no hold has been placed on the item [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\n\nPlease let us know if you need any further assistance.\n\nBest regards,\nCampus Helpdesk Assistant\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library].",
+    "final_response": "Dear Riya Verma,\n\nI hope you are doing well. Regarding your library enquiry as a postgraduate student, you may borrow up to 6 books simultaneously for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\n\nFor overdue general-circulation books, the fine is INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]. Additionally, up to 2 online renewals are permitted if no hold has been placed on the item [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\n\nPlease let us know if you need any further assistance.\n\nBest regards,\nCampus Helpdesk Assistant\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library].",
     "delivery_result": {
       "skipped_duplicate": false,
-      "idempotency_key": "6fb977aa008e06c934e95271fc912cd1e617d1e028fb8dff3b237e87b216ccfc",
+      "idempotency_key": "fd9fa6c004ac19ed2a079bbe17022b8f24c1ce86a7ebac88aefc81c48d535291",
       "n8n_execution_id": "",
       "message_id": "",
       "smtp_status": "N8N_UNAVAILABLE",
@@ -567,21 +577,21 @@
     },
     "status": "EDITED",
     "execution_events": [
-      "[2026-12-04T08:25:31.716251+00:00] 01 receive_enquiry",
-      "[2026-12-04T08:25:31.728705+00:00] 02 classify_enquiry -> Library",
-      "[2026-12-04T08:25:31.766695+00:00] 03 retrieve_evidence -> sufficient=True",
-      "[2026-12-04T08:25:36.004829+00:00] 04 invoke_enquiry_agent (4230ms)",
-      "[2026-12-04T08:25:37.989283+00:00] 05-06 contact_a2a_specialist -> OK (1965ms)",
-      "[2026-12-04T08:25:41.337447+00:00] 07-08 review_response -> APPROVE_FOR_HUMAN_REVIEW",
-      "[2026-12-04T08:25:41.363265+00:00] 09 human_approval_gate -> EDITED by Chief Librarian",
-      "[2026-12-04T08:25:46.372614+00:00] revalidate_edited_response (5003ms)",
-      "[2026-12-04T08:25:46.376710+00:00] finalise_response -> EDITED",
-      "[2026-12-04T08:25:50.499241+00:00] 10-11 trigger_n8n -> Delivery not sent \u2013 n8n error"
+      "[2026-12-04T09:38:43.236754+00:00] 01 receive_enquiry",
+      "[2026-12-04T09:38:43.245802+00:00] 02 classify_enquiry -> Library",
+      "[2026-12-04T09:38:43.283749+00:00] 03 retrieve_evidence -> sufficient=True",
+      "[2026-12-04T09:38:45.505962+00:00] 04 invoke_enquiry_agent (2204ms)",
+      "[2026-12-04T09:38:47.521980+00:00] 05-06 contact_a2a_specialist -> OK (1988ms)",
+      "[2026-12-04T09:38:58.150924+00:00] 07-08 review_response -> APPROVE_FOR_HUMAN_REVIEW",
+      "[2026-12-04T09:38:58.241436+00:00] 09 human_approval_gate -> EDITED by Chief Librarian",
+      "[2026-12-04T09:39:03.601017+00:00] revalidate_edited_response (5345ms)",
+      "[2026-12-04T09:39:03.613322+00:00] finalise_response -> EDITED",
+      "[2026-12-04T09:39:07.772663+00:00] 10-11 trigger_n8n -> Delivery not sent \u2013 n8n error"
     ]
   },
   "missing_evidence_rejected_case": {
-    "enquiry_id": "ENQ-9D507F16",
-    "created_at": "2026-12-04T08:25:50.508802+00:00",
+    "enquiry_id": "ENQ-55C89C0A",
+    "created_at": "2026-12-04T09:39:07.789766+00:00",
     "requester_name": "Kabir Mehta",
     "requester_email": "kabir.mehta@example.edu",
     "student_program": "B.Tech (UG)",
@@ -636,7 +646,7 @@
     "insufficiency_reason": "Insufficient documentary evidence: retrieved=2, max_similarity=0.40 (min 0.35), keyword_coverage=0.11 (min 0.15).",
     "revision_count": 0,
     "revision_instructions": "Out of policy scope; redirected to Campus Security & Drone Lab Coordinator.",
-    "draft_answer": "Dear Kabir Mehta,\n\nThank you for contacting CAMPUSOS. We could not locate sufficient authoritative policy documentation covering your enquiry in the current knowledge base. (Insufficient documentary evidence: retrieved=2, max_similarity=0.40 (min 0.35), keyword_coverage=0.11 (min 0.15).)\n\nYour enquiry has been logged in the Unanswered Questions Vault and escalated to Academic/Administrative staff for manual review.",
+    "draft_answer": "Dear Kabir Mehta,\n\nThank you for contacting the Campus Helpdesk Assistant. We could not locate sufficient authoritative policy documentation covering your enquiry in the current knowledge base. (Insufficient documentary evidence: retrieved=2, max_similarity=0.40 (min 0.35), keyword_coverage=0.11 (min 0.15).)\n\nYour enquiry has been logged in the Unanswered Questions Vault and escalated to Academic/Administrative staff for manual review.",
     "key_points": [
       "Insufficient documentary evidence in knowledge base",
       "Escalated to human staff"
@@ -692,38 +702,38 @@
     },
     "status": "REJECTED",
     "execution_events": [
-      "[2026-12-04T08:25:50.526983+00:00] 01 receive_enquiry",
-      "[2026-12-04T08:25:50.534984+00:00] 02 classify_enquiry -> Fees",
-      "[2026-12-04T08:25:50.571769+00:00] 03 retrieve_evidence -> sufficient=False",
-      "[2026-12-04T08:25:50.580766+00:00] 04 invoke_enquiry_agent (0ms)",
-      "[2026-12-04T08:25:50.587763+00:00] 05-06 contact_a2a_specialist -> SKIPPED_NO_EVIDENCE",
-      "[2026-12-04T08:25:50.592772+00:00] 07-08 review_response -> ESCALATE_TO_HUMAN",
-      "[2026-12-04T08:25:50.614898+00:00] 09 human_approval_gate -> REJECTED by Dr. Meera Nair (Academic Affairs)",
-      "[2026-12-04T08:25:50.616481+00:00] record_rejection -> NOT_SENT_REJECTED"
+      "[2026-12-04T09:39:07.831538+00:00] 01 receive_enquiry",
+      "[2026-12-04T09:39:07.851260+00:00] 02 classify_enquiry -> Fees",
+      "[2026-12-04T09:39:07.957705+00:00] 03 retrieve_evidence -> sufficient=False",
+      "[2026-12-04T09:39:07.986704+00:00] 04 invoke_enquiry_agent (0ms)",
+      "[2026-12-04T09:39:08.008705+00:00] 05-06 contact_a2a_specialist -> SKIPPED_NO_EVIDENCE",
+      "[2026-12-04T09:39:08.028708+00:00] 07-08 review_response -> ESCALATE_TO_HUMAN",
+      "[2026-12-04T09:39:08.100923+00:00] 09 human_approval_gate -> REJECTED by Dr. Meera Nair (Academic Affairs)",
+      "[2026-12-04T09:39:08.105520+00:00] record_rejection -> NOT_SENT_REJECTED"
     ]
   },
   "decision_replay_steps": [
     {
-      "id": 16,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 40,
+      "enquiry_id": "ENQ-45211627",
       "step_number": "01",
       "step_name": "receive_enquiry",
       "status": "DONE",
-      "summary": "Assigned ENQ-D97DECAB for Aarav Sharma",
-      "timestamp": "2026-12-04T08:25:13.048326+00:00",
+      "summary": "Assigned ENQ-45211627 for Aarav Sharma",
+      "timestamp": "2026-12-04T09:38:14.233121+00:00",
       "payload": {
         "requester_email": "aarav.sharma@example.edu",
         "program": "B.Tech (UG)"
       }
     },
     {
-      "id": 17,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 41,
+      "enquiry_id": "ENQ-45211627",
       "step_number": "02",
       "step_name": "classify_enquiry",
       "status": "DONE",
       "summary": "Category=Academic & Administrative (7 keywords)",
-      "timestamp": "2026-12-04T08:25:13.052322+00:00",
+      "timestamp": "2026-12-04T09:38:14.237121+00:00",
       "payload": {
         "category": "Academic & Administrative",
         "keywords": [
@@ -738,13 +748,13 @@
       }
     },
     {
-      "id": 18,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 42,
+      "enquiry_id": "ENQ-45211627",
       "step_number": "03",
       "step_name": "retrieve_evidence",
       "status": "DONE",
       "summary": "Retrieved 6 chunks | max_sim=0.6562 | kw_cov=0.7143",
-      "timestamp": "2026-12-04T08:25:13.086323+00:00",
+      "timestamp": "2026-12-04T09:38:14.276121+00:00",
       "payload": {
         "retrieved_count": 6,
         "max_similarity": 0.6562,
@@ -754,83 +764,80 @@
       }
     },
     {
-      "id": 19,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 43,
+      "enquiry_id": "ENQ-45211627",
       "step_number": "04",
       "step_name": "invoke_enquiry_agent",
       "status": "DONE",
       "summary": "Drafted response (2 citations, conf=0.95)",
-      "timestamp": "2026-12-04T08:25:16.958425+00:00",
+      "timestamp": "2026-12-04T09:38:18.332050+00:00",
       "payload": {
         "citations": [
           "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
           "[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]"
         ],
-        "handoff_notes": "Please escalate Aarav Sharma's case (72% attendance due to hospitalization) to Academic Affairs staff and the Dean of Academics to verify transitional cohort applicability and process potential medical condonation."
+        "handoff_notes": "Please review student Aarav Sharma's admission cohort details to determine whether the Attendance_Policy_2025.pdf (medical condonation band 65%-74% with Dean/Medical Officer approval) or Attendance_Policy_2026.pdf (strict debarment below 75% with mandatory escalation for 65%-74% borderline cases under Academic Senate review) applies."
       }
     },
     {
-      "id": 20,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 44,
+      "enquiry_id": "ENQ-45211627",
       "step_number": "05-06",
       "step_name": "contact_a2a_specialist",
       "status": "DONE",
-      "summary": "A2A=OK | task=9f31b4fb-1953-4429-8463-981dbbe7643e | conflicts=1",
-      "timestamp": "2026-12-04T08:25:23.041791+00:00",
+      "summary": "A2A=OK | task=a02230d4-b510-4a75-9c9c-9b731de4408e | conflicts=1",
+      "timestamp": "2026-12-04T09:38:30.625391+00:00",
       "payload": {
-        "a2a_task_id": "9f31b4fb-1953-4429-8463-981dbbe7643e",
-        "a2a_context_id": "b48bb318-f98a-4345-b1f6-92a4f3ab3265",
+        "a2a_task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+        "a2a_context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
         "a2a_status": "OK",
-        "summary": "Aarav Sharma has 72% attendance due to hospitalization. A direct conflict exists between the Attendance_Policy_2025.pdf (which permits medical condonation for attendance between 65% and 74% with Dean approval and CMO certification) and Attendance_Policy_2026.pdf (which strictly debars students with less than 75% attendance and restricts medical condonation to the 75%-79% band for 80%-threshold courses). Because transitional applicability for cohorts admitted under the 2025 policy is currently under Academic Senate review, this constitutes an unresolved policy conflict requiring formal staff escalation.",
+        "summary": "An audit of the student's query regarding 72% attendance due to hospitalization reveals a direct conflict between the 2025 and 2026 attendance policy frameworks. Under Attendance_Policy_2025.pdf (Section 1.2), a 72% attendance rate due to hospitalization falls directly into the medical condonation band (65% to 74%), permitting students to write exams with proper approval. Conversely, Attendance_Policy_2026.pdf (Section 1.1 and 1.2) raises the baseline requirement and institutes strict debarment below 75%, allowing medical condonation only between 75% and 79% for 80%-threshold courses, while noting that transitional applicability for 2025 cohorts is under Academic Senate review. Because the student's admission cohort is unspecified and policy rules diverge between versions, an unresolved conflict exists requiring human staff escalation.",
         "applicable_clauses": [
-          "Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses; transitional applicability for 2025 cohorts is under Academic Senate review [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
-          "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and be permitted to write exams with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]"
+          "Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses, with transitional applicability under Academic Senate review and borderline cases between 65% and 74% escalated for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
+          "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and are permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]"
         ],
         "conflicts_detected": true,
         "conflict_clauses": [
           {
             "conflict_id": "CONF-1",
-            "topic": "Medical Condonation and Exam Eligibility for Attendance Between 65% and 74%",
+            "topic": "Medical Condonation Eligibility for Attendance Between 65% and 74%",
             "severity": "high",
             "doc_a": "Attendance_Policy_2025.pdf",
             "doc_a_version": "2025.1",
             "doc_a_effective_date": "2025-07-01",
-            "clause_a": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and be permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification.",
+            "clause_a": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and are permitted to write exams with approval.",
             "doc_b": "Attendance_Policy_2026.pdf",
             "doc_b_version": "2026.1",
             "doc_b_effective_date": "2026-08-01",
-            "clause_b": "Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses. Borderline cases between 65% and 74% must be escalated for formal determination.",
+            "clause_b": "Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses.",
             "authoritative_status": "UNRESOLVED_CONFLICT",
-            "explanation": "The 2025 policy allows medical condonation and exam eligibility for students with 65%-74% attendance, whereas the 2026 policy strictly debars students below 75% and restricts medical condonation to 75%-79%. The transitional status for existing cohorts remains under Academic Senate review, creating an active conflict for students sitting at 72% attendance."
+            "explanation": "The 2025 policy explicitly allows medical condonation for attendance between 65% and 74% due to hospitalization, whereas the 2026 policy enforces strict debarment below 75% and limits medical condonation to the 75%\u201379% range, creating a direct conflict regarding examination eligibility for a student with 72% attendance."
           }
         ],
         "missing_evidence": false,
         "missing_evidence_reason": "",
         "requires_escalation": true,
         "escalation_reasons": [
-          "Unresolved policy conflict between Attendance_Policy_2025.pdf and Attendance_Policy_2026.pdf regarding medical condonation bands for attendance below 75%.",
-          "Transitional cohort applicability for students admitted under the 2025 policy is currently pending Academic Senate review.",
-          "Borderline cases between 65% and 74% require formal determination by Academic Affairs staff and the Dean of Academics."
+          "Unresolved conflict between the 2025 and 2026 attendance policy frameworks regarding medical condonation bands and debarment thresholds.",
+          "Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, requiring formal determination by Academic Affairs staff."
         ],
         "citations": [
           "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
           "[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]",
-          "[Source: Attendance_Policy_2026.pdf, Page 1, General]",
-          "[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]",
-          "[Source: Attendance_Policy_2025.pdf, Page 1, General]",
-          "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]"
+          "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]",
+          "[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]"
         ],
         "confidence": 0.95
       }
     },
     {
-      "id": 21,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 45,
+      "enquiry_id": "ENQ-45211627",
       "step_number": "07-08",
       "step_name": "review_response",
       "status": "DONE",
-      "summary": "Decision=ESCALATE_TO_HUMAN | factual_conf=0.98",
-      "timestamp": "2026-12-04T08:25:27.507460+00:00",
+      "summary": "Decision=ESCALATE_TO_HUMAN | factual_conf=0.95",
+      "timestamp": "2026-12-04T09:38:39.012291+00:00",
       "payload": {
         "decision": "ESCALATE_TO_HUMAN",
         "claim_verifications": [
@@ -839,52 +846,58 @@
             "status": "SUPPORTED",
             "citation": "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
             "evidence_snippet": "Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations; medical condonation is only considered between 75% and 79% for 80%-threshold courses.",
-            "notes": "Directly supported by retrieved text."
+            "notes": "Directly matches retrieved text."
           },
           {
-            "claim": "Transitional applicability to cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination.",
+            "claim": "Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination.",
             "status": "SUPPORTED",
             "citation": "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
             "evidence_snippet": "Note: Transitional applicability to cohorts admitted under Attendance_Policy_2025.pdf remains under Academic Senate review; borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination.",
-            "notes": "Directly supported by the note under Section 1.2 of the 2026 policy."
+            "notes": "Directly matches retrieved text."
           },
           {
             "claim": "Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes.",
             "status": "SUPPORTED",
             "citation": "[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]",
             "evidence_snippet": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes.",
-            "notes": "Directly supported by the 2025 policy text."
+            "notes": "Directly matches retrieved text."
           },
           {
-            "claim": "With Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74% band are permitted to write end-semester examinations.",
+            "claim": "With the approval of the Dean of Academics and certification from the Campus Medical Officer, students in this band are permitted to write end-semester examinations.",
             "status": "SUPPORTED",
             "citation": "[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]",
             "evidence_snippet": "With Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74% band are permitted to write end-semester examinations.",
-            "notes": "Directly supported by the 2025 policy text."
+            "notes": "Directly matches retrieved text."
+          },
+          {
+            "claim": "Because your attendance (72%) falls squarely into the 65%\u201374% medical condonation band under the 2025 policy but touches upon the strict debarment rules and transitional review of the 2026 framework, your case requires formal escalation and staff confirmation.",
+            "status": "SUPPORTED",
+            "citation": "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
+            "evidence_snippet": "Note: Transitional applicability to cohorts admitted under Attendance_Policy_2025.pdf remains under Academic Senate review; borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination.",
+            "notes": "Synthesizes the conflict correctly and aligns with the required escalation process."
           }
         ],
         "verified_citations": [
           "[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]",
           "[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]"
         ],
-        "factual_confidence": 0.98,
+        "factual_confidence": 0.95,
         "revision_instructions": "",
         "escalation_reasons": [
-          "Unresolved policy conflict between Attendance_Policy_2025.pdf and Attendance_Policy_2026.pdf regarding medical condonation bands for attendance below 75%.",
-          "Transitional cohort applicability for students admitted under the 2025 policy is currently pending Academic Senate review.",
-          "Borderline cases between 65% and 74% require formal determination by Academic Affairs staff and the Dean of Academics."
+          "Unresolved conflict between the 2025 and 2026 attendance policy frameworks regarding medical condonation bands and debarment thresholds.",
+          "Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, requiring formal determination by Academic Affairs staff."
         ],
-        "reviewer_summary": "All factual claims in the draft answer are fully supported by valid citations from the retrieved evidence. However, because an active and unresolved policy conflict exists between the 2025 and 2026 attendance frameworks regarding medical condonation for students with 72% attendance, and transitional applicability is under Academic Senate review, the case requires formal human escalation."
+        "reviewer_summary": "All factual claims in the draft are fully supported by retrieved evidence and accurately cite the source documents. However, because the A2A Specialist identified an unresolved conflict between the 2025 and 2026 policy frameworks regarding the student's 72% attendance band, the case mandates human escalation in accordance with the decision rules."
       }
     },
     {
-      "id": 22,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 46,
+      "enquiry_id": "ENQ-45211627",
       "step_number": "09",
       "step_name": "human_approval_gate",
       "status": "DONE",
       "summary": "Human action=APPROVED by Dr. Meera Nair (Academic Affairs)",
-      "timestamp": "2026-12-04T08:25:27.528123+00:00",
+      "timestamp": "2026-12-04T09:38:39.044751+00:00",
       "payload": {
         "action": "APPROVED",
         "reviewer": "Dr. Meera Nair (Academic Affairs)",
@@ -892,16 +905,16 @@
       }
     },
     {
-      "id": 23,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 47,
+      "enquiry_id": "ENQ-45211627",
       "step_number": "10-11",
       "step_name": "trigger_n8n_and_verify",
       "status": "WARNING",
       "summary": "smtp=N8N_UNAVAILABLE | verify=Delivery not sent \u2013 n8n error",
-      "timestamp": "2026-12-04T08:25:31.669664+00:00",
+      "timestamp": "2026-12-04T09:38:43.188727+00:00",
       "payload": {
         "skipped_duplicate": false,
-        "idempotency_key": "239bb48e7d840f43fe84e30beae7d0cbd0524747dc2788fba55d0c97cb0e25ae",
+        "idempotency_key": "c7692c4af8135658d01c610404476bc88fc7cbcc19f32cc87eb81eb4ad400ff2",
         "n8n_execution_id": "",
         "message_id": "",
         "smtp_status": "N8N_UNAVAILABLE",
@@ -912,6 +925,176 @@
     }
   ],
   "a2a_communication_logs": [
+    {
+      "id": 6,
+      "enquiry_id": "ENQ-531322DD",
+      "task_id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
+      "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
+      "specialist_url": "http://127.0.0.1:8100",
+      "status": "OK",
+      "duration_ms": 1988,
+      "timestamp": "2026-12-04T09:38:47.508572+00:00",
+      "request": {
+        "question": "How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?",
+        "chunks_sent": 6
+      },
+      "response": {
+        "protocol": "A2A (JSON-RPC)",
+        "specialist_url": "http://127.0.0.1:8100",
+        "agent_card": {
+          "name": "Campus Helpdesk Policy Specialist Agent",
+          "version": "2.0.0",
+          "skills": [
+            "campusos-policy-conflict-audit"
+          ]
+        },
+        "request": {
+          "message_id": "msg-50bf665c98",
+          "category": "Library",
+          "chunks_sent": 6
+        },
+        "response": {
+          "task_id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
+          "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
+          "events_count": 1,
+          "events": [
+            {
+              "task": {
+                "id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
+                "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
+                "status": {
+                  "state": "TASK_STATE_COMPLETED",
+                  "message": {
+                    "message_id": "845c0187-43ce-48c0-ae37-8a73885ce766",
+                    "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
+                    "task_id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
+                    "role": "ROLE_AGENT",
+                    "parts": [
+                      {
+                        "text": "{\n  \"a2a_task_id\": \"92f01edc-9d46-46b3-bb0b-fc5fc033afcc\",\n  \"a2a_context_id\": \"eb66a330-011d-4c3b-a3a4-0c14ae83d458\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"The student enquiry regarding postgraduate library borrowing limits, loan duration, and overdue fines is fully addressed by the Library_Circulation_Rules_2026.pdf document. Postgraduate students can borrow up to 6 books for 21 days, with a general overdue fine of INR 5 per day per volume. No conflicts or missing evidence detected.\",\n  \"applicable_clauses\": [\n    \"Postgraduate students may borrow up to 6 books simultaneously for 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"Overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"conflicts_detected\": false,\n  \"conflict_clauses\": [],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": false,\n  \"escalation_reasons\": [],\n  \"citations\": [\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"confidence\": 1.0,\n  \"raw_exchange\": {}\n}",
+                        "media_type": "application/json"
+                      }
+                    ]
+                  },
+                  "timestamp": "2026-12-04T09:38:47.498485Z"
+                },
+                "artifacts": [
+                  {
+                    "artifact_id": "9b0f46b0-71f0-4e61-89d4-80eac204b070",
+                    "name": "specialist_findings.json",
+                    "parts": [
+                      {
+                        "text": "{\n  \"a2a_task_id\": \"92f01edc-9d46-46b3-bb0b-fc5fc033afcc\",\n  \"a2a_context_id\": \"eb66a330-011d-4c3b-a3a4-0c14ae83d458\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"The student enquiry regarding postgraduate library borrowing limits, loan duration, and overdue fines is fully addressed by the Library_Circulation_Rules_2026.pdf document. Postgraduate students can borrow up to 6 books for 21 days, with a general overdue fine of INR 5 per day per volume. No conflicts or missing evidence detected.\",\n  \"applicable_clauses\": [\n    \"Postgraduate students may borrow up to 6 books simultaneously for 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"Overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"conflicts_detected\": false,\n  \"conflict_clauses\": [],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": false,\n  \"escalation_reasons\": [],\n  \"citations\": [\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]\",\n    \"[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]\"\n  ],\n  \"confidence\": 1.0,\n  \"raw_exchange\": {}\n}",
+                        "media_type": "application/json"
+                      }
+                    ]
+                  }
+                ],
+                "history": [
+                  {
+                    "message_id": "msg-50bf665c98",
+                    "context_id": "eb66a330-011d-4c3b-a3a4-0c14ae83d458",
+                    "task_id": "92f01edc-9d46-46b3-bb0b-fc5fc033afcc",
+                    "role": "ROLE_USER",
+                    "parts": [
+                      {
+                        "text": "{\"question\": \"How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?\", \"category\": \"Library\", \"draft_answer\": \"Dear Riya Verma,\\n\\nI hope you are doing well. Regarding your library enquiry as a postgraduate student, you may borrow up to 6 books simultaneously for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\\n\\nFor overdue general-circulation books, the fine is INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]. Additionally, up to 2 online renewals are permitted if no hold has been placed on the item [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\\n\\nPlease let us know if you need any further assistance.\\n\\nBest regards,\\nCampus Helpdesk Assistant\", \"chunks\": [{\"chunk_id\": \"Library_Circulation_Rules_2026_p1_s1_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 4.1 Borrowing Privileges and Loan Periods\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Section 4.1 Borrowing Privileges and Loan Periods\\nUndergraduate students may borrow up to 4 books simultaneously for 14 days. Postgraduate students\\nand PhD scholars may borrow up to 6 books for 21 days.\\nUp to 2 online renewals are allowed if no hold is placed. Reference and reserve items are issued\\novernight only between 8:00 PM and 9:00 AM.\", \"similarity\": 0.7476, \"keyword_coverage\": 0.7}, {\"chunk_id\": \"Library_Circulation_Rules_2026_p2_s0_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 2, \"section_heading\": \"Section 4.2 Overdue Fines, Lost Books & Digital Library\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Section 4.2 Overdue Fines, Lost Books & Digital Library\\nOverdue general-circulation books incur a fine of INR 5 per day per volume. Overnight reserve items\\nreturned after 9:00 AM incur INR 25 per hour.\\nLost books must be replaced with the latest print edition plus a INR 250 processing fee. Off-campus\\naccess to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via SSO.\", \"similarity\": 0.6277, \"keyword_coverage\": 0.6}, {\"chunk_id\": \"Fees_and_Scholarships_2026_p1_s1_c0\", \"filename\": \"Fees_and_Scholarships_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 3.1 Semester Fee Deadlines and Late Penalty\", \"publication_date\": \"2026-06-10\", \"effective_date\": \"2026-06-15\", \"text\": \"Section 3.1 Semester Fee Deadlines and Late Penalty\\nTuition fees are due August 15 (Autumn) and January 15 (Spring). Late payments incur a penalty of\\nINR 500 per week up to 4 weeks, after which course registration is suspended.\\nException Notice (FIN/2026/09): Students with a verified pending government scholarship\\nacknowledgement uploaded to Accounts receive a temporary late-fee waiver through November 30,\\n2026.\", \"similarity\": 0.4905, \"keyword_coverage\": 0.2}, {\"chunk_id\": \"Fees_and_Scholarships_2026_p1_s0_c0\", \"filename\": \"Fees_and_Scholarships_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-06-10\", \"effective_date\": \"2026-06-15\", \"text\": \"Campus Finance, Tuition Deadlines & Scholarships Policy (2026)\\nVersion: 2026.1 | Publication Date: 2026-06-10 | Effective Date: 2026-06-15 | Authority: Office of Finance & Accounts\", \"similarity\": 0.4183, \"keyword_coverage\": 0.0}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s1_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Minimum Semester Attendance (75%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.1 Minimum Semester Attendance (75%)\\nAll undergraduate and postgraduate students must maintain at least 75% attendance in each\\nregistered theory and laboratory course to appear in end-semester examinations.\\nApproved inter-collegiate sports or technical representation qualifies for Duty Leave up to 5\\ninstructional days per semester with Faculty Advisor endorsement.\", \"similarity\": 0.4083, \"keyword_coverage\": 0.5}, {\"chunk_id\": \"Library_Circulation_Rules_2026_p1_s0_c0\", \"filename\": \"Library_Circulation_Rules_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-06-25\", \"effective_date\": \"2026-07-01\", \"text\": \"Central Library Circulation, Fines & Digital Access Rules (2026)\\nVersion: 2026.1 | Publication Date: 2026-06-25 | Effective Date: 2026-07-01 | Authority: Chief Librarian\", \"similarity\": 0.398, \"keyword_coverage\": 0.2}]}",
+                        "media_type": "application/json"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "enquiry_id": "ENQ-45211627",
+      "task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+      "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
+      "specialist_url": "http://127.0.0.1:8100",
+      "status": "OK",
+      "duration_ms": 12259,
+      "timestamp": "2026-12-04T09:38:30.611882+00:00",
+      "request": {
+        "question": "I have 72% attendance due to hospitalization. Can I write my end-semester exams?",
+        "chunks_sent": 6
+      },
+      "response": {
+        "protocol": "A2A (JSON-RPC)",
+        "specialist_url": "http://127.0.0.1:8100",
+        "agent_card": {
+          "name": "Campus Helpdesk Policy Specialist Agent",
+          "version": "2.0.0",
+          "skills": [
+            "campusos-policy-conflict-audit"
+          ]
+        },
+        "request": {
+          "message_id": "msg-c715fd75bb",
+          "category": "Academic & Administrative",
+          "chunks_sent": 6
+        },
+        "response": {
+          "task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+          "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
+          "events_count": 1,
+          "events": [
+            {
+              "task": {
+                "id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+                "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
+                "status": {
+                  "state": "TASK_STATE_COMPLETED",
+                  "message": {
+                    "message_id": "ae11b7e7-289a-4a1b-aaab-9606db5f297e",
+                    "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
+                    "task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+                    "role": "ROLE_AGENT",
+                    "parts": [
+                      {
+                        "text": "{\n  \"a2a_task_id\": \"a02230d4-b510-4a75-9c9c-9b731de4408e\",\n  \"a2a_context_id\": \"6eab368f-52d7-4f58-b98e-caa64d63bfcd\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"An audit of the student's query regarding 72% attendance due to hospitalization reveals a direct conflict between the 2025 and 2026 attendance policy frameworks. Under Attendance_Policy_2025.pdf (Section 1.2), a 72% attendance rate due to hospitalization falls directly into the medical condonation band (65% to 74%), permitting students to write exams with proper approval. Conversely, Attendance_Policy_2026.pdf (Section 1.1 and 1.2) raises the baseline requirement and institutes strict debarment below 75%, allowing medical condonation only between 75% and 79% for 80%-threshold courses, while noting that transitional applicability for 2025 cohorts is under Academic Senate review. Because the student's admission cohort is unspecified and policy rules diverge between versions, an unresolved conflict exists requiring human staff escalation.\",\n  \"applicable_clauses\": [\n    \"Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses, with transitional applicability under Academic Senate review and borderline cases between 65% and 74% escalated for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and are permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\"\n  ],\n  \"conflicts_detected\": true,\n  \"conflict_clauses\": [\n    {\n      \"conflict_id\": \"CONF-1\",\n      \"topic\": \"Medical Condonation Eligibility for Attendance Between 65% and 74%\",\n      \"severity\": \"high\",\n      \"doc_a\": \"Attendance_Policy_2025.pdf\",\n      \"doc_a_version\": \"2025.1\",\n      \"doc_a_effective_date\": \"2025-07-01\",\n      \"clause_a\": \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and are permitted to write exams with approval.\",\n      \"doc_b\": \"Attendance_Policy_2026.pdf\",\n      \"doc_b_version\": \"2026.1\",\n      \"doc_b_effective_date\": \"2026-08-01\",\n      \"clause_b\": \"Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses.\",\n      \"authoritative_status\": \"UNRESOLVED_CONFLICT\",\n      \"explanation\": \"The 2025 policy explicitly allows medical condonation for attendance between 65% and 74% due to hospitalization, whereas the 2026 policy enforces strict debarment below 75% and limits medical condonation to the 75%\u201379% range, creating a direct conflict regarding examination eligibility for a student with 72% attendance.\"\n    }\n  ],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": true,\n  \"escalation_reasons\": [\n    \"Unresolved conflict between the 2025 and 2026 attendance policy frameworks regarding medical condonation bands and debarment thresholds.\",\n    \"Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, requiring formal determination by Academic Affairs staff.\"\n  ],\n  \"citations\": [\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\",\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]\"\n  ],\n  \"confidence\": 0.95,\n  \"raw_exchange\": {}\n}",
+                        "media_type": "application/json"
+                      }
+                    ]
+                  },
+                  "timestamp": "2026-12-04T09:38:30.594100Z"
+                },
+                "artifacts": [
+                  {
+                    "artifact_id": "32ef2c3a-ee39-4011-9065-8db3f6f3298e",
+                    "name": "specialist_findings.json",
+                    "parts": [
+                      {
+                        "text": "{\n  \"a2a_task_id\": \"a02230d4-b510-4a75-9c9c-9b731de4408e\",\n  \"a2a_context_id\": \"6eab368f-52d7-4f58-b98e-caa64d63bfcd\",\n  \"a2a_status\": \"OK\",\n  \"summary\": \"An audit of the student's query regarding 72% attendance due to hospitalization reveals a direct conflict between the 2025 and 2026 attendance policy frameworks. Under Attendance_Policy_2025.pdf (Section 1.2), a 72% attendance rate due to hospitalization falls directly into the medical condonation band (65% to 74%), permitting students to write exams with proper approval. Conversely, Attendance_Policy_2026.pdf (Section 1.1 and 1.2) raises the baseline requirement and institutes strict debarment below 75%, allowing medical condonation only between 75% and 79% for 80%-threshold courses, while noting that transitional applicability for 2025 cohorts is under Academic Senate review. Because the student's admission cohort is unspecified and policy rules diverge between versions, an unresolved conflict exists requiring human staff escalation.\",\n  \"applicable_clauses\": [\n    \"Students with less than 75% attendance are strictly debarred; medical condonation is only considered between 75% and 79% for 80%-threshold courses, with transitional applicability under Academic Senate review and borderline cases between 65% and 74% escalated for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and are permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\"\n  ],\n  \"conflicts_detected\": true,\n  \"conflict_clauses\": [\n    {\n      \"conflict_id\": \"CONF-1\",\n      \"topic\": \"Medical Condonation Eligibility for Attendance Between 65% and 74%\",\n      \"severity\": \"high\",\n      \"doc_a\": \"Attendance_Policy_2025.pdf\",\n      \"doc_a_version\": \"2025.1\",\n      \"doc_a_effective_date\": \"2025-07-01\",\n      \"clause_a\": \"Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and are permitted to write exams with approval.\",\n      \"doc_b\": \"Attendance_Policy_2026.pdf\",\n      \"doc_b_version\": \"2026.1\",\n      \"doc_b_effective_date\": \"2026-08-01\",\n      \"clause_b\": \"Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses.\",\n      \"authoritative_status\": \"UNRESOLVED_CONFLICT\",\n      \"explanation\": \"The 2025 policy explicitly allows medical condonation for attendance between 65% and 74% due to hospitalization, whereas the 2026 policy enforces strict debarment below 75% and limits medical condonation to the 75%\u201379% range, creating a direct conflict regarding examination eligibility for a student with 72% attendance.\"\n    }\n  ],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"requires_escalation\": true,\n  \"escalation_reasons\": [\n    \"Unresolved conflict between the 2025 and 2026 attendance policy frameworks regarding medical condonation bands and debarment thresholds.\",\n    \"Transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, requiring formal determination by Academic Affairs staff.\"\n  ],\n  \"citations\": [\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]\",\n    \"[Source: Attendance_Policy_2026.pdf, Page 1, Section 1.1 Mandatory 80% Attendance Requirement]\",\n    \"[Source: Attendance_Policy_2025.pdf, Page 1, Section 1.1 Minimum Semester Attendance (75%)]\"\n  ],\n  \"confidence\": 0.95,\n  \"raw_exchange\": {}\n}",
+                        "media_type": "application/json"
+                      }
+                    ]
+                  }
+                ],
+                "history": [
+                  {
+                    "message_id": "msg-c715fd75bb",
+                    "context_id": "6eab368f-52d7-4f58-b98e-caa64d63bfcd",
+                    "task_id": "a02230d4-b510-4a75-9c9c-9b731de4408e",
+                    "role": "ROLE_USER",
+                    "parts": [
+                      {
+                        "text": "{\"question\": \"I have 72% attendance due to hospitalization. Can I write my end-semester exams?\", \"category\": \"Academic & Administrative\", \"draft_answer\": \"Dear Aarav Sharma,\\n\\nThank you for reaching out to the Campus Helpdesk. Regarding your query about writing your end-semester exams with 72% attendance due to hospitalization, your eligibility depends on the applicable attendance policy framework for your admission cohort:\\n\\n- Under the revised 2026 attendance framework, students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance]. However, transitional applicability for cohorts admitted under the 2025 policy remains under Academic Senate review, and borderline cases between 65% and 74% must be escalated to Academic Affairs staff for formal determination [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance].\\n- Under the 2025 attendance policy, students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days of resuming classes [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)]. With the approval of the Dean of Academics and certification from the Campus Medical Officer, students in this band are permitted to write end-semester examinations [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)].\\n\\nBecause your attendance (72%) falls squarely into the 65%\\u201374% medical condonation band under the 2025 policy [Source: Attendance_Policy_2025.pdf, Page 2, Section 1.2 Medical Condonation Band (65% to 74%)] but touches upon the strict debarment rules and transitional review of the 2026 framework [Source: Attendance_Policy_2026.pdf, Page 1, Section 1.2 Strict Debarment Below 75% Attendance], your case requires formal escalation and staff confirmation.\\n\\nBest regards,\\nCampus Helpdesk Assistant\", \"chunks\": [{\"chunk_id\": \"Attendance_Policy_2026_p1_s2_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 1.2 Strict Debarment Below 75% Attendance\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Section 1.2 Strict Debarment Below 75% Attendance\\nUnder the revised 2026 attendance framework, students with less than 75% attendance are strictly\\ndebarred from writing end-semester examinations; medical condonation is only considered between\\n75% and 79% for 80%-threshold courses.\\nNote: Transitional applicability to cohorts admitted under Attendance_Policy_2025.pdf remains under\\nAcademic Senate review; borderline cases between 65% and 74% must be escalated to Academic\\nAffairs staff for formal determination.\", \"similarity\": 0.6562, \"keyword_coverage\": 0.4286}, {\"chunk_id\": \"Attendance_Policy_2025_p2_s0_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 2, \"section_heading\": \"Section 1.2 Medical Condonation Band (65% to 74%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.2 Medical Condonation Band (65% to 74%)\\nStudents whose attendance falls between 65% and 74% due to hospitalization or documented medical\\nillness may apply for attendance condonation within 7 working days of resuming classes.\\nWith Dean of Academics approval and Campus Medical Officer certification, students in the 65%-74%\\nband are permitted to write end-semester examinations. Attendance below 65% is barred.\", \"similarity\": 0.554, \"keyword_coverage\": 0.7143}, {\"chunk_id\": \"Attendance_Policy_2026_p1_s0_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Revised Attendance & Examination Debarment Circular (AY\\n2026-27)\\nVersion: 2026.1 | Publication Date: 2026-07-20 | Effective Date: 2026-08-01 | Authority: Academic Council Standing\\nCommittee\", \"similarity\": 0.538, \"keyword_coverage\": 0.2857}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s1_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Minimum Semester Attendance (75%)\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Section 1.1 Minimum Semester Attendance (75%)\\nAll undergraduate and postgraduate students must maintain at least 75% attendance in each\\nregistered theory and laboratory course to appear in end-semester examinations.\\nApproved inter-collegiate sports or technical representation qualifies for Duty Leave up to 5\\ninstructional days per semester with Faculty Advisor endorsement.\", \"similarity\": 0.5255, \"keyword_coverage\": 0.4286}, {\"chunk_id\": \"Attendance_Policy_2025_p1_s0_c0\", \"filename\": \"Attendance_Policy_2025.pdf\", \"version\": \"2025.1\", \"page_number\": 1, \"section_heading\": \"General\", \"publication_date\": \"2025-06-15\", \"effective_date\": \"2025-07-01\", \"text\": \"Institute Academic Attendance Policy (2025 Edition)\\nVersion: 2025.1 | Publication Date: 2025-06-15 | Effective Date: 2025-07-01 | Authority: Office of Academic Affairs\", \"similarity\": 0.4912, \"keyword_coverage\": 0.2857}, {\"chunk_id\": \"Attendance_Policy_2026_p1_s1_c0\", \"filename\": \"Attendance_Policy_2026.pdf\", \"version\": \"2026.1\", \"page_number\": 1, \"section_heading\": \"Section 1.1 Mandatory 80% Attendance Requirement\", \"publication_date\": \"2026-07-20\", \"effective_date\": \"2026-08-01\", \"text\": \"Section 1.1 Mandatory 80% Attendance Requirement\\nEffective Autumn Semester 2026, the minimum attendance requirement across all core engineering,\\nlaboratory, and studio courses is raised to 80%.\", \"similarity\": 0.4903, \"keyword_coverage\": 0.4286}]}",
+                        "media_type": "application/json"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": 4,
       "enquiry_id": "ENQ-453BE55A",

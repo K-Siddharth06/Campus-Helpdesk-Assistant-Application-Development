@@ -140,7 +140,7 @@ def trigger_n8n_and_deliver(
 
     recipient = state.get("requester_email", "").strip()
     final_response = state.get("final_response", "").strip()
-    subject = f"[CAMPUSOS #{enquiry_id}] Response to Your Campus Enquiry"
+    subject = f"[Campus Helpdesk #{enquiry_id}] Response to Your Campus Enquiry"
     idempotency_key = compute_idempotency_key(enquiry_id, recipient, final_response)
 
     # Idempotency check

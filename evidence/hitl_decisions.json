@@ -1,22 +1,22 @@
 {
   "approved_case": {
-    "enquiry_id": "ENQ-D97DECAB",
+    "enquiry_id": "ENQ-45211627",
     "approval_status": "APPROVED",
     "conflict_clauses": [
       {
         "conflict_id": "CONF-1",
-        "topic": "Medical Condonation and Exam Eligibility for Attendance Between 65% and 74%",
+        "topic": "Medical Condonation Eligibility for Attendance Between 65% and 74%",
         "severity": "high",
         "doc_a": "Attendance_Policy_2025.pdf",
         "doc_a_version": "2025.1",
         "doc_a_effective_date": "2025-07-01",
-        "clause_a": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation within 7 working days and be permitted to write end-semester examinations with Dean of Academics approval and Campus Medical Officer certification.",
+        "clause_a": "Students whose attendance falls between 65% and 74% due to hospitalization or documented medical illness may apply for attendance condonation and are permitted to write exams with approval.",
         "doc_b": "Attendance_Policy_2026.pdf",
         "doc_b_version": "2026.1",
         "doc_b_effective_date": "2026-08-01",
-        "clause_b": "Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses. Borderline cases between 65% and 74% must be escalated for formal determination.",
+        "clause_b": "Students with less than 75% attendance are strictly debarred from writing end-semester examinations, and medical condonation is only considered between 75% and 79% for 80%-threshold courses.",
         "authoritative_status": "UNRESOLVED_CONFLICT",
-        "explanation": "The 2025 policy allows medical condonation and exam eligibility for students with 65%-74% attendance, whereas the 2026 policy strictly debars students below 75% and restricts medical condonation to 75%-79%. The transitional status for existing cohorts remains under Academic Senate review, creating an active conflict for students sitting at 72% attendance."
+        "explanation": "The 2025 policy explicitly allows medical condonation for attendance between 65% and 74% due to hospitalization, whereas the 2026 policy enforces strict debarment below 75% and limits medical condonation to the 75%\u201379% range, creating a direct conflict regarding examination eligibility for a student with 72% attendance."
       }
     ],
     "citations": [
@@ -25,34 +25,41 @@
     ]
   },
   "edited_revalidated_case": {
-    "enquiry_id": "ENQ-453BE55A",
+    "enquiry_id": "ENQ-531322DD",
     "approval_status": "EDITED",
     "claim_verifications": [
       {
-        "claim": "As a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days",
+        "claim": "Postgraduate students may borrow up to 6 books simultaneously for a loan period of 21 days.",
         "status": "SUPPORTED",
         "citation": "Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1",
         "evidence_snippet": "Postgraduate students and PhD scholars may borrow up to 6 books for 21 days.",
-        "notes": "Directly matches retrieved policy text."
+        "notes": "Directly supported by Section 4.1."
       },
       {
-        "claim": "overdue general-circulation books incur a fine of INR 5 per day per volume",
+        "claim": "For overdue general-circulation books, the fine is INR 5 per day per volume.",
         "status": "SUPPORTED",
         "citation": "Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2",
         "evidence_snippet": "Overdue general-circulation books incur a fine of INR 5 per day per volume.",
-        "notes": "Directly matches retrieved policy text."
+        "notes": "Directly supported by Section 4.2."
       },
       {
-        "claim": "Remote IEEE/Springer access is also available 24/7 via SSO",
+        "claim": "Up to 2 online renewals are permitted if no hold has been placed on the item.",
+        "status": "SUPPORTED",
+        "citation": "Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1",
+        "evidence_snippet": "Up to 2 online renewals are allowed if no hold is placed.",
+        "notes": "Directly supported by Section 4.1."
+      },
+      {
+        "claim": "Remote IEEE/Springer access is also available 24/7 via SSO.",
         "status": "SUPPORTED",
         "citation": "Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library",
         "evidence_snippet": "Off-campus access to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via SSO.",
-        "notes": "Directly matches retrieved policy text."
+        "notes": "Directly supported by Section 4.2."
       }
     ]
   },
   "rejected_case": {
-    "enquiry_id": "ENQ-9D507F16",
+    "enquiry_id": "ENQ-55C89C0A",
     "approval_status": "REJECTED",
     "delivery_result": {
       "smtp_status": "NOT_SENT_REJECTED",
@@ -61,6 +68,18 @@
     }
   },
   "unanswered_vault": [
+    {
+      "id": 2,
+      "enquiry_id": "ENQ-55C89C0A",
+      "question": "Can I get a refund on my campus motorcycle parking permit and overnight drone lab access?",
+      "reason": "Insufficient documentary evidence: retrieved=2, max_similarity=0.40 (min 0.35), keyword_coverage=0.11 (min 0.15).",
+      "max_similarity": 0.3996,
+      "keyword_coverage": 0.1111,
+      "status": "OPEN",
+      "resolution_note": "",
+      "created_at": "2026-12-04T09:39:07.930742+00:00",
+      "updated_at": "2026-12-04T09:39:07.930742+00:00"
+    },
     {
       "id": 1,
       "enquiry_id": "ENQ-9D507F16",
@@ -76,14 +95,14 @@
   ],
   "flight_recorder_sample": [
     {
-      "id": 11,
-      "enquiry_id": "ENQ-9D507F16",
+      "id": 18,
+      "enquiry_id": "ENQ-55C89C0A",
       "agent_name": "Policy Compliance & Quality Reviewer (CrewAI Agent 3)",
       "stage": "review_response (rev=0)",
       "duration_ms": 0,
-      "timestamp": "2026-12-04T08:25:50.588765+00:00",
+      "timestamp": "2026-12-04T09:39:08.012708+00:00",
       "inputs": {
-        "draft_len": 418,
+        "draft_len": 439,
         "conflicts_detected": false
       },
       "outputs": {
@@ -107,19 +126,19 @@
       }
     },
     {
-      "id": 10,
-      "enquiry_id": "ENQ-9D507F16",
+      "id": 17,
+      "enquiry_id": "ENQ-55C89C0A",
       "agent_name": "Student Enquiry Analyst (CrewAI Agent 1)",
       "stage": "invoke_enquiry_agent (rev=0)",
       "duration_ms": 0,
-      "timestamp": "2026-12-04T08:25:50.575764+00:00",
+      "timestamp": "2026-12-04T09:39:07.971706+00:00",
       "inputs": {
         "question": "Can I get a refund on my campus motorcycle parking permit and overnight drone lab access?",
         "chunks_count": 2,
         "revision_instructions": ""
       },
       "outputs": {
-        "draft_answer": "Dear Kabir Mehta,\n\nThank you for contacting CAMPUSOS. We could not locate sufficient authoritative policy documentation covering your enquiry in the current knowledge base. (Insufficient documentary evidence: retrieved=2, max_similarity=0.40 (min 0.35), keyword_coverage=0.11 (min 0.15).)\n\nYour enquiry has been logged in the Unanswered Questions Vault and escalated to Academic/Administrative staff for manual review.",
+        "draft_answer": "Dear Kabir Mehta,\n\nThank you for contacting the Campus Helpdesk Assistant. We could not locate sufficient authoritative policy documentation covering your enquiry in the current knowledge base. (Insufficient documentary evidence: retrieved=2, max_similarity=0.40 (min 0.35), keyword_coverage=0.11 (min 0.15).)\n\nYour enquiry has been logged in the Unanswered Questions Vault and escalated to Academic/Administrative staff for manual review.",
         "citations": [],
         "key_points": [
           "Insufficient documentary evidence in knowledge base",
@@ -130,78 +149,45 @@
       }
     },
     {
-      "id": 9,
-      "enquiry_id": "ENQ-453BE55A",
+      "id": 16,
+      "enquiry_id": "ENQ-531322DD",
       "agent_name": "Quality Reviewer (Edit Revalidation)",
       "stage": "revalidate_edited_response",
-      "duration_ms": 5003,
-      "timestamp": "2026-12-04T08:25:46.369174+00:00",
+      "duration_ms": 5345,
+      "timestamp": "2026-12-04T09:39:03.593010+00:00",
       "inputs": {
-        "edited_response": "Dear Riya Verma,\n\nAs a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]. Please note that overdue general-circulation books incur a fine of INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2].\n\nBest regards,\nCAMPUSOS Agent 1 (Student Enquiry Analyst)\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library]."
+        "edited_response": "Dear Riya Verma,\n\nI hope you are doing well. Regarding your library enquiry as a postgraduate student, you may borrow up to 6 books simultaneously for a loan period of 21 days [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\n\nFor overdue general-circulation books, the fine is INR 5 per day per volume [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]. Additionally, up to 2 online renewals are permitted if no hold has been placed on the item [Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1].\n\nPlease let us know if you need any further assistance.\n\nBest regards,\nCampus Helpdesk Assistant\n\nNote: Remote IEEE/Springer access is also available 24/7 via SSO [Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library]."
       },
       "outputs": {
         "decision": "APPROVE_FOR_HUMAN_REVIEW",
         "claim_verifications": [
           {
-            "claim": "As a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days",
+            "claim": "Postgraduate students may borrow up to 6 books simultaneously for a loan period of 21 days.",
             "status": "SUPPORTED",
             "citation": "Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1",
             "evidence_snippet": "Postgraduate students and PhD scholars may borrow up to 6 books for 21 days.",
-            "notes": "Directly matches retrieved policy text."
+            "notes": "Directly supported by Section 4.1."
           },
           {
-            "claim": "overdue general-circulation books incur a fine of INR 5 per day per volume",
+            "claim": "For overdue general-circulation books, the fine is INR 5 per day per volume.",
             "status": "SUPPORTED",
             "citation": "Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2",
             "evidence_snippet": "Overdue general-circulation books incur a fine of INR 5 per day per volume.",
-            "notes": "Directly matches retrieved policy text."
+            "notes": "Directly supported by Section 4.2."
           },
           {
-            "claim": "Remote IEEE/Springer access is also available 24/7 via SSO",
+            "claim": "Up to 2 online renewals are permitted if no hold has been placed on the item.",
+            "status": "SUPPORTED",
+            "citation": "Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1",
+            "evidence_snippet": "Up to 2 online renewals are allowed if no hold is placed.",
+            "notes": "Directly supported by Section 4.1."
+          },
+          {
+            "claim": "Remote IEEE/Springer access is also available 24/7 via SSO.",
             "status": "SUPPORTED",
             "citation": "Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library",
             "evidence_snippet": "Off-campus access to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via SSO.",
-            "notes": "Directly matches retrieved policy text."
-          }
-        ],
-        "verified_citations": [
-          "[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]",
-          "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]",
-          "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2 Overdue Fines, Lost Books & Digital Library]"
-        ],
-        "factual_confidence": 1.0,
-        "revision_instructions": "",
-        "escalation_reasons": [],
-        "reviewer_summary": "All claims regarding postgraduate book borrowing limits, loan periods, overdue fines, and digital library access are fully supported by the retrieved policy documents and include correct, verifiable citations."
-      }
-    },
-    {
-      "id": 8,
-      "enquiry_id": "ENQ-453BE55A",
-      "agent_name": "Policy Compliance & Quality Reviewer (CrewAI Agent 3)",
-      "stage": "review_response (rev=0)",
-      "duration_ms": 3329,
-      "timestamp": "2026-12-04T08:25:41.329440+00:00",
-      "inputs": {
-        "draft_len": 418,
-        "conflicts_detected": false
-      },
-      "outputs": {
-        "decision": "APPROVE_FOR_HUMAN_REVIEW",
-        "claim_verifications": [
-          {
-            "claim": "As a postgraduate student, you may borrow up to 6 books simultaneously from the library for a loan period of 21 days",
-            "status": "SUPPORTED",
-            "citation": "[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]",
-            "evidence_snippet": "Postgraduate students and PhD scholars may borrow up to 6 books for 21 days.",
-            "notes": "Directly supported by Section 4.1 of the retrieved library circulation rules."
-          },
-          {
-            "claim": "Overdue general-circulation books incur a fine of INR 5 per day per volume",
-            "status": "SUPPORTED",
-            "citation": "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]",
-            "evidence_snippet": "Overdue general-circulation books incur a fine of INR 5 per day per volume.",
-            "notes": "Directly supported by Section 4.2 of the retrieved library circulation rules."
+            "notes": "Directly supported by Section 4.2."
           }
         ],
         "verified_citations": [
@@ -211,27 +197,73 @@
         "factual_confidence": 1.0,
         "revision_instructions": "",
         "escalation_reasons": [],
-        "reviewer_summary": "All claims in the draft answer are fully supported by the retrieved evidence, citations are correct and valid, and no conflicts or escalation triggers were found by the A2A Specialist."
+        "reviewer_summary": "All claims made in the staff-edited response are fully supported by the retrieved policy evidence and properly cited. The response answers all parts of the user's query accurately."
+      }
+    },
+    {
+      "id": 15,
+      "enquiry_id": "ENQ-531322DD",
+      "agent_name": "Policy Compliance & Quality Reviewer (CrewAI Agent 3)",
+      "stage": "review_response (rev=0)",
+      "duration_ms": 10602,
+      "timestamp": "2026-12-04T09:38:58.137975+00:00",
+      "inputs": {
+        "draft_len": 641,
+        "conflicts_detected": false
+      },
+      "outputs": {
+        "decision": "APPROVE_FOR_HUMAN_REVIEW",
+        "claim_verifications": [
+          {
+            "claim": "Postgraduate students may borrow up to 6 books simultaneously for a loan period of 21 days",
+            "status": "SUPPORTED",
+            "citation": "[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]",
+            "evidence_snippet": "Postgraduate students and PhD scholars may borrow up to 6 books for 21 days.",
+            "notes": "Directly supported by Section 4.1 of the retrieved library circulation rules."
+          },
+          {
+            "claim": "For overdue general-circulation books, the fine is INR 5 per day per volume",
+            "status": "SUPPORTED",
+            "citation": "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]",
+            "evidence_snippet": "Overdue general-circulation books incur a fine of INR 5 per day per volume.",
+            "notes": "Directly supported by Section 4.2 of the retrieved library circulation rules."
+          },
+          {
+            "claim": "Up to 2 online renewals are permitted if no hold has been placed on the item",
+            "status": "SUPPORTED",
+            "citation": "[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]",
+            "evidence_snippet": "Up to 2 online renewals are allowed if no hold is placed.",
+            "notes": "Directly supported by Section 4.1 of the retrieved library circulation rules."
+          }
+        ],
+        "verified_citations": [
+          "[Source: Library_Circulation_Rules_2026.pdf, Page 1, Section 4.1]",
+          "[Source: Library_Circulation_Rules_2026.pdf, Page 2, Section 4.2]"
+        ],
+        "factual_confidence": 1.0,
+        "revision_instructions": "",
+        "escalation_reasons": [],
+        "reviewer_summary": "All claims in the draft are fully supported by the retrieved evidence and verified citations from the Library Circulation Rules. No policy conflicts or missing evidence detected."
       }
     }
   ],
   "audit_ledger_sample": [
     {
-      "id": 13,
-      "enquiry_id": "ENQ-9D507F16",
+      "id": 22,
+      "enquiry_id": "ENQ-55C89C0A",
       "event_type": "HUMAN_REJECTED",
       "actor": "Dr. Meera Nair (Academic Affairs)",
-      "timestamp": "2026-12-04T08:25:50.617047+00:00",
+      "timestamp": "2026-12-04T09:39:08.106521+00:00",
       "details": {
         "notes": "Out of policy scope; redirected to Campus Security & Drone Lab Coordinator."
       }
     },
     {
-      "id": 12,
-      "enquiry_id": "ENQ-9D507F16",
+      "id": 21,
+      "enquiry_id": "ENQ-55C89C0A",
       "event_type": "LOGGED_UNANSWERED_VAULT",
       "actor": "retrieve_evidence",
-      "timestamp": "2026-12-04T08:25:50.567766+00:00",
+      "timestamp": "2026-12-04T09:39:07.940754+00:00",
       "details": {
         "retrieved_count": 2,
         "max_similarity": 0.3996,
@@ -241,23 +273,23 @@
       }
     },
     {
-      "id": 11,
-      "enquiry_id": "ENQ-9D507F16",
+      "id": 20,
+      "enquiry_id": "ENQ-55C89C0A",
       "event_type": "ENQUIRY_RECEIVED",
       "actor": "live_demo",
-      "timestamp": "2026-12-04T08:25:50.520773+00:00",
+      "timestamp": "2026-12-04T09:39:07.813542+00:00",
       "details": {
         "question": "Can I get a refund on my campus motorcycle parking permit and overnight drone lab access?"
       }
     },
     {
-      "id": 10,
-      "enquiry_id": "ENQ-453BE55A",
+      "id": 19,
+      "enquiry_id": "ENQ-531322DD",
       "event_type": "N8N_DELIVERY_ATTEMPT",
       "actor": "trigger_n8n_and_deliver",
-      "timestamp": "2026-12-04T08:25:50.488170+00:00",
+      "timestamp": "2026-12-04T09:39:07.757667+00:00",
       "details": {
-        "idempotency_key": "6fb977aa008e06c934e95271fc912cd1e617d1e028fb8dff3b237e87b216ccfc",
+        "idempotency_key": "fd9fa6c004ac19ed2a079bbe17022b8f24c1ce86a7ebac88aefc81c48d535291",
         "n8n_execution_id": "",
         "message_id": "",
         "smtp_status": "N8N_UNAVAILABLE",
@@ -266,33 +298,33 @@
       }
     },
     {
-      "id": 9,
-      "enquiry_id": "ENQ-453BE55A",
+      "id": 18,
+      "enquiry_id": "ENQ-531322DD",
       "event_type": "HUMAN_EDITED",
       "actor": "Chief Librarian",
-      "timestamp": "2026-12-04T08:25:46.374710+00:00",
+      "timestamp": "2026-12-04T09:39:03.604019+00:00",
       "details": {
         "notes": "Added remote digital library note and revalidated."
       }
     },
     {
-      "id": 8,
-      "enquiry_id": "ENQ-453BE55A",
+      "id": 17,
+      "enquiry_id": "ENQ-531322DD",
       "event_type": "ENQUIRY_RECEIVED",
       "actor": "live_demo",
-      "timestamp": "2026-12-04T08:25:31.705335+00:00",
+      "timestamp": "2026-12-04T09:38:43.227517+00:00",
       "details": {
         "question": "How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?"
       }
     },
     {
-      "id": 7,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 16,
+      "enquiry_id": "ENQ-45211627",
       "event_type": "N8N_DELIVERY_ATTEMPT",
       "actor": "trigger_n8n_and_deliver",
-      "timestamp": "2026-12-04T08:25:31.660655+00:00",
+      "timestamp": "2026-12-04T09:38:43.180811+00:00",
       "details": {
-        "idempotency_key": "239bb48e7d840f43fe84e30beae7d0cbd0524747dc2788fba55d0c97cb0e25ae",
+        "idempotency_key": "c7692c4af8135658d01c610404476bc88fc7cbcc19f32cc87eb81eb4ad400ff2",
         "n8n_execution_id": "",
         "message_id": "",
         "smtp_status": "N8N_UNAVAILABLE",
@@ -301,33 +333,33 @@
       }
     },
     {
-      "id": 6,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 15,
+      "enquiry_id": "ENQ-45211627",
       "event_type": "HUMAN_APPROVED",
       "actor": "Dr. Meera Nair (Academic Affairs)",
-      "timestamp": "2026-12-04T08:25:27.532501+00:00",
+      "timestamp": "2026-12-04T09:38:39.051372+00:00",
       "details": {
         "notes": "Verified medical certificate; approved transitional condonation review."
       }
     },
     {
-      "id": 5,
-      "enquiry_id": "ENQ-D97DECAB",
+      "id": 14,
+      "enquiry_id": "ENQ-45211627",
       "event_type": "ENQUIRY_RECEIVED",
       "actor": "live_demo",
-      "timestamp": "2026-12-04T08:25:13.046321+00:00",
+      "timestamp": "2026-12-04T09:38:14.230121+00:00",
       "details": {
         "question": "I have 72% attendance due to hospitalization. Can I write my end-semester exams?"
       }
     },
     {
-      "id": 4,
-      "enquiry_id": "ENQ-4A77B7C5",
-      "event_type": "ENQUIRY_RECEIVED",
-      "actor": "live_demo",
-      "timestamp": "2026-12-04T08:23:24.515744+00:00",
+      "id": 13,
+      "enquiry_id": "ENQ-9D507F16",
+      "event_type": "HUMAN_REJECTED",
+      "actor": "Dr. Meera Nair (Academic Affairs)",
+      "timestamp": "2026-12-04T08:25:50.617047+00:00",
       "details": {
-        "question": "How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?"
+        "notes": "Out of policy scope; redirected to Campus Security & Drone Lab Coordinator."
       }
     }
   ]

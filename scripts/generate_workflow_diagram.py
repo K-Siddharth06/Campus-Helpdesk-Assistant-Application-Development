@@ -34,7 +34,7 @@ SVG_CONTENT = """<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="92
     </style>
   </defs>
   <rect class="bg" width="1280" height="920"/>
-  <text class="h1" x="640" y="38" text-anchor="middle">CAMPUSOS – Intelligent Campus Operations: 11-Step Multi-Agent + A2A + HITL + n8n Flow</text>
+  <text class="h1" x="640" y="38" text-anchor="middle">Campus Helpdesk Assistant: 11-Step Multi-Agent + A2A + HITL + n8n Flow</text>
 
   <!-- Step 01-03 -->
   <rect class="node" x="40" y="70" width="230" height="74"/>
@@ -165,7 +165,7 @@ def render_png(out_path: Path) -> None:
         (330, 805, 750, 887, "#10B981", "10. trigger_n8n_and_deliver (:5678)", "SHA-256 Idempotency + SMTP"),
         (810, 805, 1240, 887, "#10B981", "11. verify_email_receipt_imap()", "IMAP4_SSL Mailbox Proof"),
     ]
-    draw.text((280, 24), "CAMPUSOS - 11-Step Multi-Agent + A2A + HITL + n8n Workflow", fill="#FFD600", font=font_title)
+    draw.text((250, 24), "Campus Helpdesk Assistant - 11-Step Multi-Agent + A2A + HITL + n8n Workflow", fill="#FFD600", font=font_title)
     for x1, y1, x2, y2, color, title, sub in boxes:
         draw.rounded_rectangle([x1, y1, x2, y2], radius=10, fill="#141414", outline=color, width=2)
         draw.text((x1 + 12, y1 + 14), title, fill="#F9FAFB", font=font_title)

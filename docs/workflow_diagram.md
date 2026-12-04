@@ -1,6 +1,6 @@
-# CAMPUSOS – End-to-End Workflow Diagram
+# Campus Helpdesk Assistant – End-to-End Workflow Diagram
 
-![CAMPUSOS Workflow Diagram](campusos_workflow_diagram.png)
+![Campus Helpdesk Assistant Workflow Diagram](campusos_workflow_diagram.png)
 
 ```mermaid
 flowchart TD

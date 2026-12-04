@@ -1,6 +1,6 @@
-# CAMPUSOS – Intelligent Campus Operations
+# Campus Helpdesk Assistant
 
-A multi-agent, policy-grounded **Campus Helpdesk Assistant** (**CAMPUSOS**) built with **LangGraph** (`SqliteSaver`), **CrewAI**, **ChromaDB RAG** (`all-MiniLM-L6-v2`), the **Agent-to-Agent (A2A) protocol** (`a2a-sdk`), a **12-module yellow-and-black Streamlit UI**, and **n8n** workflow automation with independent **IMAP** email receipt verification.
+A multi-agent, policy-grounded **Campus Helpdesk Assistant** built with **LangGraph** (`SqliteSaver`), **CrewAI**, **ChromaDB RAG** (`all-MiniLM-L6-v2`), the **Agent-to-Agent (A2A) protocol** (`a2a-sdk`), a **12-module yellow-and-black Streamlit UI**, and **n8n** workflow automation with independent **IMAP** email receipt verification.
 
 ---
 
@@ -22,7 +22,7 @@ A multi-agent, policy-grounded **Campus Helpdesk Assistant** (**CAMPUSOS**) buil
 
 ## 2. Workflow Architecture & Diagram
 
-![CAMPUSOS Workflow Diagram](docs/campusos_workflow_diagram.png)
+![Campus Helpdesk Assistant Workflow Diagram](docs/campusos_workflow_diagram.png)
 
 Full Mermaid & vector diagrams: [docs/workflow_diagram.md](docs/workflow_diagram.md) • [docs/campusos_workflow_diagram.svg](docs/campusos_workflow_diagram.svg)
 
@@ -75,7 +75,7 @@ Terminal 1 — **Separate-Process A2A Policy Specialist (Port 8100)**:
 python -m a2a_specialist.server
 ```
 
-Terminal 2 — **12-Module CAMPUSOS Streamlit App (Port 8501)**:
+Terminal 2 — **12-Module Campus Helpdesk Assistant Streamlit App (Port 8501)**:
 ```bash
 streamlit run app.py --server.port 8501
 ```
