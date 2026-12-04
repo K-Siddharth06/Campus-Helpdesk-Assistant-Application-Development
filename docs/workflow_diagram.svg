@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <style>
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 10; }
+      .agent { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; rx: 10; }
+      .a2a { fill: #fdf4ff; stroke: #9333ea; stroke-width: 2; rx: 10; }
+      .hitl { fill: #fff7ed; stroke: #ea580c; stroke-width: 2; rx: 10; }
+      .n8n { fill: #ecfdf5; stroke: #059669; stroke-width: 2; rx: 10; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11.5px; fill: #475569; }
+      .edge { stroke: #334155; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .label { font-size: 11px; fill: #334155; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="680" fill="#ffffff"/>
+  <text x="560" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Campus Helpdesk Assistant — Multi-Agent + A2A + LangGraph + HITL + n8n Architecture</text>
+
+  <!-- Row 1: Ingress -->
+  <rect class="box" x="40" y="70" width="200" height="68"/>
+  <text class="title" x="140" y="98" text-anchor="middle">Student / Staff Enquiry</text>
+  <text class="sub" x="140" y="118" text-anchor="middle">Attendance / Exams / Fees / Library</text>
+
+  <rect class="n8n" x="300" y="70" width="230" height="68"/>
+  <text class="title" x="415" y="98" text-anchor="middle">n8n Inbound Webhook</text>
+  <text class="sub" x="415" y="118" text-anchor="middle">POST /webhook/campus-enquiry</text>
+
+  <rect class="box" x="590" y="70" width="240" height="68"/>
+  <text class="title" x="710" y="98" text-anchor="middle">FastAPI Orchestrator (:8000)</text>
+  <text class="sub" x="710" y="118" text-anchor="middle">POST /api/v1/enquiries + SQLite</text>
+
+  <!-- Row 2: LangGraph + CrewAI + RAG -->
+  <rect class="agent" x="590" y="185" width="240" height="72"/>
+  <text class="title" x="710" y="213" text-anchor="middle">LangGraph: Enquiry Intake</text>
+  <text class="sub" x="710" y="233" text-anchor="middle">CrewAI Enquiry Agent (Triage &amp; Queries)</text>
+
+  <rect class="box" x="300" y="185" width="230" height="72"/>
+  <text class="title" x="415" y="213" text-anchor="middle">LangGraph: RAG Retrieval</text>
+  <text class="sub" x="415" y="233" text-anchor="middle">ChromaDB + Page &amp; Section Citations</text>
+
+  <!-- Row 3: A2A Separate Process -->
+  <rect class="a2a" x="40" y="305" width="490" height="84"/>
+  <text class="title" x="285" y="333" text-anchor="middle">Separate OS Process: A2A Policy Specialist Server (:8001)</text>
+  <text class="sub" x="285" y="353" text-anchor="middle">a2a-sdk AgentCard (/.well-known/agent-card.json) + JSON-RPC message/send</text>
+  <text class="sub" x="285" y="372" text-anchor="middle">CrewAI Policy Specialist Agent: Conflict Detection &amp; Missing-Evidence Audit</text>
+
+  <rect class="agent" x="590" y="305" width="240" height="84"/>
+  <text class="title" x="710" y="333" text-anchor="middle">LangGraph: Response Review</text>
+  <text class="sub" x="710" y="353" text-anchor="middle">CrewAI Enquiry + Response Reviewer</text>
+  <text class="sub" x="710" y="372" text-anchor="middle">Grounding &amp; Citation Verification</text>
+
+  <!-- Routing Gate -->
+  <rect class="hitl" x="875" y="305" width="210" height="84"/>
+  <text class="title" x="980" y="333" text-anchor="middle">LangGraph Conditional Gate</text>
+  <text class="sub" x="980" y="353" text-anchor="middle">Conflict / Missing Evidence /</text>
+  <text class="sub" x="980" y="370" text-anchor="middle">Exceptional Request?</text>
+
+  <!-- Row 4: HITL vs Auto -->
+  <rect class="hitl" x="590" y="440" width="250" height="80"/>
+  <text class="title" x="715" y="468" text-anchor="middle">LangGraph interrupt() — HITL</text>
+  <text class="sub" x="715" y="488" text-anchor="middle">Streamlit Staff Review Queue</text>
+  <text class="sub" x="715" y="505" text-anchor="middle">Approve (Edit) or Reject Ticket</text>
+
+  <rect class="box" x="875" y="440" width="210" height="80"/>
+  <text class="title" x="980" y="472" text-anchor="middle">Routine Auto-Approve</text>
+  <text class="sub" x="980" y="492" text-anchor="middle">Logged via n8n Outcomes API</text>
+
+  <!-- Row 5: n8n Resume, Outcome Log, Real Email, IMAP Verification -->
+  <rect class="n8n" x="300" y="440" width="230" height="80"/>
+  <text class="title" x="415" y="468" text-anchor="middle">n8n Wait &amp; Outcome Logger</text>
+  <text class="sub" x="415" y="488" text-anchor="middle">Resumed via resumeUrl callback</text>
+  <text class="sub" x="415" y="505" text-anchor="middle">Records outcome to JSONL + SQLite</text>
+
+  <rect class="n8n" x="40" y="440" width="200" height="80"/>
+  <text class="title" x="140" y="468" text-anchor="middle">n8n Send Email (SMTP)</text>
+  <text class="sub" x="140" y="488" text-anchor="middle">Human-Approved Output Only</text>
+  <text class="sub" x="140" y="505" text-anchor="middle">Sent to Test Inbox</text>
+
+  <rect class="box" x="40" y="565" width="490" height="72"/>
+  <text class="title" x="285" y="594" text-anchor="middle">Real Email Receipt Verification (scripts/verify_email_receipt.py)</text>
+  <text class="sub" x="285" y="614" text-anchor="middle">Polls Test Inbox via IMAP4_SSL, verifies Message-ID, subject &amp; approved body -> evidence/</text>
+
+  <!-- Connectors -->
+  <path class="edge" d="M240,104 L300,104"/>
+  <path class="edge" d="M530,104 L590,104"/>
+  <path class="edge" d="M710,138 L710,185"/>
+  <path class="edge" d="M590,221 L530,221"/>
+  <path class="edge" d="M415,257 L415,305"/>
+  <path class="edge" d="M530,347 L590,347"/>
+  <path class="edge" d="M830,347 L875,347"/>
+
+  <path class="edge" d="M980,389 L980,440"/>
+  <text class="label" x="990" y="420">No (Clear)</text>
+
+  <path class="edge" d="M875,365 L715,440"/>
+  <text class="label" x="755" y="408">Yes (Escalate)</text>
+
+  <path class="edge" d="M590,480 L530,480"/>
+  <text class="label" x="560" y="470">Decision</text>
+
+  <path class="edge" d="M300,480 L240,480"/>
+  <text class="label" x="270" y="470">Approved</text>
+
+  <path class="edge" d="M140,520 L140,565"/>
+</svg>

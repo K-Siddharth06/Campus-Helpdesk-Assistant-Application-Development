@@ -1,0 +1,670 @@
+{
+  "routine_library_ticket": {
+    "ticket_id": "TKT-F72F0354",
+    "enquiry_id": "ENQ-9DD85245",
+    "created_at": "2026-12-04T05:15:32.476116+00:00",
+    "updated_at": "2026-12-04T05:15:32.476116+00:00",
+    "requester_name": "Riya Verma",
+    "requester_email": "riya.verma@example.edu",
+    "question": "How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?",
+    "student_program": "M.Tech (PG)",
+    "source_channel": "live_demo",
+    "status": "APPROVED_AUTO",
+    "category": "library",
+    "classification": {
+      "category": "library",
+      "intent_summary": "Inquire about library borrowing limits, loan periods, and overdue fines for a postgraduate M.Tech student.",
+      "search_queries": [
+        "How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?",
+        "postgraduate M.Tech library book borrowing limit loan duration",
+        "library book loan period postgraduate students",
+        "library overdue fine per day postgraduate"
+      ],
+      "is_exceptional_request": false,
+      "exceptional_indicators": []
+    },
+    "retrieved_passages": [
+      {
+        "chunk_id": "library_rules_and_circulation_2026_p1_s1_c0",
+        "source_file": "library_rules_and_circulation_2026.pdf",
+        "doc_id": "LIB-POL-2026",
+        "doc_title": "Central Library Rules, Circulation & Digital Access Policy (2026)",
+        "effective_date": "2026-07-01",
+        "page": 1,
+        "section": "Section 4.1 Borrowing Limits and Loan Periods",
+        "text": "Section 4.1 Borrowing Limits and Loan Periods\nUndergraduate students may borrow up to 4 books simultaneously for a loan period of 14 days.\nPostgraduate students and PhD scholars may borrow up to 6 books for a loan period of 21 days.\nUp to two renewals are permitted online if no other user has placed a hold on the title. Reference\nbooks, bound periodicals, and course-reserve textbooks are strictly for in-library consultation or\novernight issue between 8:00 PM and 9:00 AM.",
+        "relevance_score": 0.6991
+      },
+      {
+        "chunk_id": "library_rules_and_circulation_2026_p2_s0_c0",
+        "source_file": "library_rules_and_circulation_2026.pdf",
+        "doc_id": "LIB-POL-2026",
+        "doc_title": "Central Library Rules, Circulation & Digital Access Policy (2026)",
+        "effective_date": "2026-07-01",
+        "page": 2,
+        "section": "Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access",
+        "text": "Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access\nOverdue general-circulation books incur a fine of INR 5 per day per volume. Overnight reserve items\nreturned after 9:00 AM incur a fine of INR 25 per hour.\nIf a borrowed book is lost or damaged beyond repair, the borrower must replace it with the latest print\nedition of the same title plus pay a cataloging and processing fee of INR 250. Remote off-campus\naccess to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via institutional SSO\nlogin.",
+        "relevance_score": 0.6599
+      },
+      {
+        "chunk_id": "library_rules_and_circulation_2026_p1_s0_c0",
+        "source_file": "library_rules_and_circulation_2026.pdf",
+        "doc_id": "LIB-POL-2026",
+        "doc_title": "Central Library Rules, Circulation & Digital Access Policy (2026)",
+        "effective_date": "2026-07-01",
+        "page": 1,
+        "section": "General",
+        "text": "Central Library Rules, Circulation & Digital Access Policy (2026)\nDocument ID: LIB-POL-2026 | Effective Date: 2026-07-01 | Authority: Chief Librarian & Library Committee",
+        "relevance_score": 0.5568
+      },
+      {
+        "chunk_id": "fees_and_scholarships_policy_2026_p1_s1_c0",
+        "source_file": "fees_and_scholarships_policy_2026.pdf",
+        "doc_id": "FIN-POL-2026",
+        "doc_title": "Campus Finance & Student Accounts Policy (AY 2026-27)",
+        "effective_date": "2026-06-15",
+        "page": 1,
+        "section": "Section 3.1 Semester Tuition Deadlines and Late Fee Penalties",
+        "text": "Section 3.1 Semester Tuition Deadlines and Late Fee Penalties\nSemester tuition and academic fees must be remitted on or before August 15 for the Autumn semester\nand January 15 for the Spring semester via the student ERP portal.\nPayments made after the due date attract a mandatory late fee of INR 500 per week (or part thereof)\nfor up to 4 weeks. Accounts remaining unpaid beyond 4 weeks incur temporary course registration\nsuspension and withholding of examination hall tickets.",
+        "relevance_score": 0.5436
+      },
+      {
+        "chunk_id": "circular_2026_fee_and_reeval_amendment_p1_s1_c0",
+        "source_file": "circular_2026_fee_and_reeval_amendment.pdf",
+        "doc_id": "FIN/2026/09",
+        "doc_title": "Circular No. FIN/2026/09: Late Fee Relief & Revised Re-evaluation",
+        "effective_date": "2026-09-15",
+        "page": 1,
+        "section": "Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants",
+        "text": "Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants\nDue to delays in state and central government scholarship portals, the INR 500/week late fee penalty\nstipulated in Section 3.1 of the Campus Finance Policy (FIN-POL-2026) is temporarily waived through\nNovember 30, 2026 for students who upload a verified pending scholarship acknowledgement receipt\nto the Accounts Office.\nHowever, self-financed students without an approved scholarship acknowledgement remain subject to\nthe standard INR 500/week late penalty.",
+        "relevance_score": 0.5428
+      },
+      {
+        "chunk_id": "academic_attendance_handbook_2025_p3_s0_c0",
+        "source_file": "academic_attendance_handbook_2025.pdf",
+        "doc_id": "ACAD-HB-2025",
+        "doc_title": "National Institute of Technology - Academic & Examination",
+        "effective_date": "2025-07-01",
+        "page": 3,
+        "section": "Section 2.1 Examination Eligibility and Hall Ticket Issuance",
+        "text": "Section 2.1 Examination Eligibility and Hall Ticket Issuance\nEnd-semester examination hall tickets are generated electronically 5 days prior to the commencement\nof examinations. Eligibility requires (a) at least 75% attendance or an approved Section 1.2\ncondonation, and (b) zero outstanding tuition, hostel, or library dues.",
+        "relevance_score": 0.524
+      }
+    ],
+    "citations": [
+      "[library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods]",
+      "[library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]"
+    ],
+    "specialist_assessment": {
+      "a2a_task_id": "c6a3e68c-3d31-4aed-a1f6-bc4d2f4340c7",
+      "a2a_context_id": "9be96779-04b9-4cda-a07f-785415a12c5a",
+      "agent_name": "Campus Policy Specialist (A2A)",
+      "summary": "Postgraduate students may borrow up to 6 books simultaneously from the library for a loan period of 21 days. Overdue general-circulation books incur a fine of INR 5 per day per volume.",
+      "applicable_rules": [
+        "Postgraduate students and PhD scholars may borrow up to 6 books for a loan period of 21 days [library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods]",
+        "Overdue general-circulation books incur a fine of INR 5 per day per volume [library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]"
+      ],
+      "conflicts": [],
+      "missing_evidence": false,
+      "missing_evidence_reason": "",
+      "is_exceptional_case": false,
+      "requires_human_approval": false,
+      "escalation_reasons": [],
+      "confidence": 1.0,
+      "citations": [
+        "[library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods]",
+        "[library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]"
+      ]
+    },
+    "a2a_exchange": {
+      "protocol": "A2A (JSON-RPC)",
+      "specialist_url": "http://127.0.0.1:8001",
+      "agent_card": {
+        "name": "Campus Policy & Conflict Resolution Specialist",
+        "version": "1.0.0",
+        "skills": [
+          "policy-conflict-analysis"
+        ],
+        "interfaces": [
+          "http://127.0.0.1:8001/"
+        ]
+      },
+      "request": {
+        "message_id": "msg-7aa650a1be",
+        "question": "How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?",
+        "passages_sent": 6
+      },
+      "response": {
+        "task_id": "c6a3e68c-3d31-4aed-a1f6-bc4d2f4340c7",
+        "context_id": "9be96779-04b9-4cda-a07f-785415a12c5a",
+        "events_count": 1,
+        "events": [
+          {
+            "task": {
+              "id": "c6a3e68c-3d31-4aed-a1f6-bc4d2f4340c7",
+              "context_id": "9be96779-04b9-4cda-a07f-785415a12c5a",
+              "status": {
+                "state": "TASK_STATE_COMPLETED",
+                "message": {
+                  "message_id": "da381607-9fcc-4e5b-9d61-f0c7298b464f",
+                  "context_id": "9be96779-04b9-4cda-a07f-785415a12c5a",
+                  "task_id": "c6a3e68c-3d31-4aed-a1f6-bc4d2f4340c7",
+                  "role": "ROLE_AGENT",
+                  "parts": [
+                    {
+                      "text": "{\n  \"a2a_task_id\": \"c6a3e68c-3d31-4aed-a1f6-bc4d2f4340c7\",\n  \"a2a_context_id\": \"9be96779-04b9-4cda-a07f-785415a12c5a\",\n  \"agent_name\": \"Campus Policy Specialist (A2A)\",\n  \"summary\": \"Postgraduate students may borrow up to 6 books simultaneously from the library for a loan period of 21 days. Overdue general-circulation books incur a fine of INR 5 per day per volume.\",\n  \"applicable_rules\": [\n    \"Postgraduate students and PhD scholars may borrow up to 6 books for a loan period of 21 days [library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods]\",\n    \"Overdue general-circulation books incur a fine of INR 5 per day per volume [library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]\"\n  ],\n  \"conflicts\": [],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"is_exceptional_case\": false,\n  \"requires_human_approval\": false,\n  \"escalation_reasons\": [],\n  \"confidence\": 1.0,\n  \"citations\": [\n    \"[library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods]\",\n    \"[library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]\"\n  ],\n  \"raw_a2a_exchange\": {}\n}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                },
+                "timestamp": "2026-12-04T05:15:26.087091Z"
+              },
+              "artifacts": [
+                {
+                  "artifact_id": "0fbc9cb7-ee60-4a30-b11b-3d2a95c15a39",
+                  "name": "policy_specialist_assessment.json",
+                  "parts": [
+                    {
+                      "text": "{\n  \"a2a_task_id\": \"c6a3e68c-3d31-4aed-a1f6-bc4d2f4340c7\",\n  \"a2a_context_id\": \"9be96779-04b9-4cda-a07f-785415a12c5a\",\n  \"agent_name\": \"Campus Policy Specialist (A2A)\",\n  \"summary\": \"Postgraduate students may borrow up to 6 books simultaneously from the library for a loan period of 21 days. Overdue general-circulation books incur a fine of INR 5 per day per volume.\",\n  \"applicable_rules\": [\n    \"Postgraduate students and PhD scholars may borrow up to 6 books for a loan period of 21 days [library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods]\",\n    \"Overdue general-circulation books incur a fine of INR 5 per day per volume [library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]\"\n  ],\n  \"conflicts\": [],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"is_exceptional_case\": false,\n  \"requires_human_approval\": false,\n  \"escalation_reasons\": [],\n  \"confidence\": 1.0,\n  \"citations\": [\n    \"[library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods]\",\n    \"[library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]\"\n  ],\n  \"raw_a2a_exchange\": {}\n}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                }
+              ],
+              "history": [
+                {
+                  "message_id": "msg-7aa650a1be",
+                  "context_id": "9be96779-04b9-4cda-a07f-785415a12c5a",
+                  "task_id": "c6a3e68c-3d31-4aed-a1f6-bc4d2f4340c7",
+                  "role": "ROLE_USER",
+                  "parts": [
+                    {
+                      "text": "{\"question\": \"How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?\", \"classification\": {\"category\": \"library\", \"intent_summary\": \"Inquire about library borrowing limits, loan periods, and overdue fines for a postgraduate M.Tech student.\", \"search_queries\": [\"How many books can a postgraduate student borrow from the library, for how many days, and what is the overdue fine per day?\", \"postgraduate M.Tech library book borrowing limit loan duration\", \"library book loan period postgraduate students\", \"library overdue fine per day postgraduate\"], \"is_exceptional_request\": false, \"exceptional_indicators\": []}, \"passages\": [{\"chunk_id\": \"library_rules_and_circulation_2026_p1_s1_c0\", \"source_file\": \"library_rules_and_circulation_2026.pdf\", \"doc_id\": \"LIB-POL-2026\", \"doc_title\": \"Central Library Rules, Circulation & Digital Access Policy (2026)\", \"effective_date\": \"2026-07-01\", \"page\": 1, \"section\": \"Section 4.1 Borrowing Limits and Loan Periods\", \"text\": \"Section 4.1 Borrowing Limits and Loan Periods\\nUndergraduate students may borrow up to 4 books simultaneously for a loan period of 14 days.\\nPostgraduate students and PhD scholars may borrow up to 6 books for a loan period of 21 days.\\nUp to two renewals are permitted online if no other user has placed a hold on the title. Reference\\nbooks, bound periodicals, and course-reserve textbooks are strictly for in-library consultation or\\novernight issue between 8:00 PM and 9:00 AM.\", \"relevance_score\": 0.6991}, {\"chunk_id\": \"library_rules_and_circulation_2026_p2_s0_c0\", \"source_file\": \"library_rules_and_circulation_2026.pdf\", \"doc_id\": \"LIB-POL-2026\", \"doc_title\": \"Central Library Rules, Circulation & Digital Access Policy (2026)\", \"effective_date\": \"2026-07-01\", \"page\": 2, \"section\": \"Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access\", \"text\": \"Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access\\nOverdue general-circulation books incur a fine of INR 5 per day per volume. Overnight reserve items\\nreturned after 9:00 AM incur a fine of INR 25 per hour.\\nIf a borrowed book is lost or damaged beyond repair, the borrower must replace it with the latest print\\nedition of the same title plus pay a cataloging and processing fee of INR 250. Remote off-campus\\naccess to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via institutional SSO\\nlogin.\", \"relevance_score\": 0.6599}, {\"chunk_id\": \"library_rules_and_circulation_2026_p1_s0_c0\", \"source_file\": \"library_rules_and_circulation_2026.pdf\", \"doc_id\": \"LIB-POL-2026\", \"doc_title\": \"Central Library Rules, Circulation & Digital Access Policy (2026)\", \"effective_date\": \"2026-07-01\", \"page\": 1, \"section\": \"General\", \"text\": \"Central Library Rules, Circulation & Digital Access Policy (2026)\\nDocument ID: LIB-POL-2026 | Effective Date: 2026-07-01 | Authority: Chief Librarian & Library Committee\", \"relevance_score\": 0.5568}, {\"chunk_id\": \"fees_and_scholarships_policy_2026_p1_s1_c0\", \"source_file\": \"fees_and_scholarships_policy_2026.pdf\", \"doc_id\": \"FIN-POL-2026\", \"doc_title\": \"Campus Finance & Student Accounts Policy (AY 2026-27)\", \"effective_date\": \"2026-06-15\", \"page\": 1, \"section\": \"Section 3.1 Semester Tuition Deadlines and Late Fee Penalties\", \"text\": \"Section 3.1 Semester Tuition Deadlines and Late Fee Penalties\\nSemester tuition and academic fees must be remitted on or before August 15 for the Autumn semester\\nand January 15 for the Spring semester via the student ERP portal.\\nPayments made after the due date attract a mandatory late fee of INR 500 per week (or part thereof)\\nfor up to 4 weeks. Accounts remaining unpaid beyond 4 weeks incur temporary course registration\\nsuspension and withholding of examination hall tickets.\", \"relevance_score\": 0.5436}, {\"chunk_id\": \"circular_2026_fee_and_reeval_amendment_p1_s1_c0\", \"source_file\": \"circular_2026_fee_and_reeval_amendment.pdf\", \"doc_id\": \"FIN/2026/09\", \"doc_title\": \"Circular No. FIN/2026/09: Late Fee Relief & Revised Re-evaluation\", \"effective_date\": \"2026-09-15\", \"page\": 1, \"section\": \"Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants\", \"text\": \"Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants\\nDue to delays in state and central government scholarship portals, the INR 500/week late fee penalty\\nstipulated in Section 3.1 of the Campus Finance Policy (FIN-POL-2026) is temporarily waived through\\nNovember 30, 2026 for students who upload a verified pending scholarship acknowledgement receipt\\nto the Accounts Office.\\nHowever, self-financed students without an approved scholarship acknowledgement remain subject to\\nthe standard INR 500/week late penalty.\", \"relevance_score\": 0.5428}, {\"chunk_id\": \"academic_attendance_handbook_2025_p3_s0_c0\", \"source_file\": \"academic_attendance_handbook_2025.pdf\", \"doc_id\": \"ACAD-HB-2025\", \"doc_title\": \"National Institute of Technology - Academic & Examination\", \"effective_date\": \"2025-07-01\", \"page\": 3, \"section\": \"Section 2.1 Examination Eligibility and Hall Ticket Issuance\", \"text\": \"Section 2.1 Examination Eligibility and Hall Ticket Issuance\\nEnd-semester examination hall tickets are generated electronically 5 days prior to the commencement\\nof examinations. Eligibility requires (a) at least 75% attendance or an approved Section 1.2\\ncondonation, and (b) zero outstanding tuition, hostel, or library dues.\", \"relevance_score\": 0.524}]}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "conflicts": [],
+    "missing_evidence": false,
+    "requires_human_approval": false,
+    "escalation_reasons": [],
+    "draft_response": "Dear Riya Verma,\n\nThank you for reaching out to the Campus Helpdesk regarding the library borrowing policies. \n\nBased on the Central Library Rules, Circulation & Digital Access Policy (2026), here are the details regarding book borrowing and fines for postgraduate students:\n\n* **Borrowing Limit & Loan Period:** Postgraduate students and PhD scholars may borrow up to **6 books** simultaneously for a loan period of **21 days** [library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods].\n* **Renewals:** Up to two renewals are permitted online, provided no other user has placed a hold on the title [library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods].\n* **Overdue Fines:** Overdue general-circulation books incur a fine of **INR 5 per day per volume** [library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access].\n\nPlease let us know if you have any further questions regarding library services or digital access resources.\n\nBest regards,\n\nCampus Helpdesk Enquiry Agent",
+    "final_response": "Dear Riya Verma,\n\nThank you for reaching out to the Campus Helpdesk regarding the library borrowing policies. \n\nBased on the Central Library Rules, Circulation & Digital Access Policy (2026), here are the details regarding book borrowing and fines for postgraduate students:\n\n* **Borrowing Limit & Loan Period:** Postgraduate students and PhD scholars may borrow up to **6 books** simultaneously for a loan period of **21 days** [library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods].\n* **Renewals:** Up to two renewals are permitted online, provided no other user has placed a hold on the title [library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods].\n* **Overdue Fines:** Overdue general-circulation books incur a fine of **INR 5 per day per volume** [library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access].\n\nPlease let us know if you have any further questions regarding library services or digital access resources.\n\nBest regards,\n\nCampus Helpdesk Enquiry Agent",
+    "reviewer_notes": "All claims in the draft response are fully grounded in the retrieved passages. The citations match the source documents accurately, there are no policy conflicts, and no evidence is missing. Human staff approval is not required.",
+    "human_decision": "auto_approved",
+    "human_reviewer": "Automated Policy Gate",
+    "human_decision_notes": "No conflicts, sufficient evidence, routine enquiry.",
+    "resume_url": null,
+    "n8n_callback_status": null,
+    "email_subject": "[Campus Helpdesk #TKT-F72F0354] Response to Your Enquiry"
+  },
+  "conflicting_attendance_ticket": {
+    "ticket_id": "TKT-32A26DA7",
+    "enquiry_id": "ENQ-2EA23D52",
+    "created_at": "2026-12-04T05:15:48.773340+00:00",
+    "updated_at": "2026-12-04T05:15:52.876282+00:00",
+    "requester_name": "Aarav Sharma",
+    "requester_email": "aarav.sharma@example.edu",
+    "question": "I am an undergraduate student in a laboratory-intensive course and my attendance is 67% due to hospitalization. Can I get medical condonation to write the end-semester exam?",
+    "student_program": "B.Tech (UG)",
+    "source_channel": "live_demo",
+    "status": "APPROVED_BY_STAFF",
+    "category": "attendance",
+    "classification": {
+      "category": "attendance",
+      "intent_summary": "An undergraduate student with 67% attendance in a lab-intensive course due to hospitalization seeks medical condonation to be eligible for the end-semester exam.",
+      "search_queries": [
+        "I am an undergraduate student in a laboratory-intensive course and my attendance is 67% due to hospitalization. Can I get medical condonation to write the end-semester exam?",
+        "medical condonation attendance undergraduate laboratory intensive course",
+        "minimum attendance requirement end semester exam lab course",
+        "hospitalization medical leave attendance waiver policy"
+      ],
+      "is_exceptional_request": true,
+      "exceptional_indicators": [
+        "medical condonation",
+        "hospitalization",
+        "borderline percentage below standard threshold",
+        "laboratory-intensive course specific rules"
+      ]
+    },
+    "retrieved_passages": [
+      {
+        "chunk_id": "academic_attendance_handbook_2025_p2_s0_c0",
+        "source_file": "academic_attendance_handbook_2025.pdf",
+        "doc_id": "ACAD-HB-2025",
+        "doc_title": "National Institute of Technology - Academic & Examination",
+        "effective_date": "2025-07-01",
+        "page": 2,
+        "section": "Section 1.2 Medical Condonation and Shortfall Policy",
+        "text": "Section 1.2 Medical Condonation and Shortfall Policy\nStudents whose attendance in a course falls between 65% and 74% solely due to prolonged\nhospitalization, surgery, or contagious medical illness may apply for attendance condonation.\nThe condonation application must be submitted within 7 working days of resuming classes,\naccompanied by an original hospital discharge summary and certification from the Campus Medical\nOfficer, and requires formal approval from the Dean of Academics. Under this handbook, no student\nwith less than 65% attendance shall be eligible for condonation.",
+        "relevance_score": 0.6798
+      },
+      {
+        "chunk_id": "circular_2026_attendance_amendment_p1_s2_c0",
+        "source_file": "circular_2026_attendance_amendment.pdf",
+        "doc_id": "ACAD/2026/14",
+        "doc_title": "Circular No. ACAD/2026/14: Revised Attendance & Condonation",
+        "effective_date": "2026-08-01",
+        "page": 1,
+        "section": "Section 1.2 Revised Medical Condonation Floor (70%)",
+        "text": "Section 1.2 Revised Medical Condonation Floor (70%)\nFor Autumn Semester 2026 onward, medical condonation may only be considered for students whose\nattendance is at least 70% (70% to 79% for laboratory courses; 70% to 74% for theory). Students\nfalling below 70% attendance are strictly detained regardless of medical grounds.\nNote: Clarification from the Academic Senate is still pending on whether students admitted prior to\n2025 remain governed by the earlier 65% medical condonation floor in Section 1.2 of the 2025\nHandbook. Any borderline case between 65% and 70% must be escalated to Academic Affairs staff for\nindividual determination.",
+        "relevance_score": 0.6675
+      },
+      {
+        "chunk_id": "circular_2026_attendance_amendment_p1_s1_c0",
+        "source_file": "circular_2026_attendance_amendment.pdf",
+        "doc_id": "ACAD/2026/14",
+        "doc_title": "Circular No. ACAD/2026/14: Revised Attendance & Condonation",
+        "effective_date": "2026-08-01",
+        "page": 1,
+        "section": "Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses",
+        "text": "Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses\nIn partial modification of the Academic & Examination Handbook (2025 Edition), the minimum\nattendance requirement for all laboratory-intensive, clinical, and design studio courses is increased\nfrom 75% to 80% effective Autumn Semester 2026.",
+        "relevance_score": 0.6657
+      },
+      {
+        "chunk_id": "academic_attendance_handbook_2025_p1_s1_c0",
+        "source_file": "academic_attendance_handbook_2025.pdf",
+        "doc_id": "ACAD-HB-2025",
+        "doc_title": "National Institute of Technology - Academic & Examination",
+        "effective_date": "2025-07-01",
+        "page": 1,
+        "section": "Section 1.1 General Attendance Requirement",
+        "text": "Section 1.1 General Attendance Requirement\nAll undergraduate and postgraduate students must maintain a minimum of 75% attendance in each\nregistered theory and laboratory course during a semester.\nAttendance is computed from the first scheduled instructional day through the last working day of the\nsemester as notified in the Academic Calendar. Participation in university-approved inter-collegiate\nsports or technical symposia may be counted as Duty Leave up to a maximum of 5 instructional days\nper semester with prior Faculty Advisor endorsement.",
+        "relevance_score": 0.665
+      },
+      {
+        "chunk_id": "academic_attendance_handbook_2025_p3_s0_c0",
+        "source_file": "academic_attendance_handbook_2025.pdf",
+        "doc_id": "ACAD-HB-2025",
+        "doc_title": "National Institute of Technology - Academic & Examination",
+        "effective_date": "2025-07-01",
+        "page": 3,
+        "section": "Section 2.1 Examination Eligibility and Hall Ticket Issuance",
+        "text": "Section 2.1 Examination Eligibility and Hall Ticket Issuance\nEnd-semester examination hall tickets are generated electronically 5 days prior to the commencement\nof examinations. Eligibility requires (a) at least 75% attendance or an approved Section 1.2\ncondonation, and (b) zero outstanding tuition, hostel, or library dues.",
+        "relevance_score": 0.6607
+      },
+      {
+        "chunk_id": "circular_2026_attendance_amendment_p1_s0_c0",
+        "source_file": "circular_2026_attendance_amendment.pdf",
+        "doc_id": "ACAD/2026/14",
+        "doc_title": "Circular No. ACAD/2026/14: Revised Attendance & Condonation",
+        "effective_date": "2026-08-01",
+        "page": 1,
+        "section": "General",
+        "text": "Circular No. ACAD/2026/14: Revised Attendance & Condonation\nRules\nDocument ID: ACAD/2026/14 | Effective Date: 2026-08-01 | Authority: Academic Council Standing Committee",
+        "relevance_score": 0.5669
+      }
+    ],
+    "citations": [
+      "[academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy]",
+      "[circular_2026_attendance_amendment.pdf, p. 1, Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses]",
+      "[circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]"
+    ],
+    "specialist_assessment": {
+      "a2a_task_id": "3695654e-140e-4fd9-a8db-a54296729195",
+      "a2a_context_id": "afc17119-8877-4cb8-8cc6-5bfe149df9ed",
+      "agent_name": "Campus Policy Specialist (A2A)",
+      "summary": "An undergraduate student with 67% attendance in a laboratory-intensive course due to hospitalization is seeking medical condonation to write the end-semester exam. Review of current policies reveals direct conflicts between the 2025 Handbook and the 2026 Attendance Amendment regarding laboratory course thresholds and medical condonation floors, along with an explicit ambiguity requiring individual staff determination for students caught in the 65%-70% borderline range.",
+      "applicable_rules": [
+        "Under the 2025 Handbook, students whose attendance falls between 65% and 74% solely due to prolonged hospitalization may apply for medical condonation, with 65% being the absolute minimum floor [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2].",
+        "The 2026 Amendment increases the minimum attendance requirement for laboratory-intensive courses to 80% effective Autumn Semester 2026 [circular_2026_attendance_amendment.pdf, p. 1, Section 1.1].",
+        "The 2026 Amendment establishes a revised medical condonation floor of 70% (70% to 79% for laboratory courses), stating that students falling below 70% are strictly detained regardless of medical grounds [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2].",
+        "The 2026 Amendment notes that clarification from the Academic Senate is pending on whether students admitted prior to 2025 remain governed by the 65% floor, and mandates that any borderline case between 65% and 70% must be escalated to Academic Affairs staff for individual determination [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2]."
+      ],
+      "conflicts": [
+        {
+          "conflict_id": "CONF-1",
+          "topic": "Medical Condonation Floor and Laboratory Course Thresholds",
+          "severity": "high",
+          "source_a": "academic_attendance_handbook_2025.pdf, p. 2, Section 1.2",
+          "rule_a": "Allows medical condonation for attendance between 65% and 74% (with 65% as the absolute minimum floor).",
+          "source_b": "circular_2026_attendance_amendment.pdf, p. 1, Section 1.2",
+          "rule_b": "Revises the medical condonation floor to 70% for Autumn Semester 2026 onward (70% to 79% for laboratory courses), declaring students below 70% strictly detained regardless of medical grounds.",
+          "resolution_status": "unresolved",
+          "explanation": "The 2026 circular modifies the 2025 handbook rules but leaves an ambiguity/conflict regarding students between 65% and 70%, noting that Senate clarification is pending on pre-2025 admissions and requiring individual escalation."
+        }
+      ],
+      "missing_evidence": false,
+      "missing_evidence_reason": "",
+      "is_exceptional_case": true,
+      "requires_human_approval": true,
+      "escalation_reasons": [
+        "The student's attendance (67%) falls within the ambiguous 65%-70% borderline range identified in the 2026 Amendment where Academic Senate clarification is still pending.",
+        "The student is requesting an exceptional medical condonation / waiver for a laboratory-intensive course under conflicting 2025 handbook rules (65% floor) and 2026 amendment rules (70% floor / strictly detained below 70%).",
+        "Mandates explicit escalation to Academic Affairs staff for individual determination under Section 1.2 of the 2026 Amendment."
+      ],
+      "confidence": 0.95,
+      "citations": [
+        "academic_attendance_handbook_2025.pdf, p. 2, Section 1.2",
+        "circular_2026_attendance_amendment.pdf, p. 1, Section 1.1",
+        "circular_2026_attendance_amendment.pdf, p. 1, Section 1.2",
+        "academic_attendance_handbook_2025.pdf, p. 1, Section 1.1",
+        "academic_attendance_handbook_2025.pdf, p. 3, Section 2.1"
+      ]
+    },
+    "a2a_exchange": {
+      "protocol": "A2A (JSON-RPC)",
+      "specialist_url": "http://127.0.0.1:8001",
+      "agent_card": {
+        "name": "Campus Policy & Conflict Resolution Specialist",
+        "version": "1.0.0",
+        "skills": [
+          "policy-conflict-analysis"
+        ],
+        "interfaces": [
+          "http://127.0.0.1:8001/"
+        ]
+      },
+      "request": {
+        "message_id": "msg-8109db6bf6",
+        "question": "I am an undergraduate student in a laboratory-intensive course and my attendance is 67% due to hospitalization. Can I get medical condonation to write the end-semester exam?",
+        "passages_sent": 6
+      },
+      "response": {
+        "task_id": "3695654e-140e-4fd9-a8db-a54296729195",
+        "context_id": "afc17119-8877-4cb8-8cc6-5bfe149df9ed",
+        "events_count": 1,
+        "events": [
+          {
+            "task": {
+              "id": "3695654e-140e-4fd9-a8db-a54296729195",
+              "context_id": "afc17119-8877-4cb8-8cc6-5bfe149df9ed",
+              "status": {
+                "state": "TASK_STATE_COMPLETED",
+                "message": {
+                  "message_id": "c1b1c684-39c0-4d20-a55f-f323dbf2075a",
+                  "context_id": "afc17119-8877-4cb8-8cc6-5bfe149df9ed",
+                  "task_id": "3695654e-140e-4fd9-a8db-a54296729195",
+                  "role": "ROLE_AGENT",
+                  "parts": [
+                    {
+                      "text": "{\n  \"a2a_task_id\": \"3695654e-140e-4fd9-a8db-a54296729195\",\n  \"a2a_context_id\": \"afc17119-8877-4cb8-8cc6-5bfe149df9ed\",\n  \"agent_name\": \"Campus Policy Specialist (A2A)\",\n  \"summary\": \"An undergraduate student with 67% attendance in a laboratory-intensive course due to hospitalization is seeking medical condonation to write the end-semester exam. Review of current policies reveals direct conflicts between the 2025 Handbook and the 2026 Attendance Amendment regarding laboratory course thresholds and medical condonation floors, along with an explicit ambiguity requiring individual staff determination for students caught in the 65%-70% borderline range.\",\n  \"applicable_rules\": [\n    \"Under the 2025 Handbook, students whose attendance falls between 65% and 74% solely due to prolonged hospitalization may apply for medical condonation, with 65% being the absolute minimum floor [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2].\",\n    \"The 2026 Amendment increases the minimum attendance requirement for laboratory-intensive courses to 80% effective Autumn Semester 2026 [circular_2026_attendance_amendment.pdf, p. 1, Section 1.1].\",\n    \"The 2026 Amendment establishes a revised medical condonation floor of 70% (70% to 79% for laboratory courses), stating that students falling below 70% are strictly detained regardless of medical grounds [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2].\",\n    \"The 2026 Amendment notes that clarification from the Academic Senate is pending on whether students admitted prior to 2025 remain governed by the 65% floor, and mandates that any borderline case between 65% and 70% must be escalated to Academic Affairs staff for individual determination [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2].\"\n  ],\n  \"conflicts\": [\n    {\n      \"conflict_id\": \"CONF-1\",\n      \"topic\": \"Medical Condonation Floor and Laboratory Course Thresholds\",\n      \"severity\": \"high\",\n      \"source_a\": \"academic_attendance_handbook_2025.pdf, p. 2, Section 1.2\",\n      \"rule_a\": \"Allows medical condonation for attendance between 65% and 74% (with 65% as the absolute minimum floor).\",\n      \"source_b\": \"circular_2026_attendance_amendment.pdf, p. 1, Section 1.2\",\n      \"rule_b\": \"Revises the medical condonation floor to 70% for Autumn Semester 2026 onward (70% to 79% for laboratory courses), declaring students below 70% strictly detained regardless of medical grounds.\",\n      \"resolution_status\": \"unresolved\",\n      \"explanation\": \"The 2026 circular modifies the 2025 handbook rules but leaves an ambiguity/conflict regarding students between 65% and 70%, noting that Senate clarification is pending on pre-2025 admissions and requiring individual escalation.\"\n    }\n  ],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"is_exceptional_case\": true,\n  \"requires_human_approval\": true,\n  \"escalation_reasons\": [\n    \"The student's attendance (67%) falls within the ambiguous 65%-70% borderline range identified in the 2026 Amendment where Academic Senate clarification is still pending.\",\n    \"The student is requesting an exceptional medical condonation / waiver for a laboratory-intensive course under conflicting 2025 handbook rules (65% floor) and 2026 amendment rules (70% floor / strictly detained below 70%).\",\n    \"Mandates explicit escalation to Academic Affairs staff for individual determination under Section 1.2 of the 2026 Amendment.\"\n  ],\n  \"confidence\": 0.95,\n  \"citations\": [\n    \"academic_attendance_handbook_2025.pdf, p. 2, Section 1.2\",\n    \"circular_2026_attendance_amendment.pdf, p. 1, Section 1.1\",\n    \"circular_2026_attendance_amendment.pdf, p. 1, Section 1.2\",\n    \"academic_attendance_handbook_2025.pdf, p. 1, Section 1.1\",\n    \"academic_attendance_handbook_2025.pdf, p. 3, Section 2.1\"\n  ],\n  \"raw_a2a_exchange\": {}\n}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                },
+                "timestamp": "2026-12-04T05:15:41.037154Z"
+              },
+              "artifacts": [
+                {
+                  "artifact_id": "893b4916-ee4f-4515-9c0d-7b0b326cdde8",
+                  "name": "policy_specialist_assessment.json",
+                  "parts": [
+                    {
+                      "text": "{\n  \"a2a_task_id\": \"3695654e-140e-4fd9-a8db-a54296729195\",\n  \"a2a_context_id\": \"afc17119-8877-4cb8-8cc6-5bfe149df9ed\",\n  \"agent_name\": \"Campus Policy Specialist (A2A)\",\n  \"summary\": \"An undergraduate student with 67% attendance in a laboratory-intensive course due to hospitalization is seeking medical condonation to write the end-semester exam. Review of current policies reveals direct conflicts between the 2025 Handbook and the 2026 Attendance Amendment regarding laboratory course thresholds and medical condonation floors, along with an explicit ambiguity requiring individual staff determination for students caught in the 65%-70% borderline range.\",\n  \"applicable_rules\": [\n    \"Under the 2025 Handbook, students whose attendance falls between 65% and 74% solely due to prolonged hospitalization may apply for medical condonation, with 65% being the absolute minimum floor [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2].\",\n    \"The 2026 Amendment increases the minimum attendance requirement for laboratory-intensive courses to 80% effective Autumn Semester 2026 [circular_2026_attendance_amendment.pdf, p. 1, Section 1.1].\",\n    \"The 2026 Amendment establishes a revised medical condonation floor of 70% (70% to 79% for laboratory courses), stating that students falling below 70% are strictly detained regardless of medical grounds [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2].\",\n    \"The 2026 Amendment notes that clarification from the Academic Senate is pending on whether students admitted prior to 2025 remain governed by the 65% floor, and mandates that any borderline case between 65% and 70% must be escalated to Academic Affairs staff for individual determination [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2].\"\n  ],\n  \"conflicts\": [\n    {\n      \"conflict_id\": \"CONF-1\",\n      \"topic\": \"Medical Condonation Floor and Laboratory Course Thresholds\",\n      \"severity\": \"high\",\n      \"source_a\": \"academic_attendance_handbook_2025.pdf, p. 2, Section 1.2\",\n      \"rule_a\": \"Allows medical condonation for attendance between 65% and 74% (with 65% as the absolute minimum floor).\",\n      \"source_b\": \"circular_2026_attendance_amendment.pdf, p. 1, Section 1.2\",\n      \"rule_b\": \"Revises the medical condonation floor to 70% for Autumn Semester 2026 onward (70% to 79% for laboratory courses), declaring students below 70% strictly detained regardless of medical grounds.\",\n      \"resolution_status\": \"unresolved\",\n      \"explanation\": \"The 2026 circular modifies the 2025 handbook rules but leaves an ambiguity/conflict regarding students between 65% and 70%, noting that Senate clarification is pending on pre-2025 admissions and requiring individual escalation.\"\n    }\n  ],\n  \"missing_evidence\": false,\n  \"missing_evidence_reason\": \"\",\n  \"is_exceptional_case\": true,\n  \"requires_human_approval\": true,\n  \"escalation_reasons\": [\n    \"The student's attendance (67%) falls within the ambiguous 65%-70% borderline range identified in the 2026 Amendment where Academic Senate clarification is still pending.\",\n    \"The student is requesting an exceptional medical condonation / waiver for a laboratory-intensive course under conflicting 2025 handbook rules (65% floor) and 2026 amendment rules (70% floor / strictly detained below 70%).\",\n    \"Mandates explicit escalation to Academic Affairs staff for individual determination under Section 1.2 of the 2026 Amendment.\"\n  ],\n  \"confidence\": 0.95,\n  \"citations\": [\n    \"academic_attendance_handbook_2025.pdf, p. 2, Section 1.2\",\n    \"circular_2026_attendance_amendment.pdf, p. 1, Section 1.1\",\n    \"circular_2026_attendance_amendment.pdf, p. 1, Section 1.2\",\n    \"academic_attendance_handbook_2025.pdf, p. 1, Section 1.1\",\n    \"academic_attendance_handbook_2025.pdf, p. 3, Section 2.1\"\n  ],\n  \"raw_a2a_exchange\": {}\n}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                }
+              ],
+              "history": [
+                {
+                  "message_id": "msg-8109db6bf6",
+                  "context_id": "afc17119-8877-4cb8-8cc6-5bfe149df9ed",
+                  "task_id": "3695654e-140e-4fd9-a8db-a54296729195",
+                  "role": "ROLE_USER",
+                  "parts": [
+                    {
+                      "text": "{\"question\": \"I am an undergraduate student in a laboratory-intensive course and my attendance is 67% due to hospitalization. Can I get medical condonation to write the end-semester exam?\", \"classification\": {\"category\": \"attendance\", \"intent_summary\": \"An undergraduate student with 67% attendance in a lab-intensive course due to hospitalization seeks medical condonation to be eligible for the end-semester exam.\", \"search_queries\": [\"I am an undergraduate student in a laboratory-intensive course and my attendance is 67% due to hospitalization. Can I get medical condonation to write the end-semester exam?\", \"medical condonation attendance undergraduate laboratory intensive course\", \"minimum attendance requirement end semester exam lab course\", \"hospitalization medical leave attendance waiver policy\"], \"is_exceptional_request\": true, \"exceptional_indicators\": [\"medical condonation\", \"hospitalization\", \"borderline percentage below standard threshold\", \"laboratory-intensive course specific rules\"]}, \"passages\": [{\"chunk_id\": \"academic_attendance_handbook_2025_p2_s0_c0\", \"source_file\": \"academic_attendance_handbook_2025.pdf\", \"doc_id\": \"ACAD-HB-2025\", \"doc_title\": \"National Institute of Technology - Academic & Examination\", \"effective_date\": \"2025-07-01\", \"page\": 2, \"section\": \"Section 1.2 Medical Condonation and Shortfall Policy\", \"text\": \"Section 1.2 Medical Condonation and Shortfall Policy\\nStudents whose attendance in a course falls between 65% and 74% solely due to prolonged\\nhospitalization, surgery, or contagious medical illness may apply for attendance condonation.\\nThe condonation application must be submitted within 7 working days of resuming classes,\\naccompanied by an original hospital discharge summary and certification from the Campus Medical\\nOfficer, and requires formal approval from the Dean of Academics. Under this handbook, no student\\nwith less than 65% attendance shall be eligible for condonation.\", \"relevance_score\": 0.6798}, {\"chunk_id\": \"circular_2026_attendance_amendment_p1_s2_c0\", \"source_file\": \"circular_2026_attendance_amendment.pdf\", \"doc_id\": \"ACAD/2026/14\", \"doc_title\": \"Circular No. ACAD/2026/14: Revised Attendance & Condonation\", \"effective_date\": \"2026-08-01\", \"page\": 1, \"section\": \"Section 1.2 Revised Medical Condonation Floor (70%)\", \"text\": \"Section 1.2 Revised Medical Condonation Floor (70%)\\nFor Autumn Semester 2026 onward, medical condonation may only be considered for students whose\\nattendance is at least 70% (70% to 79% for laboratory courses; 70% to 74% for theory). Students\\nfalling below 70% attendance are strictly detained regardless of medical grounds.\\nNote: Clarification from the Academic Senate is still pending on whether students admitted prior to\\n2025 remain governed by the earlier 65% medical condonation floor in Section 1.2 of the 2025\\nHandbook. Any borderline case between 65% and 70% must be escalated to Academic Affairs staff for\\nindividual determination.\", \"relevance_score\": 0.6675}, {\"chunk_id\": \"circular_2026_attendance_amendment_p1_s1_c0\", \"source_file\": \"circular_2026_attendance_amendment.pdf\", \"doc_id\": \"ACAD/2026/14\", \"doc_title\": \"Circular No. ACAD/2026/14: Revised Attendance & Condonation\", \"effective_date\": \"2026-08-01\", \"page\": 1, \"section\": \"Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses\", \"text\": \"Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses\\nIn partial modification of the Academic & Examination Handbook (2025 Edition), the minimum\\nattendance requirement for all laboratory-intensive, clinical, and design studio courses is increased\\nfrom 75% to 80% effective Autumn Semester 2026.\", \"relevance_score\": 0.6657}, {\"chunk_id\": \"academic_attendance_handbook_2025_p1_s1_c0\", \"source_file\": \"academic_attendance_handbook_2025.pdf\", \"doc_id\": \"ACAD-HB-2025\", \"doc_title\": \"National Institute of Technology - Academic & Examination\", \"effective_date\": \"2025-07-01\", \"page\": 1, \"section\": \"Section 1.1 General Attendance Requirement\", \"text\": \"Section 1.1 General Attendance Requirement\\nAll undergraduate and postgraduate students must maintain a minimum of 75% attendance in each\\nregistered theory and laboratory course during a semester.\\nAttendance is computed from the first scheduled instructional day through the last working day of the\\nsemester as notified in the Academic Calendar. Participation in university-approved inter-collegiate\\nsports or technical symposia may be counted as Duty Leave up to a maximum of 5 instructional days\\nper semester with prior Faculty Advisor endorsement.\", \"relevance_score\": 0.665}, {\"chunk_id\": \"academic_attendance_handbook_2025_p3_s0_c0\", \"source_file\": \"academic_attendance_handbook_2025.pdf\", \"doc_id\": \"ACAD-HB-2025\", \"doc_title\": \"National Institute of Technology - Academic & Examination\", \"effective_date\": \"2025-07-01\", \"page\": 3, \"section\": \"Section 2.1 Examination Eligibility and Hall Ticket Issuance\", \"text\": \"Section 2.1 Examination Eligibility and Hall Ticket Issuance\\nEnd-semester examination hall tickets are generated electronically 5 days prior to the commencement\\nof examinations. Eligibility requires (a) at least 75% attendance or an approved Section 1.2\\ncondonation, and (b) zero outstanding tuition, hostel, or library dues.\", \"relevance_score\": 0.6607}, {\"chunk_id\": \"circular_2026_attendance_amendment_p1_s0_c0\", \"source_file\": \"circular_2026_attendance_amendment.pdf\", \"doc_id\": \"ACAD/2026/14\", \"doc_title\": \"Circular No. ACAD/2026/14: Revised Attendance & Condonation\", \"effective_date\": \"2026-08-01\", \"page\": 1, \"section\": \"General\", \"text\": \"Circular No. ACAD/2026/14: Revised Attendance & Condonation\\nRules\\nDocument ID: ACAD/2026/14 | Effective Date: 2026-08-01 | Authority: Academic Council Standing Committee\", \"relevance_score\": 0.5669}]}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "conflicts": [
+      {
+        "conflict_id": "CONF-1",
+        "topic": "Medical Condonation Floor and Laboratory Course Thresholds",
+        "severity": "high",
+        "source_a": "academic_attendance_handbook_2025.pdf, p. 2, Section 1.2",
+        "rule_a": "Allows medical condonation for attendance between 65% and 74% (with 65% as the absolute minimum floor).",
+        "source_b": "circular_2026_attendance_amendment.pdf, p. 1, Section 1.2",
+        "rule_b": "Revises the medical condonation floor to 70% for Autumn Semester 2026 onward (70% to 79% for laboratory courses), declaring students below 70% strictly detained regardless of medical grounds.",
+        "resolution_status": "unresolved",
+        "explanation": "The 2026 circular modifies the 2025 handbook rules but leaves an ambiguity/conflict regarding students between 65% and 70%, noting that Senate clarification is pending on pre-2025 admissions and requiring individual escalation."
+      }
+    ],
+    "missing_evidence": false,
+    "requires_human_approval": true,
+    "escalation_reasons": [
+      "The student's attendance (67%) falls within the ambiguous 65%-70% borderline range identified in the 2026 Amendment where Academic Senate clarification is still pending.",
+      "The student is requesting an exceptional medical condonation / waiver for a laboratory-intensive course under conflicting 2025 handbook rules (65% floor) and 2026 amendment rules (70% floor / strictly detained below 70%).",
+      "Mandates explicit escalation to Academic Affairs staff for individual determination under Section 1.2 of the 2026 Amendment."
+    ],
+    "draft_response": "Subject: Regarding Your Attendance Condonation Request for Laboratory-Intensive Course\n\nDear Aarav Sharma,\n\nThank you for contacting the Campus Helpdesk. We are sorry to hear about your hospitalization and wish you a swift recovery. \n\nWe have reviewed your enquiry regarding medical condonation for your end-semester examination with your current attendance of 67% in a laboratory-intensive course. Because your situation involves overlapping rules and an explicit policy transition between the 2025 Academic Handbook and the 2026 Attendance Amendment, your request is classified as an exceptional case that requires formal review and individual determination by the Academic Affairs staff [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]. \n\nTo help you understand how your case will be evaluated, please note the relevant guidelines from our current policy documents:\n\n1. **2025 Academic & Examination Handbook Rules:** \n   Under Section 1.2 of the 2025 Handbook, students whose attendance falls between 65% and 74% solely due to prolonged hospitalization, surgery, or contagious medical illness may apply for medical condonation [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy]. This handbook establishes 65% as the absolute minimum floor below which no student is eligible for condonation [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy].\n\n2. **2026 Attendance Amendment Rules:** \n   In contrast, the 2026 Attendance Amendment increases the mandatory attendance threshold for laboratory-intensive courses to 80% [circular_2026_attendance_amendment.pdf, p. 1, Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses] and establishes a revised medical condonation floor of 70% (specifying a 70% to 79% range for laboratory courses) effective Autumn Semester 2026 [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]. The 2026 amendment states that students falling below 70% attendance are strictly detained regardless of medical grounds [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)].\n\n3. **Pending Clarification & Escalation Mandate:** \n   The Academic Senate's clarification is still pending regarding whether students admitted prior to 2025 remain governed by the earlier 65% medical condonation floor [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]. Consequently, the policy explicitly dictates that **any borderline case between 65% and 70% must be escalated to Academic Affairs staff for individual determination** [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)].\n\n### Next Steps\nBecause your attendance (67%) falls directly within this ambiguous 65%\u201370% borderline range, your enquiry has been formally escalated to the Academic Affairs team for human review. \n\nPlease prepare your documentation\u2014including your original hospital discharge summary and certification from the Campus Medical Officer [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy]\u2014so that you can submit it promptly when the Academic Affairs office contacts you regarding your individual case determination.\n\nIf you have any further questions in the meantime, please feel free to reach out.\n\nBest regards,\n\nCampus Helpdesk Enquiry Agent",
+    "final_response": "Subject: Regarding Your Attendance Condonation Request for Laboratory-Intensive Course\n\nDear Aarav Sharma,\n\nThank you for contacting the Campus Helpdesk. We are sorry to hear about your hospitalization and wish you a swift recovery. \n\nWe have reviewed your enquiry regarding medical condonation for your end-semester examination with your current attendance of 67% in a laboratory-intensive course. Because your situation involves overlapping rules and an explicit policy transition between the 2025 Academic Handbook and the 2026 Attendance Amendment, your request is classified as an exceptional case that requires formal review and individual determination by the Academic Affairs staff [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]. \n\nTo help you understand how your case will be evaluated, please note the relevant guidelines from our current policy documents:\n\n1. **2025 Academic & Examination Handbook Rules:** \n   Under Section 1.2 of the 2025 Handbook, students whose attendance falls between 65% and 74% solely due to prolonged hospitalization, surgery, or contagious medical illness may apply for medical condonation [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy]. This handbook establishes 65% as the absolute minimum floor below which no student is eligible for condonation [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy].\n\n2. **2026 Attendance Amendment Rules:** \n   In contrast, the 2026 Attendance Amendment increases the mandatory attendance threshold for laboratory-intensive courses to 80% [circular_2026_attendance_amendment.pdf, p. 1, Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses] and establishes a revised medical condonation floor of 70% (specifying a 70% to 79% range for laboratory courses) effective Autumn Semester 2026 [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]. The 2026 amendment states that students falling below 70% attendance are strictly detained regardless of medical grounds [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)].\n\n3. **Pending Clarification & Escalation Mandate:** \n   The Academic Senate's clarification is still pending regarding whether students admitted prior to 2025 remain governed by the earlier 65% medical condonation floor [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]. Consequently, the policy explicitly dictates that **any borderline case between 65% and 70% must be escalated to Academic Affairs staff for individual determination** [circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)].\n\n### Next Steps\nBecause your attendance (67%) falls directly within this ambiguous 65%\u201370% borderline range, your enquiry has been formally escalated to the Academic Affairs team for human review. \n\nPlease prepare your documentation\u2014including your original hospital discharge summary and certification from the Campus Medical Officer [academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy]\u2014so that you can submit it promptly when the Academic Affairs office contacts you regarding your individual case determination.\n\nIf you have any further questions in the meantime, please feel free to reach out.\n\nBest regards,\n\nCampus Helpdesk Enquiry Agent",
+    "reviewer_notes": "All claims are strictly grounded in the retrieved passages. The policy conflict between the 2025 Handbook and 2026 Amendment regarding the medical condonation floor (65% vs 70%) and lab course thresholds (75% vs 80%) is accurately disclosed. Human staff approval is mandatory because the student's attendance (67%) falls in the ambiguous 65%-70% borderline range requiring individual determination.",
+    "human_decision": "approve",
+    "human_reviewer": "Dr. Meera Nair (Academic Affairs)",
+    "human_decision_notes": "Verified hospital discharge summary; approved under transitional Academic Senate review.",
+    "resume_url": null,
+    "n8n_callback_status": "error:[WinError 10061] No connection could be made because the target machine actively refused it",
+    "email_subject": "[Campus Helpdesk #TKT-32A26DA7] Response to Your Enquiry"
+  },
+  "missing_evidence_ticket": {
+    "ticket_id": "TKT-A51816AE",
+    "enquiry_id": "ENQ-72638DF9",
+    "created_at": "2026-12-04T05:16:02.591616+00:00",
+    "updated_at": "2026-12-04T05:16:06.706924+00:00",
+    "requester_name": "Kabir Mehta",
+    "requester_email": "kabir.mehta@example.edu",
+    "question": "Can I get a refund on my campus motorcycle parking permit and request overnight drone lab access?",
+    "student_program": "B.Tech (UG)",
+    "source_channel": "live_demo",
+    "status": "REJECTED_BY_STAFF",
+    "category": "mixed",
+    "classification": {
+      "category": "mixed",
+      "intent_summary": "Student is requesting a refund for a motorcycle parking permit and authorization for overnight access to the drone lab.",
+      "search_queries": [
+        "Can I get a refund on my campus motorcycle parking permit and request overnight drone lab access?",
+        "motorcycle parking permit refund policy",
+        "vehicle registration fee refund guidelines",
+        "drone lab overnight access rules",
+        "special lab access after hours authorization"
+      ],
+      "is_exceptional_request": true,
+      "exceptional_indicators": [
+        "parking permit fee refund",
+        "overnight lab access"
+      ]
+    },
+    "retrieved_passages": [
+      {
+        "chunk_id": "library_rules_and_circulation_2026_p2_s0_c0",
+        "source_file": "library_rules_and_circulation_2026.pdf",
+        "doc_id": "LIB-POL-2026",
+        "doc_title": "Central Library Rules, Circulation & Digital Access Policy (2026)",
+        "effective_date": "2026-07-01",
+        "page": 2,
+        "section": "Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access",
+        "text": "Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access\nOverdue general-circulation books incur a fine of INR 5 per day per volume. Overnight reserve items\nreturned after 9:00 AM incur a fine of INR 25 per hour.\nIf a borrowed book is lost or damaged beyond repair, the borrower must replace it with the latest print\nedition of the same title plus pay a cataloging and processing fee of INR 250. Remote off-campus\naccess to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via institutional SSO\nlogin.",
+        "relevance_score": 0.5169
+      },
+      {
+        "chunk_id": "fees_and_scholarships_policy_2026_p2_s0_c0",
+        "source_file": "fees_and_scholarships_policy_2026.pdf",
+        "doc_id": "FIN-POL-2026",
+        "doc_title": "Campus Finance & Student Accounts Policy (AY 2026-27)",
+        "effective_date": "2026-06-15",
+        "page": 2,
+        "section": "Section 3.2 Tuition Refund and Withdrawal Schedule",
+        "text": "Section 3.2 Tuition Refund and Withdrawal Schedule\nStudents formally withdrawing before the first day of instruction receive a 100% tuition refund minus an\nadministrative processing charge of INR 1,000. Withdrawals within 15 calendar days of instruction start\nqualify for a 50% tuition refund. No tuition refund is permitted after 15 days.",
+        "relevance_score": 0.5069
+      },
+      {
+        "chunk_id": "circular_2026_fee_and_reeval_amendment_p1_s1_c0",
+        "source_file": "circular_2026_fee_and_reeval_amendment.pdf",
+        "doc_id": "FIN/2026/09",
+        "doc_title": "Circular No. FIN/2026/09: Late Fee Relief & Revised Re-evaluation",
+        "effective_date": "2026-09-15",
+        "page": 1,
+        "section": "Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants",
+        "text": "Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants\nDue to delays in state and central government scholarship portals, the INR 500/week late fee penalty\nstipulated in Section 3.1 of the Campus Finance Policy (FIN-POL-2026) is temporarily waived through\nNovember 30, 2026 for students who upload a verified pending scholarship acknowledgement receipt\nto the Accounts Office.\nHowever, self-financed students without an approved scholarship acknowledgement remain subject to\nthe standard INR 500/week late penalty.",
+        "relevance_score": 0.4898
+      },
+      {
+        "chunk_id": "circular_2026_attendance_amendment_p1_s1_c0",
+        "source_file": "circular_2026_attendance_amendment.pdf",
+        "doc_id": "ACAD/2026/14",
+        "doc_title": "Circular No. ACAD/2026/14: Revised Attendance & Condonation",
+        "effective_date": "2026-08-01",
+        "page": 1,
+        "section": "Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses",
+        "text": "Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses\nIn partial modification of the Academic & Examination Handbook (2025 Edition), the minimum\nattendance requirement for all laboratory-intensive, clinical, and design studio courses is increased\nfrom 75% to 80% effective Autumn Semester 2026.",
+        "relevance_score": 0.4858
+      },
+      {
+        "chunk_id": "library_rules_and_circulation_2026_p1_s0_c0",
+        "source_file": "library_rules_and_circulation_2026.pdf",
+        "doc_id": "LIB-POL-2026",
+        "doc_title": "Central Library Rules, Circulation & Digital Access Policy (2026)",
+        "effective_date": "2026-07-01",
+        "page": 1,
+        "section": "General",
+        "text": "Central Library Rules, Circulation & Digital Access Policy (2026)\nDocument ID: LIB-POL-2026 | Effective Date: 2026-07-01 | Authority: Chief Librarian & Library Committee",
+        "relevance_score": 0.4793
+      },
+      {
+        "chunk_id": "academic_attendance_handbook_2025_p1_s1_c0",
+        "source_file": "academic_attendance_handbook_2025.pdf",
+        "doc_id": "ACAD-HB-2025",
+        "doc_title": "National Institute of Technology - Academic & Examination",
+        "effective_date": "2025-07-01",
+        "page": 1,
+        "section": "Section 1.1 General Attendance Requirement",
+        "text": "Section 1.1 General Attendance Requirement\nAll undergraduate and postgraduate students must maintain a minimum of 75% attendance in each\nregistered theory and laboratory course during a semester.\nAttendance is computed from the first scheduled instructional day through the last working day of the\nsemester as notified in the Academic Calendar. Participation in university-approved inter-collegiate\nsports or technical symposia may be counted as Duty Leave up to a maximum of 5 instructional days\nper semester with prior Faculty Advisor endorsement.",
+        "relevance_score": 0.475
+      }
+    ],
+    "citations": [
+      "[fees_and_scholarships_policy_2026.pdf, p. 2, Section 3.2 Tuition Refund and Withdrawal Schedule]"
+    ],
+    "specialist_assessment": {
+      "a2a_task_id": "7b2a435c-d60b-4696-b814-eb4ed065ab1f",
+      "a2a_context_id": "305c9f8a-9384-4c43-9171-8599f31ce5a2",
+      "agent_name": "Campus Policy Specialist (A2A)",
+      "summary": "The student is inquiring about a refund for a campus motorcycle permit and authorization for overnight drone lab access. Based on the provided policy passages, there are no rules, guidelines, or procedures covering motorcycle parking permits, vehicle registration fee refunds, or overnight drone/lab access.",
+      "applicable_rules": [],
+      "conflicts": [],
+      "missing_evidence": true,
+      "missing_evidence_reason": "The retrieved policy passages do not contain any information regarding motorcycle parking permit refunds, vehicle registration fees, or overnight drone lab access rules.",
+      "is_exceptional_case": true,
+      "requires_human_approval": true,
+      "escalation_reasons": [
+        "Missing evidence: No policy passages address motorcycle parking permit refunds or overnight drone lab access.",
+        "The request involves exceptional/unsupported campus services not covered by the retrieved documentation."
+      ],
+      "confidence": 1.0,
+      "citations": [
+        "[library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]",
+        "[fees_and_scholarships_policy_2026.pdf, p. 2, Section 3.2 Tuition Refund and Withdrawal Schedule]",
+        "[circular_2026_fee_and_reeval_amendment.pdf, p. 1, Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants]",
+        "[circular_2026_attendance_amendment.pdf, p. 1, Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses]",
+        "[library_rules_and_circulation_2026.pdf, p. 1, General]",
+        "[academic_attendance_handbook_2025.pdf, p. 1, Section 1.1 General Attendance Requirement]"
+      ]
+    },
+    "a2a_exchange": {
+      "protocol": "A2A (JSON-RPC)",
+      "specialist_url": "http://127.0.0.1:8001",
+      "agent_card": {
+        "name": "Campus Policy & Conflict Resolution Specialist",
+        "version": "1.0.0",
+        "skills": [
+          "policy-conflict-analysis"
+        ],
+        "interfaces": [
+          "http://127.0.0.1:8001/"
+        ]
+      },
+      "request": {
+        "message_id": "msg-c9907a6a27",
+        "question": "Can I get a refund on my campus motorcycle parking permit and request overnight drone lab access?",
+        "passages_sent": 6
+      },
+      "response": {
+        "task_id": "7b2a435c-d60b-4696-b814-eb4ed065ab1f",
+        "context_id": "305c9f8a-9384-4c43-9171-8599f31ce5a2",
+        "events_count": 1,
+        "events": [
+          {
+            "task": {
+              "id": "7b2a435c-d60b-4696-b814-eb4ed065ab1f",
+              "context_id": "305c9f8a-9384-4c43-9171-8599f31ce5a2",
+              "status": {
+                "state": "TASK_STATE_COMPLETED",
+                "message": {
+                  "message_id": "6a0258b1-940b-4cbc-92c0-d67eca92e903",
+                  "context_id": "305c9f8a-9384-4c43-9171-8599f31ce5a2",
+                  "task_id": "7b2a435c-d60b-4696-b814-eb4ed065ab1f",
+                  "role": "ROLE_AGENT",
+                  "parts": [
+                    {
+                      "text": "{\n  \"a2a_task_id\": \"7b2a435c-d60b-4696-b814-eb4ed065ab1f\",\n  \"a2a_context_id\": \"305c9f8a-9384-4c43-9171-8599f31ce5a2\",\n  \"agent_name\": \"Campus Policy Specialist (A2A)\",\n  \"summary\": \"The student is inquiring about a refund for a campus motorcycle permit and authorization for overnight drone lab access. Based on the provided policy passages, there are no rules, guidelines, or procedures covering motorcycle parking permits, vehicle registration fee refunds, or overnight drone/lab access.\",\n  \"applicable_rules\": [],\n  \"conflicts\": [],\n  \"missing_evidence\": true,\n  \"missing_evidence_reason\": \"The retrieved policy passages do not contain any information regarding motorcycle parking permit refunds, vehicle registration fees, or overnight drone lab access rules.\",\n  \"is_exceptional_case\": true,\n  \"requires_human_approval\": true,\n  \"escalation_reasons\": [\n    \"Missing evidence: No policy passages address motorcycle parking permit refunds or overnight drone lab access.\",\n    \"The request involves exceptional/unsupported campus services not covered by the retrieved documentation.\"\n  ],\n  \"confidence\": 1.0,\n  \"citations\": [\n    \"[library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]\",\n    \"[fees_and_scholarships_policy_2026.pdf, p. 2, Section 3.2 Tuition Refund and Withdrawal Schedule]\",\n    \"[circular_2026_fee_and_reeval_amendment.pdf, p. 1, Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants]\",\n    \"[circular_2026_attendance_amendment.pdf, p. 1, Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses]\",\n    \"[library_rules_and_circulation_2026.pdf, p. 1, General]\",\n    \"[academic_attendance_handbook_2025.pdf, p. 1, Section 1.1 General Attendance Requirement]\"\n  ],\n  \"raw_a2a_exchange\": {}\n}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                },
+                "timestamp": "2026-12-04T05:15:58.385035Z"
+              },
+              "artifacts": [
+                {
+                  "artifact_id": "28da4483-5c00-42df-ae34-37974fdea3fe",
+                  "name": "policy_specialist_assessment.json",
+                  "parts": [
+                    {
+                      "text": "{\n  \"a2a_task_id\": \"7b2a435c-d60b-4696-b814-eb4ed065ab1f\",\n  \"a2a_context_id\": \"305c9f8a-9384-4c43-9171-8599f31ce5a2\",\n  \"agent_name\": \"Campus Policy Specialist (A2A)\",\n  \"summary\": \"The student is inquiring about a refund for a campus motorcycle permit and authorization for overnight drone lab access. Based on the provided policy passages, there are no rules, guidelines, or procedures covering motorcycle parking permits, vehicle registration fee refunds, or overnight drone/lab access.\",\n  \"applicable_rules\": [],\n  \"conflicts\": [],\n  \"missing_evidence\": true,\n  \"missing_evidence_reason\": \"The retrieved policy passages do not contain any information regarding motorcycle parking permit refunds, vehicle registration fees, or overnight drone lab access rules.\",\n  \"is_exceptional_case\": true,\n  \"requires_human_approval\": true,\n  \"escalation_reasons\": [\n    \"Missing evidence: No policy passages address motorcycle parking permit refunds or overnight drone lab access.\",\n    \"The request involves exceptional/unsupported campus services not covered by the retrieved documentation.\"\n  ],\n  \"confidence\": 1.0,\n  \"citations\": [\n    \"[library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]\",\n    \"[fees_and_scholarships_policy_2026.pdf, p. 2, Section 3.2 Tuition Refund and Withdrawal Schedule]\",\n    \"[circular_2026_fee_and_reeval_amendment.pdf, p. 1, Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants]\",\n    \"[circular_2026_attendance_amendment.pdf, p. 1, Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses]\",\n    \"[library_rules_and_circulation_2026.pdf, p. 1, General]\",\n    \"[academic_attendance_handbook_2025.pdf, p. 1, Section 1.1 General Attendance Requirement]\"\n  ],\n  \"raw_a2a_exchange\": {}\n}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                }
+              ],
+              "history": [
+                {
+                  "message_id": "msg-c9907a6a27",
+                  "context_id": "305c9f8a-9384-4c43-9171-8599f31ce5a2",
+                  "task_id": "7b2a435c-d60b-4696-b814-eb4ed065ab1f",
+                  "role": "ROLE_USER",
+                  "parts": [
+                    {
+                      "text": "{\"question\": \"Can I get a refund on my campus motorcycle parking permit and request overnight drone lab access?\", \"classification\": {\"category\": \"mixed\", \"intent_summary\": \"Student is requesting a refund for a motorcycle parking permit and authorization for overnight access to the drone lab.\", \"search_queries\": [\"Can I get a refund on my campus motorcycle parking permit and request overnight drone lab access?\", \"motorcycle parking permit refund policy\", \"vehicle registration fee refund guidelines\", \"drone lab overnight access rules\", \"special lab access after hours authorization\"], \"is_exceptional_request\": true, \"exceptional_indicators\": [\"parking permit fee refund\", \"overnight lab access\"]}, \"passages\": [{\"chunk_id\": \"library_rules_and_circulation_2026_p2_s0_c0\", \"source_file\": \"library_rules_and_circulation_2026.pdf\", \"doc_id\": \"LIB-POL-2026\", \"doc_title\": \"Central Library Rules, Circulation & Digital Access Policy (2026)\", \"effective_date\": \"2026-07-01\", \"page\": 2, \"section\": \"Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access\", \"text\": \"Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access\\nOverdue general-circulation books incur a fine of INR 5 per day per volume. Overnight reserve items\\nreturned after 9:00 AM incur a fine of INR 25 per hour.\\nIf a borrowed book is lost or damaged beyond repair, the borrower must replace it with the latest print\\nedition of the same title plus pay a cataloging and processing fee of INR 250. Remote off-campus\\naccess to IEEE Xplore, SpringerLink, and ACM Digital Library is available 24/7 via institutional SSO\\nlogin.\", \"relevance_score\": 0.5169}, {\"chunk_id\": \"fees_and_scholarships_policy_2026_p2_s0_c0\", \"source_file\": \"fees_and_scholarships_policy_2026.pdf\", \"doc_id\": \"FIN-POL-2026\", \"doc_title\": \"Campus Finance & Student Accounts Policy (AY 2026-27)\", \"effective_date\": \"2026-06-15\", \"page\": 2, \"section\": \"Section 3.2 Tuition Refund and Withdrawal Schedule\", \"text\": \"Section 3.2 Tuition Refund and Withdrawal Schedule\\nStudents formally withdrawing before the first day of instruction receive a 100% tuition refund minus an\\nadministrative processing charge of INR 1,000. Withdrawals within 15 calendar days of instruction start\\nqualify for a 50% tuition refund. No tuition refund is permitted after 15 days.\", \"relevance_score\": 0.5069}, {\"chunk_id\": \"circular_2026_fee_and_reeval_amendment_p1_s1_c0\", \"source_file\": \"circular_2026_fee_and_reeval_amendment.pdf\", \"doc_id\": \"FIN/2026/09\", \"doc_title\": \"Circular No. FIN/2026/09: Late Fee Relief & Revised Re-evaluation\", \"effective_date\": \"2026-09-15\", \"page\": 1, \"section\": \"Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants\", \"text\": \"Section 3.1 Conditional Late-Fee Waiver for Scholarship Applicants\\nDue to delays in state and central government scholarship portals, the INR 500/week late fee penalty\\nstipulated in Section 3.1 of the Campus Finance Policy (FIN-POL-2026) is temporarily waived through\\nNovember 30, 2026 for students who upload a verified pending scholarship acknowledgement receipt\\nto the Accounts Office.\\nHowever, self-financed students without an approved scholarship acknowledgement remain subject to\\nthe standard INR 500/week late penalty.\", \"relevance_score\": 0.4898}, {\"chunk_id\": \"circular_2026_attendance_amendment_p1_s1_c0\", \"source_file\": \"circular_2026_attendance_amendment.pdf\", \"doc_id\": \"ACAD/2026/14\", \"doc_title\": \"Circular No. ACAD/2026/14: Revised Attendance & Condonation\", \"effective_date\": \"2026-08-01\", \"page\": 1, \"section\": \"Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses\", \"text\": \"Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses\\nIn partial modification of the Academic & Examination Handbook (2025 Edition), the minimum\\nattendance requirement for all laboratory-intensive, clinical, and design studio courses is increased\\nfrom 75% to 80% effective Autumn Semester 2026.\", \"relevance_score\": 0.4858}, {\"chunk_id\": \"library_rules_and_circulation_2026_p1_s0_c0\", \"source_file\": \"library_rules_and_circulation_2026.pdf\", \"doc_id\": \"LIB-POL-2026\", \"doc_title\": \"Central Library Rules, Circulation & Digital Access Policy (2026)\", \"effective_date\": \"2026-07-01\", \"page\": 1, \"section\": \"General\", \"text\": \"Central Library Rules, Circulation & Digital Access Policy (2026)\\nDocument ID: LIB-POL-2026 | Effective Date: 2026-07-01 | Authority: Chief Librarian & Library Committee\", \"relevance_score\": 0.4793}, {\"chunk_id\": \"academic_attendance_handbook_2025_p1_s1_c0\", \"source_file\": \"academic_attendance_handbook_2025.pdf\", \"doc_id\": \"ACAD-HB-2025\", \"doc_title\": \"National Institute of Technology - Academic & Examination\", \"effective_date\": \"2025-07-01\", \"page\": 1, \"section\": \"Section 1.1 General Attendance Requirement\", \"text\": \"Section 1.1 General Attendance Requirement\\nAll undergraduate and postgraduate students must maintain a minimum of 75% attendance in each\\nregistered theory and laboratory course during a semester.\\nAttendance is computed from the first scheduled instructional day through the last working day of the\\nsemester as notified in the Academic Calendar. Participation in university-approved inter-collegiate\\nsports or technical symposia may be counted as Duty Leave up to a maximum of 5 instructional days\\nper semester with prior Faculty Advisor endorsement.\", \"relevance_score\": 0.475}]}",
+                      "media_type": "application/json"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "conflicts": [],
+    "missing_evidence": true,
+    "requires_human_approval": true,
+    "escalation_reasons": [
+      "Missing evidence: No policy passages address motorcycle parking permit refunds or overnight drone lab access.",
+      "The request involves exceptional/unsupported campus services not covered by the retrieved documentation."
+    ],
+    "draft_response": "Dear Kabir Mehta,\n\nThank you for contacting the Campus Helpdesk. \n\nRegarding your request for a refund on your campus motorcycle parking permit and your inquiry about obtaining authorization for overnight drone lab access, please be advised that our current policy documents\u2014such as the Tuition Refund and Withdrawal Schedule covering formal tuition withdrawals [fees_and_scholarships_policy_2026.pdf, p. 2, Section 3.2 Tuition Refund and Withdrawal Schedule]\u2014do not contain any rules, guidelines, or procedures covering vehicle registration fee refunds, motorcycle parking permits, or overnight drone lab access. \n\nBecause campus policy documentation does not cover these specific items, your request represents an exceptional case. In accordance with our helpdesk procedures, this enquiry requires review and approval by human staff. \n\nYour request has been officially escalated to the appropriate administrative and facilities departments for further evaluation. A staff member will review your case and follow up with you directly regarding whether an exception or special authorization can be granted.\n\nPlease let us know if you have any questions regarding other published campus policies.\n\nBest regards,\n\nCampus Helpdesk Enquiry Agent",
+    "final_response": "",
+    "reviewer_notes": "The draft response correctly identifies missing evidence regarding motorcycle parking permits and overnight drone lab access. It explicitly discloses the lack of coverage in the retrieved policy passages, references the tuition refund policy citation accurately, notes that this is an exceptional case, and correctly enforces mandatory human staff approval as specified by the A2A Policy Specialist assessment.",
+    "human_decision": "reject",
+    "human_reviewer": "Dr. Meera Nair (Academic Affairs)",
+    "human_decision_notes": "Outside Academic/Library/Finance policy scope; student advised to contact Campus Security & Drone Lab Coordinator.",
+    "resume_url": null,
+    "n8n_callback_status": "error:[WinError 10061] No connection could be made because the target machine actively refused it",
+    "email_subject": "[Campus Helpdesk #TKT-A51816AE] Response to Your Enquiry"
+  }
+}

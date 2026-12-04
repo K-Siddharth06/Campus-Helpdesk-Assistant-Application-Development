@@ -1,0 +1,127 @@
+{
+  "approved_ticket": {
+    "ticket_id": "TKT-32A26DA7",
+    "status": "APPROVED_BY_STAFF",
+    "human_decision": "approve",
+    "human_reviewer": "Dr. Meera Nair (Academic Affairs)",
+    "human_decision_notes": "Verified hospital discharge summary; approved under transitional Academic Senate review.",
+    "conflicts": [
+      {
+        "conflict_id": "CONF-1",
+        "topic": "Medical Condonation Floor and Laboratory Course Thresholds",
+        "severity": "high",
+        "source_a": "academic_attendance_handbook_2025.pdf, p. 2, Section 1.2",
+        "rule_a": "Allows medical condonation for attendance between 65% and 74% (with 65% as the absolute minimum floor).",
+        "source_b": "circular_2026_attendance_amendment.pdf, p. 1, Section 1.2",
+        "rule_b": "Revises the medical condonation floor to 70% for Autumn Semester 2026 onward (70% to 79% for laboratory courses), declaring students below 70% strictly detained regardless of medical grounds.",
+        "resolution_status": "unresolved",
+        "explanation": "The 2026 circular modifies the 2025 handbook rules but leaves an ambiguity/conflict regarding students between 65% and 70%, noting that Senate clarification is pending on pre-2025 admissions and requiring individual escalation."
+      }
+    ],
+    "citations": [
+      "[academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy]",
+      "[circular_2026_attendance_amendment.pdf, p. 1, Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses]",
+      "[circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]"
+    ]
+  },
+  "rejected_ticket": {
+    "ticket_id": "TKT-A51816AE",
+    "status": "REJECTED_BY_STAFF",
+    "human_decision": "reject",
+    "human_reviewer": "Dr. Meera Nair (Academic Affairs)",
+    "human_decision_notes": "Outside Academic/Library/Finance policy scope; student advised to contact Campus Security & Drone Lab Coordinator.",
+    "missing_evidence": true
+  },
+  "recent_audit_logs": [
+    {
+      "id": 5,
+      "ticket_id": "TKT-A51816AE",
+      "event_type": "HUMAN_DECISION_SUBMITTED",
+      "timestamp": "2026-12-04T05:16:06.719351+00:00",
+      "details": {
+        "decision": "reject",
+        "reviewer": "Dr. Meera Nair (Academic Affairs)",
+        "notes": "Outside Academic/Library/Finance policy scope; student advised to contact Campus Security & Drone Lab Coordinator.",
+        "status": "REJECTED_BY_STAFF",
+        "n8n_callback_status": "error:[WinError 10061] No connection could be made because the target machine actively refused it"
+      }
+    },
+    {
+      "id": 4,
+      "ticket_id": "TKT-A51816AE",
+      "event_type": "WORKFLOW_EXECUTED",
+      "timestamp": "2026-12-04T05:16:02.595610+00:00",
+      "details": {
+        "status": "PENDING_HUMAN_APPROVAL",
+        "execution_trace": [
+          "enquiry_intake(category=mixed)",
+          "rag_retrieval(passages=6)",
+          "a2a_policy_specialist(task_id=7b2a435c-d60b-4696-b814-eb4ed065ab1f, conflicts=0, missing_evidence=True)",
+          "response_review(requires_human=True)"
+        ],
+        "conflicts_count": 0,
+        "missing_evidence": true,
+        "citations": [
+          "[fees_and_scholarships_policy_2026.pdf, p. 2, Section 3.2 Tuition Refund and Withdrawal Schedule]"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ticket_id": "TKT-32A26DA7",
+      "event_type": "HUMAN_DECISION_SUBMITTED",
+      "timestamp": "2026-12-04T05:15:52.883602+00:00",
+      "details": {
+        "decision": "approve",
+        "reviewer": "Dr. Meera Nair (Academic Affairs)",
+        "notes": "Verified hospital discharge summary; approved under transitional Academic Senate review.",
+        "status": "APPROVED_BY_STAFF",
+        "n8n_callback_status": "error:[WinError 10061] No connection could be made because the target machine actively refused it"
+      }
+    },
+    {
+      "id": 2,
+      "ticket_id": "TKT-32A26DA7",
+      "event_type": "WORKFLOW_EXECUTED",
+      "timestamp": "2026-12-04T05:15:48.778087+00:00",
+      "details": {
+        "status": "PENDING_HUMAN_APPROVAL",
+        "execution_trace": [
+          "enquiry_intake(category=attendance)",
+          "rag_retrieval(passages=6)",
+          "a2a_policy_specialist(task_id=3695654e-140e-4fd9-a8db-a54296729195, conflicts=1, missing_evidence=False)",
+          "response_review(requires_human=True)"
+        ],
+        "conflicts_count": 1,
+        "missing_evidence": false,
+        "citations": [
+          "[academic_attendance_handbook_2025.pdf, p. 2, Section 1.2 Medical Condonation and Shortfall Policy]",
+          "[circular_2026_attendance_amendment.pdf, p. 1, Section 1.1 Mandatory 80% Threshold for Laboratory and Studio Courses]",
+          "[circular_2026_attendance_amendment.pdf, p. 1, Section 1.2 Revised Medical Condonation Floor (70%)]"
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "ticket_id": "TKT-F72F0354",
+      "event_type": "WORKFLOW_EXECUTED",
+      "timestamp": "2026-12-04T05:15:32.482248+00:00",
+      "details": {
+        "status": "APPROVED_AUTO",
+        "execution_trace": [
+          "enquiry_intake(category=library)",
+          "rag_retrieval(passages=6)",
+          "a2a_policy_specialist(task_id=c6a3e68c-3d31-4aed-a1f6-bc4d2f4340c7, conflicts=0, missing_evidence=False)",
+          "response_review(requires_human=False)",
+          "auto_approve"
+        ],
+        "conflicts_count": 0,
+        "missing_evidence": false,
+        "citations": [
+          "[library_rules_and_circulation_2026.pdf, p. 1, Section 4.1 Borrowing Limits and Loan Periods]",
+          "[library_rules_and_circulation_2026.pdf, p. 2, Section 4.2 Overdue Fines, Lost Books, and Remote Digital Access]"
+        ]
+      }
+    }
+  ]
+}

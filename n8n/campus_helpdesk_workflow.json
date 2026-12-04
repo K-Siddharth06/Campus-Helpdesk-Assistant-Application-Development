@@ -1,0 +1,376 @@
+{
+  "name": "Campus Helpdesk Assistant - Multi-Agent HITL & Email Workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "campus-enquiry",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "node-webhook-enquiry",
+      "name": "Webhook: Campus Enquiry In",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        180,
+        300
+      ],
+      "webhookId": "campus-enquiry-webhook"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/enquiries",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ enquiry_id: $json.body.enquiry_id || ('ENQ-' + $execution.id), requester_name: $json.body.requester_name || 'Student', requester_email: $json.body.requester_email, student_program: $json.body.student_program || 'General', question: $json.body.question, source_channel: 'n8n', resume_url: $execution.resumeUrl }) }}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "node-http-process",
+      "name": "HTTP: Process via LangGraph + CrewAI + A2A",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        430,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "node-respond-webhook",
+      "name": "Respond to Enquiry Caller",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        680,
+        140
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/outcomes/log",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ticket_id: $json.ticket_id, enquiry_id: $json.enquiry_id, status: $json.status, channel: 'n8n', email_to: $json.requester_email, email_subject: $json.email_subject || '', n8n_execution_id: String($execution.id), notes: 'Initial AI + A2A processing completed', raw_payload: $json }) }}",
+        "options": {}
+      },
+      "id": "node-log-initial",
+      "name": "HTTP: Record Initial Result",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        680,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-pending-hitl",
+              "leftValue": "={{ $('HTTP: Process via LangGraph + CrewAI + A2A').item.json.status }}",
+              "rightValue": "PENDING_HUMAN_APPROVAL",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "node-if-needs-hitl",
+      "name": "IF: Needs Human Staff Approval?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        930,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "resume": "webhook",
+        "options": {}
+      },
+      "id": "node-wait-approval",
+      "name": "Wait: Staff Approval Callback",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1180,
+        220
+      ],
+      "webhookId": "campus-wait-approval"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "campus-approval",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "node-webhook-approval-fallback",
+      "name": "Webhook: Direct Approval Callback",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        1180,
+        460
+      ],
+      "webhookId": "campus-approval-fallback"
+    },
+    {
+      "parameters": {
+        "jsCode": "const raw = $input.first().json;\nconst payload = raw.body ? raw.body : raw;\nreturn [{ json: payload }];"
+      },
+      "id": "node-normalize-approval",
+      "name": "Code: Normalize Approval Payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1420,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/outcomes/log",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ticket_id: $json.ticket_id, enquiry_id: $json.enquiry_id || '', status: $json.status, channel: 'n8n', email_to: $json.requester_email || '', email_subject: $json.email_subject || '', n8n_execution_id: String($execution.id), notes: 'Human decision: ' + ($json.decision || 'unknown') + ' by ' + ($json.human_reviewer || 'staff'), raw_payload: $json }) }}",
+        "options": {}
+      },
+      "id": "node-log-final",
+      "name": "HTTP: Record Final Outcome",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1660,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-approved-by-staff",
+              "leftValue": "={{ $('Code: Normalize Approval Payload').item.json.status }}",
+              "rightValue": "APPROVED_BY_STAFF",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "node-if-approved",
+      "name": "IF: Staff Approved?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1900,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $env.SMTP_USER || 'campus-helpdesk@example.com' }}",
+        "toEmail": "={{ $('Code: Normalize Approval Payload').item.json.requester_email }}",
+        "subject": "={{ $('Code: Normalize Approval Payload').item.json.email_subject || ('[Campus Helpdesk #' + $('Code: Normalize Approval Payload').item.json.ticket_id + '] Response to Your Enquiry') }}",
+        "emailFormat": "text",
+        "text": "={{ 'Dear ' + ($('Code: Normalize Approval Payload').item.json.requester_name || 'Student') + ',\\n\\n' + $('Code: Normalize Approval Payload').item.json.final_response + '\\n\\n---\\nTicket ID: ' + $('Code: Normalize Approval Payload').item.json.ticket_id + '\\nApproved By: ' + ($('Code: Normalize Approval Payload').item.json.human_reviewer || 'Campus Staff') + '\\nReviewer Notes: ' + ($('Code: Normalize Approval Payload').item.json.human_decision_notes || 'N/A') + '\\nCitations: ' + (($('Code: Normalize Approval Payload').item.json.citations || []).join('; ')) }}",
+        "options": {}
+      },
+      "id": "node-send-email",
+      "name": "Send Email: Human-Approved Output",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        2160,
+        220
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "CONFIGURE_SMTP_CREDENTIAL_IN_N8N",
+          "name": "Campus Helpdesk SMTP"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "id": "node-rejected-end",
+      "name": "Rejected: Email Suppressed",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        2160,
+        440
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "node-auto-logged-end",
+      "name": "Auto-Approved Outcome Logged",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1180,
+        600
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook: Campus Enquiry In": {
+      "main": [
+        [
+          {
+            "node": "HTTP: Process via LangGraph + CrewAI + A2A",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP: Process via LangGraph + CrewAI + A2A": {
+      "main": [
+        [
+          {
+            "node": "Respond to Enquiry Caller",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "HTTP: Record Initial Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP: Record Initial Result": {
+      "main": [
+        [
+          {
+            "node": "IF: Needs Human Staff Approval?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF: Needs Human Staff Approval?": {
+      "main": [
+        [
+          {
+            "node": "Wait: Staff Approval Callback",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Auto-Approved Outcome Logged",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait: Staff Approval Callback": {
+      "main": [
+        [
+          {
+            "node": "Code: Normalize Approval Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook: Direct Approval Callback": {
+      "main": [
+        [
+          {
+            "node": "Code: Normalize Approval Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code: Normalize Approval Payload": {
+      "main": [
+        [
+          {
+            "node": "HTTP: Record Final Outcome",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP: Record Final Outcome": {
+      "main": [
+        [
+          {
+            "node": "IF: Staff Approved?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF: Staff Approved?": {
+      "main": [
+        [
+          {
+            "node": "Send Email: Human-Approved Output",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Rejected: Email Suppressed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "campus-helpdesk-v1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}
